@@ -1,0 +1,57 @@
+{
+  "RecordedAt": "2026-12-21T21:22:10.9070071+08:00",
+  "Status": "completed",
+  "Count": 10,
+  "Files": [
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\backgrounds\\generation-prompts.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\backgrounds\\prompts\\generation-prompts.md",
+      "Sha256": "36E083416106158F93B4DFEBCCFCD8A83CA0D8C8C3457658CF5031708A1EEE82"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\generation-prompts.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\generation-prompts.md",
+      "Sha256": "DC5286F12BAF61D5BACADA6F21D1EE6CC771A5D34C13A5CAC65C4F0323D108D6"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\umbrella-corrections.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\umbrella-corrections.prompt.md",
+      "Sha256": "53218DF3332866AAE276847919C10C79CBCF6648D92A6FD1F7548377E5283526"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\umbrella-reference-composite.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\umbrella-reference-composite.prompt.md",
+      "Sha256": "984B5F5B08FF99A04B009FA00B3EF5F331DAD85A19A2F4581DBF5D991A71C243"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\umbrella-tip-axis-corrections.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\umbrella-tip-axis-corrections.prompt.md",
+      "Sha256": "FB389E191CBFBF4075458D35849440D759F7E9FC9A05CAB805FFBEA07C40C573"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\yijun_09_phone_concerned_v02.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\yijun_09_phone_concerned_v02.prompt.md",
+      "Sha256": "71A9F0C786E2C3BAD2971802D2DE751BDA4B01169A46C8DDAAAE5E99F9C069DB"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\yijun_act01_welcome_v01.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\yijun_act01_welcome_v01.prompt.md",
+      "Sha256": "B7C834EF2D87358E27EAED2FB6072390D3D507886128848F163664670C465FC7"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\yijun_act01_welcome_v02.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\yijun_act01_welcome_v02.prompt.md",
+      "Sha256": "5229C47C8EF778FF1959EB92925BA8E9CF7FDB628D8234B1020C8AAEB33949A2"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\yijun_act01_welcome_v03.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\chen_yijun\\prompts\\yijun_act01_welcome_v03.prompt.md",
+      "Sha256": "0E6387AB427F271A53E7618A917541F94A3ECA53FDFE214F9B6255B6A67F36C6"
+    },
+    {
+      "Source": "C:\\Codex\\Information_Security_Game\\assets\\characters\\xu_yinghe\\yinghe_act01_explain_v01.prompt.md",
+      "Destination": "C:\\Codex\\Information_Security_Game\\assets\\characters\\xu_yinghe\\prompts\\yinghe_act01_explain_v01.prompt.md",
+      "Sha256": "04BB70D8851D6BE24AEC02EEB5BBF9BAB7BF57C24F02CCC8A0E891D2CD7BC303"
+    }
+  ]
+}

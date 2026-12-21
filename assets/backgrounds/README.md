@@ -1,6 +1,6 @@
 # 序幕與第一幕｜RWD 背景
 
-[開啟裁切預覽](preview.html)｜[圖片清單](manifest.json)｜[生成提示詞](generation-prompts.md)
+[開啟裁切預覽](preview.html)｜[圖片清單](manifest.json)｜[生成提示詞](prompts/generation-prompts.md)
 
 ## 目前選用
 
