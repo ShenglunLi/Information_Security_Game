@@ -2,6 +2,10 @@
 
 視覺小說型資安教學遊戲的最小可行版本。使用原生 HTML、CSS、JavaScript，無外部套件、無建置步驟。
 
+**下次接續先讀：[2026-12-21 進度日誌](docs/progress/2026-12-21.md)。**
+
+[立繪素材索引](assets/characters/README.md)｜[舊版立繪備份](backup/characters/2026-12-21/README.md)
+
 ## 開始試玩
 
 最簡單：直接用瀏覽器開啟專案根目錄的 **index.html**，即可閱讀。
