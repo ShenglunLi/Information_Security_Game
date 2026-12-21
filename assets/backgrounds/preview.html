@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>序幕與第一幕｜RWD 背景裁切預覽</title>
+<link rel="stylesheet" href="responsive-backgrounds.css">
+<style>
+*{box-sizing:border-box}body{margin:0;padding:28px;background:#f0ede7;color:#302f32;font:15px/1.65 system-ui,sans-serif}main{max-width:1260px;margin:auto}h1{font-size:25px;margin:0 0 8px}h2{font-size:17px;margin:0 0 12px}header p{max-width:900px;color:#5c5b60;margin:8px 0}nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 0 22px}select{font:inherit;padding:7px 9px;background:#fff;border:1px solid #bdb9b2;border-radius:6px}label{display:flex;gap:7px;align-items:center}.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:22px;align-items:start}.card{min-width:0;background:#fffdf9;border:1px solid #d9d4cb;border-radius:12px;padding:16px}.wide{grid-column:1/-1}.frame{width:100%;aspect-ratio:var(--ratio);border-radius:5px}.phone .frame{max-width:260px;margin:auto}.master .frame{max-width:420px;margin:auto}.caption{font-size:13px;color:#68646a;margin:10px 0 0}.actor{position:absolute;z-index:1;height:96%;width:auto;max-width:none;left:50%;bottom:0;transform:translateX(-50%);display:none;pointer-events:none}.dialogue{position:absolute;z-index:2;bottom:3%;left:4%;right:4%;padding:clamp(8px,1.6vw,18px);border:1px solid #ffffff6b;border-radius:8px;background:#1b2534d9;color:white;min-height:22%;font-size:clamp(11px,1.2vw,17px);box-shadow:0 2px 12px #0002}.phone .dialogue{font-size:12px;min-height:21%}.safe{display:none;position:absolute;z-index:3;left:30%;top:25%;width:40%;height:50%;border:2px dashed #ffecb0;background:#fff5cf18;pointer-events:none}.safe span{position:absolute;top:0;left:0;white-space:nowrap;font-size:12px;padding:2px 5px;color:#fff;background:#27364dc9}.show-safe .safe{display:block}.hide-dialogue .dialogue{display:none}.master .actor,.master .dialogue{display:none!important}footer{margin-top:20px;color:#625f63;font-size:13px}a{color:#315a75}@media(max-width:680px){body{padding:16px}.grid{grid-template-columns:1fr}.wide{grid-column:auto}h1{font-size:22px}.phone .frame{max-width:280px}}
+</style></head>
+<body><main>
+<header><h1>序幕與第一幕｜RWD 背景裁切預覽</h1><p>各預覽共用同一張正方形母圖，以 cover、center center 即時裁切。切換場景後，可檢查手機直向與電腦橫向是否仍保留場景辨識度。</p><p id="description"></p></header>
+<nav aria-label="預覽設定">
+<label>場景<select id="scene"><option value="0">序幕・雨天車站</option><option value="1">第一幕・上午辦公室</option></select></label>
+<label>人物疊圖<select id="character"><option value="">不顯示</option><option value="../characters/chen_yijun/yijun_act01_welcome_v03.png">怡君・遞毛巾</option><option value="../characters/xu_yinghe/yinghe_act01_explain_v01.png">映禾・帳號設定說明</option></select></label>
+<label><input id="dialogue" type="checkbox" checked>對話框位置示意</label>
+<label><input id="safe" type="checkbox">母圖中央構圖參考區</label>
+</nav>
+<div class="grid">
+<section class="card wide"><h2>電腦橫向｜16:9</h2><div class="vn-scene frame" style="--ratio:16/9"><img class="vn-background" alt=""><img class="actor" alt=""><div class="dialogue"></div></div><p class="caption">上下裁切；保留完整水平寬度。</p></section>
+<section class="card"><h2>平板｜4:3</h2><div class="vn-scene frame" style="--ratio:4/3"><img class="vn-background" alt=""><img class="actor" alt=""><div class="dialogue"></div></div><p class="caption">少量上下裁切。</p></section>
+<section class="card phone"><h2>長螢幕手機｜9:19.5</h2><div class="vn-scene frame" style="--ratio:9/19.5"><img class="vn-background" alt=""><img class="actor" alt=""><div class="dialogue"></div></div><p class="caption">保留母圖中央約 46.15% 的寬度。</p></section>
+<section class="card master"><h2>完整母圖｜1:1</h2><div class="vn-scene frame" style="--ratio:1"><img class="vn-background" alt=""><div class="safe"><span>中央構圖參考區</span></div></div><p class="caption"><a id="download" download>下載目前母圖 PNG</a> · 原始尺寸 1254 × 1254。</p></section>
+<section class="card phone"><h2>一般手機｜9:16</h2><div class="vn-scene frame" style="--ratio:9/16"><img class="vn-background" alt=""><img class="actor" alt=""><div class="dialogue"></div></div><p class="caption">保留母圖中央 56.25% 的寬度。</p></section>
+</div><footer>本頁是素材裁切與疊圖預覽，未修改原始圖檔。人物為獨立透明 PNG；一次顯示一位供檢視遮擋。車站採使用者最後提供的沿月台視角參考。</footer>
+</main><script>
+const scenes=[{"id":"prologue-station","title":"序幕｜清晨雨天車站","file":"bg_prologue_station_rain_morning_v04.png","width":1254,"height":1254,"objectPosition":"50% 50%","description":"依使用者月台照片重製，沿軌道望向遠方；電纜沿鐵軌延伸，清晨陰雨、濕地反光。","dialogue":"父親留下的東西並不多。"},{"id":"act01-office","title":"第一幕｜上午辦公室","file":"bg_act01_office_morning_v01.png","width":1254,"height":1254,"objectPosition":"50% 50%","description":"雨天上午的保經辦公室，中央工作站、窗光及植栽保留辨識度。","dialogue":"「你就是林以澄？」"}];
+const sceneSelect=document.getElementById('scene');
+const characterSelect=document.getElementById('character');
+function update(){
+ const s=scenes[Number(sceneSelect.value)];
+ document.querySelectorAll('.vn-background').forEach(image=>{image.src=s.file;image.alt=s.title;image.style.objectPosition=s.objectPosition;});
+ document.querySelectorAll('.dialogue').forEach(box=>{box.textContent=s.dialogue;});
+ document.getElementById('description').textContent=s.description;
+ document.getElementById('download').href=s.file;
+ document.querySelectorAll('.actor').forEach(image=>{const selected=characterSelect.value;if(selected){image.src=selected;image.alt=characterSelect.selectedOptions[0].textContent;}else{image.removeAttribute('src');image.alt='';}image.style.display=selected?'block':'none';});
+ document.body.classList.toggle('show-safe',document.getElementById('safe').checked);
+ document.body.classList.toggle('hide-dialogue',!document.getElementById('dialogue').checked);
+}
+document.querySelectorAll('select,input').forEach(input=>input.addEventListener('change',update));update();
+</script></body></html>

@@ -1,0 +1,41 @@
+{
+  "format": "PNG",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "rendering": {
+    "fit": "cover",
+    "position": "50% 50%",
+    "testedByConstructionRatios": [
+      "16:9",
+      "4:3",
+      "9:16",
+      "9:19.5"
+    ],
+    "note": "比例預覽由 HTML/CSS 提供，尚未完成使用者視覺驗收。"
+  },
+  "scenes": [
+    {
+      "id": "prologue-station",
+      "title": "序幕｜清晨雨天車站",
+      "file": "bg_prologue_station_rain_morning_v04.png",
+      "width": 1254,
+      "height": 1254,
+      "objectPosition": "50% 50%",
+      "description": "依使用者月台照片重製，沿軌道望向遠方；電纜沿鐵軌延伸，清晨陰雨、濕地反光。",
+      "dialogue": "父親留下的東西並不多。"
+    },
+    {
+      "id": "act01-office",
+      "title": "第一幕｜上午辦公室",
+      "file": "bg_act01_office_morning_v01.png",
+      "width": 1254,
+      "height": 1254,
+      "objectPosition": "50% 50%",
+      "description": "雨天上午的保經辦公室，中央工作站、窗光及植栽保留辨識度。",
+      "dialogue": "「你就是林以澄？」"
+    }
+  ]
+}
+

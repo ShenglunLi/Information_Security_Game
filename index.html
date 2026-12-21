@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#182c3c"><meta name="description" content="雨停之前，請先確認——關於信任與資安的職場視覺小說。">
+<title>雨停之前，請先確認｜試玩版</title><link rel="icon" href="data:,"><link rel="stylesheet" href="styles/game.css">
+<script defer src="src/story.js"></script><script defer src="src/engine.js"></script><script defer src="src/app.js"></script>
+</head>
+<body>
+<main id="game" class="game" aria-label="雨停之前，請先確認">
+<img id="background" class="background" src="assets/backgrounds/bg_prologue_station_rain_morning_v04.png" alt="">
+<div class="scene-shade" aria-hidden="true"></div><div class="frame-line" aria-hidden="true"></div>
+<section id="title-screen" class="title-screen">
+  <div class="title-top"><span class="eyebrow">晴川保經 · 原創視覺小說</span><span class="edition">PROLOGUE + CHAPTER 01</span></div>
+  <div class="title-content">
+    <span class="chapter-overline"><span class="gold-line"></span> 那些交到我們手上的明天</span>
+    <h1>雨停之前，<br><span>請先確認</span><span class="title-dot">。</span></h1>
+    <p class="title-description">有人把一份文件交給你。<br>也有人，把往後的日子交給你。</p>
+    <div class="title-actions">
+      <button id="start-button" class="primary-button">開始故事 <span aria-hidden="true">↗</span></button>
+      <button id="chapter-button" class="text-button">從第一章開始 <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+  <div class="title-bottom"><span>一段關於信任、選擇與守護的故事</span></div>
+</section>
+<section id="play-screen" class="play-screen" hidden>
+  <header class="play-header">
+    <button id="home-button" class="brand-button" aria-label="返回標題">雨停之前<span>，請先確認</span></button>
+    <div class="scene-info"><span id="chapter-label"></span><span>·</span><span id="location-label"></span></div>
+    <button id="controls-home" class="header-home">返回標題 ↗</button>
+    <span class="trial-badge">試玩版</span>
+  </header>
+  <p id="opening-hint" class="opening-hint" role="status" hidden>點擊畫面或按空白鍵繼續</p>
+  <div class="character-stage" aria-hidden="true"><div id="character-wrap" class="character-wrap"><img id="character" class="character" alt="" draggable="false"></div></div>
+  <section id="chapter-card" class="chapter-card" hidden><span id="chapter-number" class="eyebrow"></span><h2 id="chapter-title"></h2><p id="chapter-subtitle"></p><button id="chapter-enter" class="chapter-enter">繼續</button></section>
+  <section id="dialogue" class="dialogue" aria-label="劇情對話" hidden>
+    <div id="dialogue-heading" class="dialogue-heading"><span id="speaker" class="speaker"></span></div>
+    <p id="dialogue-text" class="dialogue-text"></p><span id="screenreader-line" class="sr-only" aria-live="polite"></span>
+    <div class="dialogue-footer"><div class="dialogue-actions"><button id="back-button" class="back-button">上一句</button><button id="advance-button" class="advance-button">繼續</button></div></div>
+  </section>
+  <section id="ending" class="ending" hidden>
+    <span class="eyebrow">CHAPTER 01 · COMPLETE</span><h2>把自己的門關好。</h2>
+    <p>雨還沒停。<br>但你已經知道，可以向誰開口。</p>
+    <div class="ending-divider"></div><p class="ending-caption">序章與第一章試玩結束<br>下午的客戶會面，留待下一段故事。</p>
+    <div class="ending-actions"><button id="replay-button" class="primary-button">重玩第一章 <span aria-hidden="true">↻</span></button><button id="ending-home" class="text-button">回到標題</button></div>
+    <small>本次內容對應原稿序幕與第一幕。</small>
+  </section>
+</section>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript><div class="noscript">請啟用 JavaScript 以閱讀互動劇情。</div></noscript>
+</main>
+</body>
+</html>
