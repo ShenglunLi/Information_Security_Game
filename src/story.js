@@ -20,8 +20,8 @@
   };
   const chapters = {
     prologue: { name: '序章', number: 'PROLOGUE', title: '有人把明天交給你', subtitle: '清晨的月台，雨還沒有停。', location: '車站月台 · 清晨', start: 'prologue-intro', background: 'station' },
-    chapter1: { name: '第一章', number: 'CHAPTER 01', title: '雨傘借給沒有準備的人', subtitle: '晴川保經，你的第一個星期一。', location: '晴川保經 · 上午', start: 'chapter1-intro', background: 'office' },
-    chapter2: { name: '第二章', number: 'CHAPTER 02', title: '長得很像的門', subtitle: '熟悉的標誌，陌生的入口。', location: '晴川保經 · 上午十一點四十分', start: 'chapter2-intro', background: 'office' }
+    chapter1: { name: '第一章', number: 'CHAPTER 01', title: '雨傘借給沒有準備的人', subtitle: '晴川保經，你的第一個星期一。', location: '晴川保經 · 上午', start: 'chapter1-intro', background: 'office', interlude: { elapsed: '三年後', place: '晴川保經辦公室' } },
+    chapter2: { name: '第二章', number: 'CHAPTER 02', title: '長得很像的門', subtitle: '熟悉的標誌，陌生的入口。', location: '晴川保經 · 上午十一點四十分', start: 'chapter2-intro', background: 'office', interlude: { elapsed: '一週後', place: '晴川保經辦公室' } }
   };
   const nodes = {};
   function addSequence(chapter, entries, lastNext) {
@@ -29,7 +29,7 @@
       nodes[entry.id] = { type: 'line', chapter, ...entry, next: entries[i + 1]?.id || lastNext };
     });
   }
-  nodes['prologue-intro'] = { type: 'chapter', chapter: 'prologue', next: 'p01' };
+  nodes['prologue-intro'] = { type: 'scene', chapter: 'prologue', next: 'p01' };
   addSequence('prologue', [
     { id: 'p01', text: '父親留下的東西並不多。' },
     { id: 'p02', text: '一只走慢三分鐘的手錶、一疊收據，還有一張被摺過四次的保單。' },
@@ -43,16 +43,21 @@
     { id: 'p10', speaker: '林以澄', role: '你', text: '「我想成為能替別人把事情整理好的人。」' },
     { id: 'p11', text: '當時我以為，整理好，就是不要讓人等待。' }
   ], 'chapter1-intro');
-  nodes['chapter1-intro'] = { type: 'chapter', chapter: 'chapter1', next: 'c01' };
+  nodes['chapter1-intro'] = { type: 'scene', chapter: 'chapter1', next: 'c01' };
   addSequence('chapter1', [
     { id: 'c01', text: '推開晴川的門，雨傘收攏的聲音落在腳邊。辦公室裡，比月台暖了一些。' },
     { id: 'c02', character: 'yijunTowel', speaker: '陳怡君', role: '資深業務同事', text: '「你就是林以澄？」' },
     { id: 'c03', character: 'yijunTowel', text: '她遞來一條乾毛巾，袖口繡著很小的黃色花朵。' },
+    { id: 'c03-intro', character: 'yijunTowel', speaker: '林以澄', role: '內心獨白', text: '陳怡君。報到通知上寫著，這位資深業務同事會帶我熟悉工作。我原本把幾個問題都背好了，見面時卻只顧著擦乾頭髮。' },
+    { id: 'c03-observe', character: 'yijunTowel', speaker: '林以澄', role: '內心獨白', text: '她的深棕長髮垂在米白色外套旁，遞出毛巾時，先替我讓開了進門的位置。我低頭看著自己滴水的袖口，總算敢把一直僵著的肩膀放下來。' },
     { id: 'c04', character: 'yijunTowel', speaker: '林以澄', role: '你', text: '「謝謝。這也是新人配備？」' },
     { id: 'c05', character: 'yijunPlayful', speaker: '陳怡君', role: '資深業務同事', text: '「不是。新人配備只有帳號、識別證，還有月底看不懂的報表。」' },
     { id: 'c06', character: 'yijunGentle', text: '她把椅子往旁邊挪了半格。' },
     { id: 'c07', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「坐這裡。下午會漏光進來，冬天很好看。」' },
+    { id: 'c07-observe', character: 'yijunGentle', speaker: '林以澄', role: '內心獨白', text: '我順著她的手看向窗邊。來之前，我只想過座位離主管多遠、電話該怎麼接；她卻先告訴我，這裡什麼時候會有陽光。' },
     { id: 'c08', character: 'yinghe', text: '另一側，映禾把一張帳號啟用說明放在桌上。' },
+    { id: 'c08-intro', character: 'yinghe', speaker: '林以澄', role: '內心獨白', text: '許映禾，負責公司的資訊與行政管理。剛才領識別證時，我已經在簽收單上看過她的名字，沒想到連電腦和帳號也是她先替我準備好的。' },
+    { id: 'c08-observe', character: 'yinghe', speaker: '林以澄', role: '內心獨白', text: '她留著俐落的黑色短髮，銀框眼鏡後的目光在我和螢幕之間停了停。我坐正了一點。她沒有催，只把說明紙轉到我看得清楚的方向。' },
     { id: 'c09', character: 'yinghe', speaker: '許映禾', role: '資訊與行政管理專員', text: '「公司系統從這裡進。先設定專用密碼，再完成多因素驗證。密碼管理工具已經裝好了。」' },
     { id: 'c10', character: 'yinghe', speaker: '林以澄', role: '你', text: '「我原本有一組很熟的——」' },
     { id: 'c11', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員', text: '「留給原本那個帳號。」' },
@@ -63,6 +68,7 @@
     { id: 'c14', character: 'yinghePoint', speaker: '許映禾', role: '資訊與行政管理專員', text: '「遇到可疑訊息，或不小心做了什麼，從這裡找我。急的話直接打電話。」' },
     { id: 'c15', character: 'yingheTalk', speaker: '林以澄', role: '你', text: '「如果最後只是我想太多？」' },
     { id: 'c16', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員', text: '「那就花五分鐘確認。比花五天猜測好。」' },
+    { id: 'c16-observe', character: 'yingheTalk', speaker: '林以澄', role: '內心獨白', text: '我又看了一眼那個通報按鈕。剛才還擔心，問得太多會不會顯得什麼都不懂；聽她這樣說，我把原本想關掉的說明頁留在了螢幕上。' },
     { id: 'c17', character: 'yijunGentle', text: '桌面另一端，怡君的手機亮起。' },
     { id: 'c18', character: 'yijunGentle', speaker: '陳月琴', role: '手機訊息', text: '「醫院說資料可以領了，下午方便嗎？」' },
     { id: 'c19', character: 'yijunGentle', text: '她回覆之前，先看了一眼行事曆。' },
@@ -72,12 +78,43 @@
     { id: 'c23', character: 'yijunFocused', text: '她指了指我螢幕上尚未完成的設定。' },
     { id: 'c24', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「把自己的門關好。」' }
   ], 'chapter2-intro');
-  nodes['chapter2-intro'] = { type: 'chapter', chapter: 'chapter2', next: 'd01' };
+  nodes['c12'].next = 'security-question-intro';
+  nodes['security-question-intro'] = {
+    type: 'line', chapter: 'chapter1', character: 'yingheTalk', speaker: '許映禾',
+    text: '「目前為止有問題想問嗎？」', next: 'security-questions'
+  };
+  nodes['security-questions'] = {
+    type: 'choice', chapter: 'chapter1', text: '目前為止有問題想問嗎？',
+    choices: [
+      { label: '什麼是多因素驗證？', next: 'mfa-explain-01', usedFlag: 'askedMfa', set: { askedMfa: true } },
+      { label: '密碼管理工具？', next: 'password-manager-01', usedFlag: 'askedPasswordManager', set: { askedPasswordManager: true } },
+      { label: '為什麼不能沿用之前的密碼？', next: 'password-reuse-01', usedFlag: 'askedPasswordReuse', set: { askedPasswordReuse: true } },
+      { label: '沒有問題，收到！', next: 'c13' }
+    ]
+  };
+  addSequence('chapter1', [
+    { id: 'mfa-explain-01', character: 'yingheTalk', speaker: '許映禾', text: '「多因素驗證，也有人叫多因子驗證。意思是登入時，要用兩種以上不同類型的證明，確認操作的人是你。」' },
+    { id: 'mfa-explain-02', character: 'yingheTalk', speaker: '許映禾', text: '「像密碼是你知道的東西，手機上的驗證器則可以證明你持有那部裝置。指紋也是一種。輸入兩組密碼，仍然只是同一類。」' },
+    { id: 'mfa-explain-03', character: 'yingheTalk', speaker: '許映禾', text: '「如果突然收到不是你發起的登入驗證，先不要核准，直接找我確認。驗證碼也不要交給別人。」' }
+  ], 'security-questions');
+  addSequence('chapter1', [
+    { id: 'password-manager-01', character: 'yingheTalk', speaker: '許映禾', text: '「它可以替不同帳號產生、保存不同的長密碼，需要登入時再協助填入。你就不用為了記得住，每個地方都用同一組。」' },
+    { id: 'password-manager-02', character: 'yingheTalk', speaker: '許映禾', text: '「不過，用來解鎖管理工具的主密碼要獨立、夠長，也要保護好。公司的帳號請用公司核准的工具，照啟用說明完成設定。」' },
+    { id: 'password-manager-03', character: 'yingheTalk', speaker: '許映禾', text: '「如果工具沒有像平常一樣填入密碼，先確認網址與登入入口。密碼管理工具能幫忙，但查證與通報還是要做。」' }
+  ], 'security-questions');
+  addSequence('chapter1', [
+    { id: 'password-reuse-01', character: 'yingheTalk', speaker: '許映禾', text: '「如果別的網站曾經外洩你用過的密碼，公司帳號又用同一組，就可能一起受到影響。你不一定會立刻知道那個網站出過事。」' },
+    { id: 'password-reuse-02', character: 'yingheTalk', speaker: '許映禾', text: '「所以每個帳號都要有不同的密碼，公司帳號也不要沿用私人帳號的。只在舊密碼後面加個數字或公司名稱，仍然容易被猜到。」' },
+    { id: 'password-reuse-03', character: 'yingheTalk', speaker: '許映禾', text: '「不用全部靠自己記。讓密碼管理工具產生並保存不同的長密碼，再搭配多因素驗證，就能減少一個帳號出事、其他帳號也跟著受影響的風險。」' }
+  ], 'security-questions');
+  nodes['chapter2-intro'] = { type: 'scene', chapter: 'chapter2', next: 'd01' };
   addSequence('chapter2', [
-    { id: 'd01', text: '上午十一點四十分。電子郵件跳出通知。' },
+    { id: 'd01', text: '到職後的第二個星期一，上午十一點四十分。電子郵件跳出通知。' },
     { id: 'd02', text: '主旨：合作保險公司作業平台升級——請於今日完成驗證\n\n內文：逾時未更新，將暫停案件送件權限。請由下方入口登入。' },
     { id: 'd03', text: '信末有熟悉的公司標誌，也寫著主管的名字。' },
     { id: 'd04', character: 'mingda', text: '明達手裡拿著杯子，看了一眼時間。' },
+    { id: 'd04-intro', character: 'mingda', speaker: '林以澄', role: '內心獨白', text: '周明達，負責我們這組的業務主管，第一次見面就覺得這位大叔似曾相識。這一週的晨會，他總是拿著那只杯子，一邊聽進度，一邊把下午要送的案件圈出來。' },
+    { id: 'd04-observe', character: 'mingda', speaker: '林以澄', role: '內心獨白', text: '前幾天有件補件卡住，他替同事打了幾通電話，才回頭提醒我們下次提早處理。聽見他催進度，我也下意識想先把手上的事做完。' },
     { id: 'd05', character: 'mingda', speaker: '周明達', text: '「下午的案件別卡住，能先處理的就先處理。」' },
     { id: 'd06', text: '我把游標移到按鈕上。' },
     { id: 'd07', text: '顯示的網址與平常使用的不同。' },

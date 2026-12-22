@@ -1,0 +1,1036 @@
+{
+  "title": "雨停之前，請先確認｜完整六幕分支編輯圖",
+  "scope": "完整六幕、三個結局與角色尾聲；僅事件、選項、結果與自動條件",
+  "sourceFiles": [
+    "雨停之前，請先確認_第一版腳本.md",
+    "src/story.js"
+  ],
+  "groups": [
+    {
+      "id": "prologue",
+      "title": "序幕｜有人把明天交給你",
+      "status": "已實作",
+      "rows": [
+        [
+          "pLoss"
+        ],
+        [
+          "pHelp"
+        ],
+        [
+          "pCareer"
+        ],
+        [
+          "timeThreeYears"
+        ]
+      ]
+    },
+    {
+      "id": "actOne",
+      "title": "第一幕｜雨傘借給沒有準備的人",
+      "status": "已實作",
+      "rows": [
+        [
+          "cArrival"
+        ],
+        [
+          "cAccount"
+        ],
+        [
+          "cReporting"
+        ],
+        [
+          "cClient"
+        ],
+        [
+          "timeOneWeek"
+        ]
+      ]
+    },
+    {
+      "id": "actTwo",
+      "title": "第二幕｜長得很像的門",
+      "status": "已實作",
+      "rows": [
+        [
+          "dMail"
+        ],
+        [
+          "qOne"
+        ],
+        [
+          "qOneA",
+          "qOneB"
+        ],
+        [
+          "rOneA",
+          "rOneB"
+        ],
+        [
+          "mergeTwo"
+        ]
+      ]
+    },
+    {
+      "id": "actThree",
+      "title": "第三幕｜照片裡的人，照片外的人",
+      "status": "腳本規劃・尚未實作",
+      "rows": [
+        [
+          "eRequest"
+        ],
+        [
+          "qTwo"
+        ],
+        [
+          "qTwoA",
+          "qTwoB"
+        ],
+        [
+          "rTwoA",
+          "rTwoB"
+        ],
+        [
+          "mergeThree"
+        ]
+      ]
+    },
+    {
+      "id": "actFour",
+      "title": "第四幕｜你最想先告訴誰",
+      "status": "腳本規劃・尚未實作",
+      "rows": [
+        [
+          "qThree"
+        ],
+        [
+          "qThreeA",
+          "qThreeB",
+          "qThreeC"
+        ],
+        [
+          "rThreeA",
+          "rThreeB",
+          "rThreeC"
+        ],
+        [
+          "followFourA",
+          "followFourB",
+          "followFourC"
+        ],
+        [
+          "mergeFour"
+        ]
+      ]
+    },
+    {
+      "id": "actFive",
+      "title": "第五幕｜主管的聲音",
+      "status": "腳本規劃・尚未實作",
+      "rows": [
+        [
+          "fCall"
+        ],
+        [
+          "qFour"
+        ],
+        [
+          "qFourA",
+          "qFourB"
+        ],
+        [
+          "rFourA",
+          "rFourB"
+        ],
+        [
+          "mergeFive"
+        ]
+      ]
+    },
+    {
+      "id": "actSix",
+      "title": "第六幕｜今天還沒有結束",
+      "status": "腳本規劃・尚未實作",
+      "rows": [
+        [
+          "qFive"
+        ],
+        [
+          "qFiveA",
+          "qFiveB"
+        ],
+        [
+          "riskGate",
+          "rFiveB"
+        ],
+        [
+          "toEndingOne",
+          "toEndingTwo",
+          "toEndingThree"
+        ]
+      ]
+    },
+    {
+      "id": "endingOne",
+      "title": "結局一｜確認之後的明天",
+      "status": "腳本規劃・尚未實作",
+      "rows": [
+        [
+          "endingOne"
+        ],
+        [
+          "tailGate"
+        ],
+        [
+          "tailYinghe",
+          "tailYijun",
+          "tailNone"
+        ],
+        [
+          "finishOne"
+        ]
+      ]
+    },
+    {
+      "id": "endingTwo",
+      "title": "結局二｜尚未修好的晴天",
+      "status": "腳本規劃・尚未實作",
+      "rows": [
+        [
+          "endingTwo"
+        ],
+        [
+          "reportGate"
+        ],
+        [
+          "earlyReport",
+          "lateReport"
+        ],
+        [
+          "finishTwo"
+        ]
+      ]
+    },
+    {
+      "id": "endingThree",
+      "title": "結局三｜被延後的明天",
+      "status": "腳本規劃・尚未實作",
+      "rows": [
+        [
+          "endingThree"
+        ],
+        [
+          "retryChoice"
+        ],
+        [
+          "retryYes",
+          "retryNo"
+        ],
+        [
+          "reviewFinish"
+        ]
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pLoss",
+      "text": "父親過世，留下保單與待辦文件",
+      "kind": "event",
+      "group": "prologue"
+    },
+    {
+      "id": "pHelp",
+      "text": "保險經紀人協助家屬整理文件",
+      "kind": "event",
+      "group": "prologue"
+    },
+    {
+      "id": "pCareer",
+      "text": "以澄應徵晴川保經",
+      "kind": "event",
+      "group": "prologue"
+    },
+    {
+      "id": "timeThreeYears",
+      "text": "三年後\n晴川保經辦公室",
+      "kind": "transition",
+      "group": "prologue"
+    },
+    {
+      "id": "cArrival",
+      "text": "新人報到，怡君安排座位",
+      "kind": "event",
+      "group": "actOne"
+    },
+    {
+      "id": "cAccount",
+      "text": "映禾交付帳號啟用與安全設定說明",
+      "kind": "event",
+      "group": "actOne"
+    },
+    {
+      "id": "cReporting",
+      "text": "確認可疑訊息的通報管道",
+      "kind": "event",
+      "group": "actOne"
+    },
+    {
+      "id": "cClient",
+      "text": "收到陳月琴訊息，安排下午拜訪",
+      "kind": "event",
+      "group": "actOne"
+    },
+    {
+      "id": "timeOneWeek",
+      "text": "一週後\n晴川保經辦公室",
+      "kind": "transition",
+      "group": "actOne"
+    },
+    {
+      "id": "dMail",
+      "text": "收到平台升級郵件\n網址異常，同時面臨主管催促",
+      "kind": "event",
+      "group": "actTwo"
+    },
+    {
+      "id": "qOne",
+      "text": "選項一\n如何處理郵件？",
+      "kind": "decision",
+      "group": "actTwo"
+    },
+    {
+      "id": "qOneA",
+      "text": "A｜由既有書籤登入\n使用既有聯絡方式查證",
+      "kind": "option",
+      "group": "actTwo"
+    },
+    {
+      "id": "qOneB",
+      "text": "B｜相信主管催促\n先由信中入口登入",
+      "kind": "option",
+      "group": "actTwo"
+    },
+    {
+      "id": "rOneA",
+      "text": "確認合作方未寄信\n依公司流程回報可疑郵件",
+      "kind": "result",
+      "group": "actTwo"
+    },
+    {
+      "id": "rOneB",
+      "text": "已輸入帳密，未核准驗證\n帳密疑似外洩，尚未處理",
+      "kind": "risk",
+      "sets": {
+        "credentialRisk": true
+      },
+      "group": "actTwo"
+    },
+    {
+      "id": "mergeTwo",
+      "text": "接續客戶會面\n保留已發生的帳密風險",
+      "kind": "handoff",
+      "group": "actTwo"
+    },
+    {
+      "id": "eRequest",
+      "text": "早餐店會面\n自稱客戶女兒的新帳號索取文件",
+      "kind": "event",
+      "group": "actThree"
+    },
+    {
+      "id": "qTwo",
+      "text": "選項二\n如何提供客戶資料？",
+      "kind": "decision",
+      "group": "actThree"
+    },
+    {
+      "id": "qTwoA",
+      "text": "A｜核對身分與客戶意願\n依授權範圍提供必要資料",
+      "kind": "option",
+      "group": "actThree"
+    },
+    {
+      "id": "qTwoB",
+      "text": "B｜整包文件上傳個人雲端\n建立任何人可開啟的連結",
+      "kind": "option",
+      "group": "actThree"
+    },
+    {
+      "id": "rTwoA",
+      "text": "保留客戶決定權\n依核准方式與程序傳送",
+      "kind": "result",
+      "group": "actThree"
+    },
+    {
+      "id": "rTwoB",
+      "text": "發現帳號身分有疑慮\n客戶資料疑似外洩，尚未處理",
+      "kind": "risk",
+      "sets": {
+        "dataRisk": true
+      },
+      "group": "actThree"
+    },
+    {
+      "id": "mergeThree",
+      "text": "回程公車\n依既有事件顯示驗證通知或分享連結",
+      "kind": "handoff",
+      "group": "actThree"
+    },
+    {
+      "id": "qThree",
+      "text": "選項三\n現在向誰說明經過？",
+      "kind": "decision",
+      "group": "actFour"
+    },
+    {
+      "id": "qThreeA",
+      "text": "A｜立即聯絡映禾\n完整說明經過或確認流程",
+      "kind": "option",
+      "group": "actFour"
+    },
+    {
+      "id": "qThreeB",
+      "text": "B｜先向怡君坦白\n一起立即聯絡映禾",
+      "kind": "option",
+      "group": "actFour"
+    },
+    {
+      "id": "qThreeC",
+      "text": "C｜暫不說明\n回公司後自行處理",
+      "kind": "option",
+      "group": "actFour"
+    },
+    {
+      "id": "rThreeA",
+      "text": "記錄：即時通報\n開啟映禾尾聲",
+      "kind": "result",
+      "sets": {
+        "reportedPromptly": true,
+        "epilogue": "yinghe"
+      },
+      "group": "actFour"
+    },
+    {
+      "id": "rThreeB",
+      "text": "記錄：即時通報\n開啟怡君尾聲",
+      "kind": "result",
+      "sets": {
+        "reportedPromptly": true,
+        "epilogue": "yijun"
+      },
+      "group": "actFour"
+    },
+    {
+      "id": "rThreeC",
+      "text": "記錄：未即時通報\n保留既有風險；未開啟角色尾聲",
+      "kind": "risk",
+      "sets": {
+        "reportedPromptly": false,
+        "epilogue": null
+      },
+      "group": "actFour"
+    },
+    {
+      "id": "followFourA",
+      "text": "有風險：依流程處置\n無風險：確認後續流程",
+      "kind": "result",
+      "group": "actFour"
+    },
+    {
+      "id": "followFourB",
+      "text": "有風險：依流程處置\n無風險：確認核對與授權流程",
+      "kind": "result",
+      "group": "actFour"
+    },
+    {
+      "id": "followFourC",
+      "text": "有風險：自行刪信或關閉連結\n未完整留存或通報；無風險：未詢問",
+      "kind": "risk",
+      "group": "actFour"
+    },
+    {
+      "id": "mergeFour",
+      "text": "接續傍晚事件\n處置與關閉連結不會消除事件歷史",
+      "kind": "handoff",
+      "group": "actFour"
+    },
+    {
+      "id": "fCall",
+      "text": "接到冒名主管來電\n要求變更理賠收款帳戶",
+      "kind": "event",
+      "group": "actFive"
+    },
+    {
+      "id": "qFour",
+      "text": "選項四\n是否先核對變更要求？",
+      "kind": "decision",
+      "group": "actFive"
+    },
+    {
+      "id": "qFourA",
+      "text": "A｜暫停變更\n用既有電話回撥主管並核對申請",
+      "kind": "option",
+      "group": "actFive"
+    },
+    {
+      "id": "qFourB",
+      "text": "B｜相信熟悉聲音\n先送變更申請，之後補確認",
+      "kind": "option",
+      "group": "actFive"
+    },
+    {
+      "id": "rFourA",
+      "text": "確認來電冒名\n依流程回報並暫停相關變更",
+      "kind": "result",
+      "group": "actFive"
+    },
+    {
+      "id": "rFourB",
+      "text": "未核對即送申請，覆核攔阻\n尚未撥款；仍記錄本次風險事件",
+      "kind": "risk",
+      "sets": {
+        "unverifiedChange": true
+      },
+      "group": "actFive"
+    },
+    {
+      "id": "mergeFive",
+      "text": "進入小會議室\n彙整全部事件時間軸",
+      "kind": "handoff",
+      "group": "actFive"
+    },
+    {
+      "id": "qFive",
+      "text": "選項五\n是否完整揭露所有經過？",
+      "kind": "decision",
+      "group": "actSix"
+    },
+    {
+      "id": "qFiveA",
+      "text": "A｜完整說明已知與不確定之處\n配合調查、聯繫與處置",
+      "kind": "option",
+      "group": "actSix"
+    },
+    {
+      "id": "qFiveB",
+      "text": "B｜只說已被發現的部分\n繼續保留其他細節",
+      "kind": "option",
+      "group": "actSix"
+    },
+    {
+      "id": "riskGate",
+      "text": "自動判定\n是否曾發生任一風險事件？",
+      "kind": "condition",
+      "group": "actSix"
+    },
+    {
+      "id": "rFiveB",
+      "text": "不論先前是否有風險\n隱瞞事件細節均進入結局三",
+      "kind": "risk",
+      "group": "actSix"
+    },
+    {
+      "id": "toEndingOne",
+      "text": "無風險事件\n進入結局一",
+      "kind": "handoff",
+      "group": "actSix"
+    },
+    {
+      "id": "toEndingTwo",
+      "text": "曾發生任一風險\n進入結局二",
+      "kind": "handoff",
+      "group": "actSix"
+    },
+    {
+      "id": "toEndingThree",
+      "text": "未完整揭露\n進入結局三",
+      "kind": "handoff",
+      "group": "actSix"
+    },
+    {
+      "id": "endingOne",
+      "text": "完整揭露且沒有三類風險事件\n客戶文件依程序送件",
+      "kind": "ending",
+      "group": "endingOne"
+    },
+    {
+      "id": "tailGate",
+      "text": "自動判定\n第四幕的選擇？",
+      "kind": "condition",
+      "group": "endingOne"
+    },
+    {
+      "id": "tailYinghe",
+      "text": "第四幕 A\n呈現映禾尾聲",
+      "kind": "result",
+      "group": "endingOne"
+    },
+    {
+      "id": "tailYijun",
+      "text": "第四幕 B\n呈現怡君尾聲",
+      "kind": "result",
+      "group": "endingOne"
+    },
+    {
+      "id": "tailNone",
+      "text": "第四幕 C\n不呈現角色專屬尾聲",
+      "kind": "result",
+      "group": "endingOne"
+    },
+    {
+      "id": "finishOne",
+      "text": "結局一完成\n確認之後的明天",
+      "kind": "ending",
+      "group": "endingOne"
+    },
+    {
+      "id": "endingTwo",
+      "text": "完整揭露且曾有風險事件\n持續調查、說明與修復",
+      "kind": "ending",
+      "group": "endingTwo"
+    },
+    {
+      "id": "reportGate",
+      "text": "自動判定\n是否曾即時通報？",
+      "kind": "condition",
+      "group": "endingTwo"
+    },
+    {
+      "id": "earlyReport",
+      "text": "第四幕 A 或 B\n團隊能較早開始處置；影響仍待調查",
+      "kind": "result",
+      "group": "endingTwo"
+    },
+    {
+      "id": "lateReport",
+      "text": "第四幕 C，於會議才完整揭露\n補查未通報期間的事件",
+      "kind": "risk",
+      "group": "endingTwo"
+    },
+    {
+      "id": "finishTwo",
+      "text": "結局二完成\n尚未修好的晴天",
+      "kind": "ending",
+      "group": "endingTwo"
+    },
+    {
+      "id": "endingThree",
+      "text": "未完整揭露，紀錄出現缺漏\n案件交由同事接手並重新核對",
+      "kind": "ending",
+      "group": "endingThree"
+    },
+    {
+      "id": "retryChoice",
+      "text": "結局三補述選項\n是否回到會議室？",
+      "kind": "decision",
+      "group": "endingThree"
+    },
+    {
+      "id": "retryYes",
+      "text": "回到選項五\n補上尚未說出的部分",
+      "kind": "option",
+      "group": "endingThree"
+    },
+    {
+      "id": "retryNo",
+      "text": "結束本次故事\n查看事件回顧",
+      "kind": "option",
+      "group": "endingThree"
+    },
+    {
+      "id": "reviewFinish",
+      "text": "本次故事結束\n查看事件回顧",
+      "kind": "ending",
+      "group": "endingThree"
+    }
+  ],
+  "edges": [
+    {
+      "from": "pLoss",
+      "to": "pHelp",
+      "label": ""
+    },
+    {
+      "from": "pHelp",
+      "to": "pCareer",
+      "label": ""
+    },
+    {
+      "from": "pCareer",
+      "to": "timeThreeYears",
+      "label": ""
+    },
+    {
+      "from": "timeThreeYears",
+      "to": "cArrival",
+      "label": ""
+    },
+    {
+      "from": "cArrival",
+      "to": "cAccount",
+      "label": ""
+    },
+    {
+      "from": "cAccount",
+      "to": "cReporting",
+      "label": ""
+    },
+    {
+      "from": "cReporting",
+      "to": "cClient",
+      "label": ""
+    },
+    {
+      "from": "cClient",
+      "to": "timeOneWeek",
+      "label": ""
+    },
+    {
+      "from": "timeOneWeek",
+      "to": "dMail",
+      "label": ""
+    },
+    {
+      "from": "dMail",
+      "to": "qOne",
+      "label": ""
+    },
+    {
+      "from": "qOne",
+      "to": "qOneA",
+      "label": ""
+    },
+    {
+      "from": "qOne",
+      "to": "qOneB",
+      "label": ""
+    },
+    {
+      "from": "qOneA",
+      "to": "rOneA",
+      "label": ""
+    },
+    {
+      "from": "rOneA",
+      "to": "mergeTwo",
+      "label": ""
+    },
+    {
+      "from": "qOneB",
+      "to": "rOneB",
+      "label": ""
+    },
+    {
+      "from": "rOneB",
+      "to": "mergeTwo",
+      "label": ""
+    },
+    {
+      "from": "mergeTwo",
+      "to": "eRequest",
+      "label": ""
+    },
+    {
+      "from": "eRequest",
+      "to": "qTwo",
+      "label": ""
+    },
+    {
+      "from": "qTwo",
+      "to": "qTwoA",
+      "label": ""
+    },
+    {
+      "from": "qTwo",
+      "to": "qTwoB",
+      "label": ""
+    },
+    {
+      "from": "qTwoA",
+      "to": "rTwoA",
+      "label": ""
+    },
+    {
+      "from": "rTwoA",
+      "to": "mergeThree",
+      "label": ""
+    },
+    {
+      "from": "qTwoB",
+      "to": "rTwoB",
+      "label": ""
+    },
+    {
+      "from": "rTwoB",
+      "to": "mergeThree",
+      "label": ""
+    },
+    {
+      "from": "mergeThree",
+      "to": "qThree",
+      "label": ""
+    },
+    {
+      "from": "qThree",
+      "to": "qThreeA",
+      "label": ""
+    },
+    {
+      "from": "qThreeA",
+      "to": "rThreeA",
+      "label": ""
+    },
+    {
+      "from": "rThreeA",
+      "to": "followFourA",
+      "label": ""
+    },
+    {
+      "from": "followFourA",
+      "to": "mergeFour",
+      "label": ""
+    },
+    {
+      "from": "qThree",
+      "to": "qThreeB",
+      "label": ""
+    },
+    {
+      "from": "qThreeB",
+      "to": "rThreeB",
+      "label": ""
+    },
+    {
+      "from": "rThreeB",
+      "to": "followFourB",
+      "label": ""
+    },
+    {
+      "from": "followFourB",
+      "to": "mergeFour",
+      "label": ""
+    },
+    {
+      "from": "qThree",
+      "to": "qThreeC",
+      "label": ""
+    },
+    {
+      "from": "qThreeC",
+      "to": "rThreeC",
+      "label": ""
+    },
+    {
+      "from": "rThreeC",
+      "to": "followFourC",
+      "label": ""
+    },
+    {
+      "from": "followFourC",
+      "to": "mergeFour",
+      "label": ""
+    },
+    {
+      "from": "mergeFour",
+      "to": "fCall",
+      "label": ""
+    },
+    {
+      "from": "fCall",
+      "to": "qFour",
+      "label": ""
+    },
+    {
+      "from": "qFour",
+      "to": "qFourA",
+      "label": ""
+    },
+    {
+      "from": "qFour",
+      "to": "qFourB",
+      "label": ""
+    },
+    {
+      "from": "qFourA",
+      "to": "rFourA",
+      "label": ""
+    },
+    {
+      "from": "rFourA",
+      "to": "mergeFive",
+      "label": ""
+    },
+    {
+      "from": "qFourB",
+      "to": "rFourB",
+      "label": ""
+    },
+    {
+      "from": "rFourB",
+      "to": "mergeFive",
+      "label": ""
+    },
+    {
+      "from": "mergeFive",
+      "to": "qFive",
+      "label": ""
+    },
+    {
+      "from": "qFive",
+      "to": "qFiveA",
+      "label": ""
+    },
+    {
+      "from": "qFive",
+      "to": "qFiveB",
+      "label": ""
+    },
+    {
+      "from": "qFiveA",
+      "to": "riskGate",
+      "label": ""
+    },
+    {
+      "from": "qFiveB",
+      "to": "rFiveB",
+      "label": ""
+    },
+    {
+      "from": "riskGate",
+      "to": "toEndingOne",
+      "label": "否"
+    },
+    {
+      "from": "riskGate",
+      "to": "toEndingTwo",
+      "label": "是"
+    },
+    {
+      "from": "rFiveB",
+      "to": "toEndingThree",
+      "label": ""
+    },
+    {
+      "from": "toEndingOne",
+      "to": "endingOne",
+      "label": ""
+    },
+    {
+      "from": "endingOne",
+      "to": "tailGate",
+      "label": ""
+    },
+    {
+      "from": "tailGate",
+      "to": "tailYinghe",
+      "label": ""
+    },
+    {
+      "from": "tailYinghe",
+      "to": "finishOne",
+      "label": ""
+    },
+    {
+      "from": "tailGate",
+      "to": "tailYijun",
+      "label": ""
+    },
+    {
+      "from": "tailYijun",
+      "to": "finishOne",
+      "label": ""
+    },
+    {
+      "from": "tailGate",
+      "to": "tailNone",
+      "label": ""
+    },
+    {
+      "from": "tailNone",
+      "to": "finishOne",
+      "label": ""
+    },
+    {
+      "from": "toEndingTwo",
+      "to": "endingTwo",
+      "label": ""
+    },
+    {
+      "from": "endingTwo",
+      "to": "reportGate",
+      "label": ""
+    },
+    {
+      "from": "reportGate",
+      "to": "earlyReport",
+      "label": "是"
+    },
+    {
+      "from": "reportGate",
+      "to": "lateReport",
+      "label": "否"
+    },
+    {
+      "from": "earlyReport",
+      "to": "finishTwo",
+      "label": ""
+    },
+    {
+      "from": "lateReport",
+      "to": "finishTwo",
+      "label": ""
+    },
+    {
+      "from": "toEndingThree",
+      "to": "endingThree",
+      "label": ""
+    },
+    {
+      "from": "endingThree",
+      "to": "retryChoice",
+      "label": ""
+    },
+    {
+      "from": "retryChoice",
+      "to": "retryYes",
+      "label": ""
+    },
+    {
+      "from": "retryChoice",
+      "to": "retryNo",
+      "label": ""
+    },
+    {
+      "from": "retryYes",
+      "to": "qFive",
+      "label": "返回",
+      "dashed": true,
+      "returnLink": true
+    },
+    {
+      "from": "retryNo",
+      "to": "reviewFinish",
+      "label": ""
+    }
+  ],
+  "legend": {
+    "decision": "玩家選擇",
+    "option": "可增減的獨立選項",
+    "condition": "依歷史狀態自動判定，並非額外玩家選項",
+    "risk": "風險結果或未揭露狀態",
+    "handoff": "合流／跨幕接續"
+  },
+  "rules": [
+    "三類歷史風險：帳密疑似外洩、客戶資料疑似外洩、未核對即送帳戶變更",
+    "通報或處置不會抵銷先前事件歷史",
+    "第四幕 A/B 皆算即時通報，C 不算；角色尾聲依 A/B 開啟",
+    "完整揭露+無歷史風險=結局一；完整揭露+任一歷史風險=結局二；未完整揭露=結局三",
+    "角色專屬尾聲只依原稿放在結局一；結局二仍依通報時間呈現處置差異"
+  ],
+  "notes": [
+    "序幕與第一幕之間的三年計算起點仍待細部規劃",
+    "第一幕下午客戶會面與一週後第二幕之間的時間留白仍待細部規劃",
+    "此圖不會自動修改遊戲，第三幕以後尚未實作"
+  ]
+}

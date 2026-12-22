@@ -33,7 +33,6 @@
   </header>
   <p id="opening-hint" class="opening-hint" role="status" hidden>點擊畫面或按空白鍵繼續</p>
   <div class="character-stage" aria-hidden="true"><div id="character-wrap" class="character-wrap"><img id="character" class="character" alt="" draggable="false"></div></div>
-  <section id="chapter-card" class="chapter-card" hidden><span id="chapter-number" class="eyebrow"></span><h2 id="chapter-title"></h2><p id="chapter-subtitle"></p><button id="chapter-enter" class="chapter-enter">繼續</button></section>
   <section id="dialogue" class="dialogue" aria-label="劇情對話" hidden>
     <div id="dialogue-heading" class="dialogue-heading"><span id="speaker" class="speaker"></span></div>
     <p id="dialogue-text" class="dialogue-text"></p><span id="screenreader-line" class="sr-only" aria-live="polite"></span>
@@ -59,6 +58,10 @@
   <header class="log-header"><h2 id="log-title">Log</h2><button id="log-close" class="log-button" autofocus>關閉</button></header>
   <div id="log-content" class="log-content" tabindex="0" role="region" aria-label="本章已讀內容"></div>
 </dialog>
+<section id="scene-interlude" class="scene-interlude" aria-label="時間與地點" role="status" hidden>
+  <div class="interlude-copy"><p id="interlude-elapsed" class="interlude-elapsed"></p><p id="interlude-place" class="interlude-place"></p></div>
+</section>
+<div id="scene-transition" class="scene-transition" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" hidden></div>
 <noscript><div class="noscript">請啟用 JavaScript 以閱讀互動劇情。</div></noscript>
 </main>

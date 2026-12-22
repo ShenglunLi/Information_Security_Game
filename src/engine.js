@@ -3,9 +3,20 @@
   function createEngine(story) {
     const node = state => story.nodes[state.nodeId];
     const cloneFlags = flags => ({ ...flags });
+    function enterScene(state) {
+      const visited = new Set();
+      while (node(state)?.type === 'scene') {
+        if (visited.has(state.nodeId)) throw new Error('場景連結形成循環');
+        visited.add(state.nodeId);
+        const nextId = node(state).next;
+        if (!story.nodes[nextId]) throw new Error('場景連結不存在：' + nextId);
+        state = { ...state, nodeId: nextId };
+      }
+      return state;
+    }
     function start(startId = story.starts[0]) {
       if (!story.starts.includes(startId)) throw new Error('未知的起始章節');
-      return { startId, nodeId: startId, flags: {}, history: [] };
+      return enterScene({ startId, nodeId: startId, flags: {}, history: [] });
     }
     function advance(state, choiceIndex) {
       const current = node(state);
@@ -21,7 +32,7 @@
         choiceLabel = choice.label;
       }
       if (!story.nodes[target]) throw new Error('劇情連結不存在：' + target);
-      return { startId: state.startId, nodeId: target, flags, history: [...state.history, { nodeId: state.nodeId, flags: cloneFlags(state.flags), choiceLabel }] };
+      return enterScene({ startId: state.startId, nodeId: target, flags, history: [...state.history, { nodeId: state.nodeId, flags: cloneFlags(state.flags), choiceLabel }] });
     }
     function back(state) {
       if (!state.history.length) return state;

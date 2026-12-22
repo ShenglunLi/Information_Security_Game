@@ -17,7 +17,7 @@ test('所有章節與素材連結有效，三個起點與兩條分支皆可抵�
     if (node.character) assert.ok(story.assets[node.character]);
     if (node.character) assert.ok(story.characterNames[node.character]);
     if (node.type === 'choice') {
-      assert.equal(node.choices.length, 2);
+      assert.equal(node.choices.length, node === story.nodes['security-questions'] ? 4 : 2);
       for (const choice of node.choices) assert.ok(story.nodes[choice.next]);
     } else if (node.type !== 'end') assert.ok(story.nodes[node.next]);
   }
@@ -26,9 +26,10 @@ test('所有章節與素材連結有效，三個起點與兩條分支皆可抵�
     let state = engine.start(start);
     const visited = new Set();
     while (engine.node(state).type !== 'end') {
+      assert.equal(['line', 'choice'].includes(engine.node(state).type), true, '場景標記不應成為需要操作的節點');
       assert.ok(!visited.has(state.nodeId), '劇情不能形成死循環');
       visited.add(state.nodeId);
-      state = engine.advance(state, engine.node(state).type === 'choice' ? choiceIndex : undefined);
+      state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : engine.node(state).type === 'choice' ? choiceIndex : undefined);
     }
     assert.equal(state.nodeId, 'trial-end');
     assert.equal(visited.has('c24'), start !== 'chapter2-intro');
@@ -69,25 +70,34 @@ test('上一句能還原位置，返回後繼續不破壞原有狀態', () => {
 
 test('Log 只顯示目前章節已讀至當前句的內容，跨章及重玩不混入紀錄', () => {
   let state = engine.start();
-  assert.deepEqual(engine.log(state), []);
-  state = engine.advance(state);
   assert.deepEqual(engine.log(state).map(entry => entry.text), [story.nodes.p01.text]);
   assert.ok(!engine.log(state).some(entry => entry.text === story.nodes.p02.text));
-  while (state.nodeId !== 'chapter1-intro') state = engine.advance(state);
-  assert.deepEqual(engine.log(state), []);
-  state = engine.advance(state);
+  while (engine.node(state).chapter !== 'chapter1') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
   assert.deepEqual(engine.log(state).map(entry => entry.text), [story.nodes.c01.text]);
-  assert.deepEqual(engine.log(engine.start('chapter2-intro')), []);
+  assert.deepEqual(engine.log(engine.start('chapter2-intro')).map(entry => entry.text), [story.nodes.d01.text]);
+});
+
+test('各起點直接進入敘述，跨場景回溯回到上一場景末句', () => {
+  for (const start of story.starts) assert.equal(engine.node(engine.start(start)).type, 'line');
+  let state = engine.start();
+  while (state.nodeId !== 'p11') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
+  const nextScene = engine.advance(state);
+  assert.equal(nextScene.nodeId, 'c01');
+  assert.deepEqual(engine.back(nextScene), state);
+  while (state.nodeId !== 'c24') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
+  const secondScene = engine.advance(state);
+  assert.equal(secondScene.nodeId, 'd01');
+  assert.deepEqual(engine.back(secondScene), state);
 });
 
 test('Log 記錄實際選項與所走分支，回溯後不保留被撤回的內容，也不改變遊戲狀態', () => {
   let state = engine.start('chapter2-intro');
-  while (engine.node(state).type !== 'choice') state = engine.advance(state);
+  while (engine.node(state).type !== 'choice') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
   const unselected = engine.log(state).at(-1);
   assert.equal(unselected.type, 'choice');
   assert.equal(unselected.choiceLabel, '');
   state = engine.advance(state, 1);
-  while (engine.node(state).type !== 'end') state = engine.advance(state);
+  while (engine.node(state).type !== 'end') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
   const snapshot = JSON.stringify(state);
   const entries = engine.log(state);
   assert.equal(JSON.stringify(state), snapshot);
@@ -101,7 +111,26 @@ test('Log 記錄實際選項與所走分支，回溯後不保留被撤回的內�
   assert.equal(engine.log(state).at(-1).text, story.nodes.dA01.text);
 });
 
-test('劇情不包含臨時帳號分支，頁面無註冊或存檔欄位', async () => {
+test('安全問答可循環詢問並保留已問標記，只有確認無問題才離開', () => {
+  let state = engine.start('chapter1-intro');
+  while (state.nodeId !== 'security-questions') state = engine.advance(state);
+  const before = state;
+  for (const index of [0, 1, 2, 0]) {
+    state = engine.advance(state, index);
+    let count = 0;
+    while (state.nodeId !== 'security-questions') { state = engine.advance(state); assert.ok(++count < 10); }
+    assert.equal(state.flags.askedMfa, true);
+  }
+  assert.equal(state.flags.askedPasswordManager, true);
+  assert.equal(state.flags.askedPasswordReuse, true);
+  assert.equal(engine.advance(state, 3).nodeId, 'c13');
+  assert.ok(engine.log(state).some(entry => entry.text === story.nodes['mfa-explain-01'].text));
+  while (state.history.length > before.history.length) state = engine.back(state);
+  assert.deepEqual(state, before);
+  assert.deepEqual(engine.start('chapter1-intro').flags, {});
+});
+
+test('劇情不包含臨時帳號設定操作，頁面無註冊或存檔欄位', async () => {
   assert.ok(!story.nodes['account-choice']);
   assert.ok(!story.nodes.safe01 && !story.nodes.rushed01);
   const app = await readFile(new URL('../src/app.js', import.meta.url), 'utf8');

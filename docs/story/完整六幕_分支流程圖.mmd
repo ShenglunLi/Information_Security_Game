@@ -1,0 +1,175 @@
+flowchart TD
+  subgraph prologueBlock ["序幕｜有人把明天交給你｜已實作"]
+    pLoss["父親過世，留下保單與待辦文件"]
+    pHelp["保險經紀人協助家屬整理文件"]
+    pCareer["以澄應徵晴川保經"]
+    timeThreeYears["三年後／晴川保經辦公室"]
+  end
+  subgraph actOneBlock ["第一幕｜雨傘借給沒有準備的人｜已實作"]
+    cArrival["新人報到，怡君安排座位"]
+    cAccount["映禾交付帳號啟用與安全設定說明"]
+    cReporting["確認可疑訊息的通報管道"]
+    cClient["收到陳月琴訊息，安排下午拜訪"]
+    timeOneWeek["一週後／晴川保經辦公室"]
+  end
+  subgraph actTwoBlock ["第二幕｜長得很像的門｜已實作"]
+    dMail["收到平台升級郵件／網址異常，同時面臨主管催促"]
+    qOne{"選項一／如何處理郵件？"}
+    qOneA["A｜由既有書籤登入／使用既有聯絡方式查證"]
+    qOneB["B｜相信主管催促／先由信中入口登入"]
+    rOneA["確認合作方未寄信／依公司流程回報可疑郵件"]
+    rOneB["已輸入帳密，未核准驗證／帳密疑似外洩，尚未處理"]
+    mergeTwo["接續客戶會面／保留已發生的帳密風險"]
+  end
+  subgraph actThreeBlock ["第三幕｜照片裡的人，照片外的人｜腳本規劃・尚未實作"]
+    eRequest["早餐店會面／自稱客戶女兒的新帳號索取文件"]
+    qTwo{"選項二／如何提供客戶資料？"}
+    qTwoA["A｜核對身分與客戶意願／依授權範圍提供必要資料"]
+    qTwoB["B｜整包文件上傳個人雲端／建立任何人可開啟的連結"]
+    rTwoA["保留客戶決定權／依核准方式與程序傳送"]
+    rTwoB["發現帳號身分有疑慮／客戶資料疑似外洩，尚未處理"]
+    mergeThree["回程公車／依既有事件顯示驗證通知或分享連結"]
+  end
+  subgraph actFourBlock ["第四幕｜你最想先告訴誰｜腳本規劃・尚未實作"]
+    qThree{"選項三／現在向誰說明經過？"}
+    qThreeA["A｜立即聯絡映禾／完整說明經過或確認流程"]
+    qThreeB["B｜先向怡君坦白／一起立即聯絡映禾"]
+    qThreeC["C｜暫不說明／回公司後自行處理"]
+    rThreeA["記錄：即時通報／開啟映禾尾聲"]
+    rThreeB["記錄：即時通報／開啟怡君尾聲"]
+    rThreeC["記錄：未即時通報／保留既有風險；未開啟角色尾聲"]
+    followFourA["有風險：依流程處置／無風險：確認後續流程"]
+    followFourB["有風險：依流程處置／無風險：確認核對與授權流程"]
+    followFourC["有風險：自行刪信或關閉連結／未完整留存或通報；無風險：未詢問"]
+    mergeFour["接續傍晚事件／處置與關閉連結不會消除事件歷史"]
+  end
+  subgraph actFiveBlock ["第五幕｜主管的聲音｜腳本規劃・尚未實作"]
+    fCall["接到冒名主管來電／要求變更理賠收款帳戶"]
+    qFour{"選項四／是否先核對變更要求？"}
+    qFourA["A｜暫停變更／用既有電話回撥主管並核對申請"]
+    qFourB["B｜相信熟悉聲音／先送變更申請，之後補確認"]
+    rFourA["確認來電冒名／依流程回報並暫停相關變更"]
+    rFourB["未核對即送申請，覆核攔阻／尚未撥款；仍記錄本次風險事件"]
+    mergeFive["進入小會議室／彙整全部事件時間軸"]
+  end
+  subgraph actSixBlock ["第六幕｜今天還沒有結束｜腳本規劃・尚未實作"]
+    qFive{"選項五／是否完整揭露所有經過？"}
+    qFiveA["A｜完整說明已知與不確定之處／配合調查、聯繫與處置"]
+    qFiveB["B｜只說已被發現的部分／繼續保留其他細節"]
+    riskGate{"自動判定／是否曾發生任一風險事件？"}
+    rFiveB["不論先前是否有風險／隱瞞事件細節均進入結局三"]
+    toEndingOne["無風險事件／進入結局一"]
+    toEndingTwo["曾發生任一風險／進入結局二"]
+    toEndingThree["未完整揭露／進入結局三"]
+  end
+  subgraph endingOneBlock ["結局一｜確認之後的明天｜腳本規劃・尚未實作"]
+    endingOne(["完整揭露且沒有三類風險事件／客戶文件依程序送件"])
+    tailGate{"自動判定／第四幕的選擇？"}
+    tailYinghe["第四幕 A／呈現映禾尾聲"]
+    tailYijun["第四幕 B／呈現怡君尾聲"]
+    tailNone["第四幕 C／不呈現角色專屬尾聲"]
+    finishOne(["結局一完成／確認之後的明天"])
+  end
+  subgraph endingTwoBlock ["結局二｜尚未修好的晴天｜腳本規劃・尚未實作"]
+    endingTwo(["完整揭露且曾有風險事件／持續調查、說明與修復"])
+    reportGate{"自動判定／是否曾即時通報？"}
+    earlyReport["第四幕 A 或 B／團隊能較早開始處置；影響仍待調查"]
+    lateReport["第四幕 C，於會議才完整揭露／補查未通報期間的事件"]
+    finishTwo(["結局二完成／尚未修好的晴天"])
+  end
+  subgraph endingThreeBlock ["結局三｜被延後的明天｜腳本規劃・尚未實作"]
+    endingThree(["未完整揭露，紀錄出現缺漏／案件交由同事接手並重新核對"])
+    retryChoice{"結局三補述選項／是否回到會議室？"}
+    retryYes["回到選項五／補上尚未說出的部分"]
+    retryNo["結束本次故事／查看事件回顧"]
+    reviewFinish(["本次故事結束／查看事件回顧"])
+  end
+  pLoss --> pHelp
+  pHelp --> pCareer
+  pCareer --> timeThreeYears
+  timeThreeYears --> cArrival
+  cArrival --> cAccount
+  cAccount --> cReporting
+  cReporting --> cClient
+  cClient --> timeOneWeek
+  timeOneWeek --> dMail
+  dMail --> qOne
+  qOne --> qOneA
+  qOne --> qOneB
+  qOneA --> rOneA
+  rOneA --> mergeTwo
+  qOneB --> rOneB
+  rOneB --> mergeTwo
+  mergeTwo --> eRequest
+  eRequest --> qTwo
+  qTwo --> qTwoA
+  qTwo --> qTwoB
+  qTwoA --> rTwoA
+  rTwoA --> mergeThree
+  qTwoB --> rTwoB
+  rTwoB --> mergeThree
+  mergeThree --> qThree
+  qThree --> qThreeA
+  qThreeA --> rThreeA
+  rThreeA --> followFourA
+  followFourA --> mergeFour
+  qThree --> qThreeB
+  qThreeB --> rThreeB
+  rThreeB --> followFourB
+  followFourB --> mergeFour
+  qThree --> qThreeC
+  qThreeC --> rThreeC
+  rThreeC --> followFourC
+  followFourC --> mergeFour
+  mergeFour --> fCall
+  fCall --> qFour
+  qFour --> qFourA
+  qFour --> qFourB
+  qFourA --> rFourA
+  rFourA --> mergeFive
+  qFourB --> rFourB
+  rFourB --> mergeFive
+  mergeFive --> qFive
+  qFive --> qFiveA
+  qFive --> qFiveB
+  qFiveA --> riskGate
+  qFiveB --> rFiveB
+  riskGate -->|"否"| toEndingOne
+  riskGate -->|"是"| toEndingTwo
+  rFiveB --> toEndingThree
+  toEndingOne --> endingOne
+  endingOne --> tailGate
+  tailGate --> tailYinghe
+  tailYinghe --> finishOne
+  tailGate --> tailYijun
+  tailYijun --> finishOne
+  tailGate --> tailNone
+  tailNone --> finishOne
+  toEndingTwo --> endingTwo
+  endingTwo --> reportGate
+  reportGate -->|"是"| earlyReport
+  reportGate -->|"否"| lateReport
+  earlyReport --> finishTwo
+  lateReport --> finishTwo
+  toEndingThree --> endingThree
+  endingThree --> retryChoice
+  retryChoice --> retryYes
+  retryChoice --> retryNo
+  retryYes -.->|"返回"| qFive
+  retryNo --> reviewFinish
+  style qOne fill:#FFECBD,stroke:#FFC943
+  style rOneB fill:#FFCDC2,stroke:#FF7556
+  style qTwo fill:#FFECBD,stroke:#FFC943
+  style rTwoB fill:#FFCDC2,stroke:#FF7556
+  style qThree fill:#FFECBD,stroke:#FFC943
+  style rThreeC fill:#FFCDC2,stroke:#FF7556
+  style followFourC fill:#FFCDC2,stroke:#FF7556
+  style qFour fill:#FFECBD,stroke:#FFC943
+  style rFourB fill:#FFCDC2,stroke:#FF7556
+  style qFive fill:#FFECBD,stroke:#FFC943
+  style riskGate fill:#DCCCFF,stroke:#874FFF
+  style rFiveB fill:#FFCDC2,stroke:#FF7556
+  style tailGate fill:#DCCCFF,stroke:#874FFF
+  style reportGate fill:#DCCCFF,stroke:#874FFF
+  style lateReport fill:#FFCDC2,stroke:#FF7556
+  style retryChoice fill:#FFECBD,stroke:#FFC943

@@ -1,0 +1,50 @@
+flowchart TD
+  subgraph prologueBlock ["序幕｜有人把明天交給你"]
+    pMemory["p01–p05｜父親的遺物與離別"]
+    pSupport["p06–p08｜經紀人協助整理文件"]
+    pResolve["p09–p11｜投入這份工作的理由"]
+    pMemory --> pSupport --> pResolve
+  end
+  threeYears["三年後｜晴川保經辦公室"]
+  subgraph firstAct ["第一幕｜雨傘借給沒有準備的人"]
+    cWelcome["c01–c05｜怡君遞毛巾與人物介紹"]
+    cSeat["c06–c07-observe｜安排座位與第一印象"]
+    cSetup["c08–c12｜映禾介紹與帳號安全設定"]
+    cReport["c13–c16-observe｜說明通報方式與安心感"]
+    cClient["c17–c24｜下午客戶邀約與安全提醒"]
+    cWelcome --> cSeat --> cSetup --> cReport --> cClient
+  end
+  oneWeek["一週後｜晴川保經辦公室"]
+  subgraph secondAct ["第二幕｜長得很像的門"]
+    dMail["d01–d03｜收到平台升級郵件"]
+    dPressure["d04–d05｜明達提醒下午案件進度"]
+    dDoubt["d06–d09｜網址異常與時間壓力"]
+    platformChoice{"如何處理這封郵件？"}
+    dMail --> dPressure --> dDoubt --> platformChoice
+  end
+  subgraph pathA ["A 分支｜既有管道查證"]
+    aVerify["dA01–dA02｜書籤登入並向合作窗口查證"]
+    aReport["dA03–dA05｜回報可疑郵件與映禾說明"]
+    aSupport["dA06–dA07｜怡君放下牛奶糖"]
+    aVerify --> aReport --> aSupport
+  end
+  subgraph pathB ["B 分支｜信中入口登入"]
+    bLogin["dB01–dB03｜輸入帳密並收到驗證要求"]
+    bRefuse["dB04–dB06｜未核准驗證並關閉頁面"]
+    bConceal["dB07–dB10｜映禾詢問，主角淡化異常"]
+    bRisk["dB11｜帳密疑似外洩，尚未處理"]
+    bLogin --> bRefuse --> bConceal --> bRisk
+  end
+  trialFinish(["trial-end｜第二幕試玩結束，保留各路線紀錄"])
+  pResolve --> threeYears --> cWelcome
+  cClient --> oneWeek --> dMail
+  platformChoice -->|"A：書籤與既有聯絡方式"| aVerify
+  platformChoice -->|"B：先由信中入口登入"| bLogin
+  aSupport -->|"帳密疑似外洩＝否"| trialFinish
+  bRisk -->|"帳密疑似外洩＝是"| trialFinish
+  style prologueBlock fill:#F5F5F5,stroke:#B3B3B3
+  style firstAct fill:#C2E5FF,stroke:#3DADFF
+  style secondAct fill:#DCCCFF,stroke:#874FFF
+  style pathA fill:#CDF4D3,stroke:#66D575
+  style pathB fill:#FFE0C2,stroke:#FF9E42
+  style platformChoice fill:#FFECBD,stroke:#FFC943
