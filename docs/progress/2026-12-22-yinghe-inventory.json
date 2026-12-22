@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-22",
+  "operation": "rename_only",
+  "count": 11,
+  "renamed": 10,
+  "content_hashes_verified": true,
+  "assets": [
+    {
+      "id": "01",
+      "original_file": "yinghe_act01_explain_v01.png",
+      "file": "yinghe_act01_explain_v01.png",
+      "sha256_before": "57e0484caa6306296996fa9020b91c1671c8b29537d25a3ec3e8a2359d67fad4",
+      "sha256_after": "57e0484caa6306296996fa9020b91c1671c8b29537d25a3ec3e8a2359d67fad4",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "id": "02",
+      "original_file": "magnific_yinghe-act02-explain-v01.png",
+      "file": "yinghe_02_point_focused_v01.png",
+      "sha256_before": "c86a104e777d5e160de8f8ff4960987fdf38f7571ce20e253cc4592337efa5f8",
+      "sha256_after": "c86a104e777d5e160de8f8ff4960987fdf38f7571ce20e253cc4592337efa5f8",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "03",
+      "original_file": "yinghe-act03-dailytalk_v01.png",
+      "file": "yinghe_03_talk_composed_v01.png",
+      "sha256_before": "ba21b7e8e26d9f5a6ca679bdea3aaf456578e017f8169a08172700423955b185",
+      "sha256_after": "ba21b7e8e26d9f5a6ca679bdea3aaf456578e017f8169a08172700423955b185",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "04",
+      "original_file": "yinghe-act03-concern_v01.png",
+      "file": "yinghe_04_talk_concerned_v01.png",
+      "sha256_before": "817d576ba58233c217b165d710af7aa47d779eca4a4eb1f4bd9517386b2425d8",
+      "sha256_after": "817d576ba58233c217b165d710af7aa47d779eca4a4eb1f4bd9517386b2425d8",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "05",
+      "original_file": "yinghe-act05-answer-phone_v01.png",
+      "file": "yinghe_05_phone_focused_v01.png",
+      "sha256_before": "631853b62a073a59c9fd7d3b9dbde7d3c59722b1de3211c449c0da14521b2e58",
+      "sha256_after": "631853b62a073a59c9fd7d3b9dbde7d3c59722b1de3211c449c0da14521b2e58",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "06",
+      "original_file": "yinghe-act06-phone-upset_v01.png",
+      "file": "yinghe_06_phone_regretful_v01.png",
+      "sha256_before": "1d56e3b17572c0f9d584c22bef1c7ed373c3ae73f8426f888b1ee80c83d9fdbf",
+      "sha256_after": "1d56e3b17572c0f9d584c22bef1c7ed373c3ae73f8426f888b1ee80c83d9fdbf",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "07",
+      "original_file": "yinghe-act07-memo_v01.png",
+      "file": "yinghe_07_memo_explain_v01.png",
+      "sha256_before": "fdcee1f530a82fa49d2cc043d3b3e94473d35688b7bcc1414a8fb48c089e2275",
+      "sha256_after": "fdcee1f530a82fa49d2cc043d3b3e94473d35688b7bcc1414a8fb48c089e2275",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "08",
+      "original_file": "yinghe-act08-memo-asking_v01.png",
+      "file": "yinghe_08_memo_asking_v01.png",
+      "sha256_before": "5547547ee0ad12869a26bbda73636eaef19c857228c1605c140712f6c8d9d501",
+      "sha256_after": "5547547ee0ad12869a26bbda73636eaef19c857228c1605c140712f6c8d9d501",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "09",
+      "original_file": "yinghe-act09-memo-serious_v01.png",
+      "file": "yinghe_09_memo_serious_v01.png",
+      "sha256_before": "434bf381e520b009cfb2fba2089c6982dd2461831f413f87162979c130df3419",
+      "sha256_after": "434bf381e520b009cfb2fba2089c6982dd2461831f413f87162979c130df3419",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "10",
+      "original_file": "yinghe-act10-phone-smooth_v01.png",
+      "file": "yinghe_10_phone_softened_v01.png",
+      "sha256_before": "ba0004b1d7c5413b3dba8547aace6b7d7499168b715f021d252fdb722a3527d8",
+      "sha256_after": "ba0004b1d7c5413b3dba8547aace6b7d7499168b715f021d252fdb722a3527d8",
+      "width": 895,
+      "height": 1120
+    },
+    {
+      "id": "11",
+      "original_file": "yinghe-act11-phone-openmind_v01.png",
+      "file": "yinghe_11_phone_gentle_v01.png",
+      "sha256_before": "cbccc49f7b74c776bc2da28ccdddd9b4743040e5a383ea7464f61eedd675d281",
+      "sha256_after": "cbccc49f7b74c776bc2da28ccdddd9b4743040e5a383ea7464f61eedd675d281",
+      "width": 895,
+      "height": 1120
+    }
+  ],
+  "subsequent_renames": [
+    {
+      "date": "2026-12-22",
+      "id": "01",
+      "from": "yinghe_act01_explain_v01.png",
+      "to": "yinghe_01_explain_v01.png",
+      "actor": "勝倫",
+      "sha256_before": "57e0484caa6306296996fa9020b91c1671c8b29537d25a3ec3e8a2359d67fad4",
+      "sha256_after": "57e0484caa6306296996fa9020b91c1671c8b29537d25a3ec3e8a2359d67fad4"
+    }
+  ],
+  "note": "assets 保留首次盤點結果；目前檔名依 manifest，後續更名另列 subsequent_renames。"
+}

@@ -11,7 +11,7 @@
 <img id="background" class="background" src="assets/backgrounds/bg_prologue_station_rain_morning_v04.png" alt="">
 <div class="scene-shade" aria-hidden="true"></div><div class="frame-line" aria-hidden="true"></div>
 <section id="title-screen" class="title-screen">
-  <div class="title-top"><span class="eyebrow">晴川保經 · 原創視覺小說</span><span class="edition">PROLOGUE + CHAPTER 01</span></div>
+  <div class="title-top"><span class="eyebrow">晴川保經 · 原創視覺小說</span><span class="edition">PROLOGUE + CHAPTER 01–02</span></div>
   <div class="title-content">
     <span class="chapter-overline"><span class="gold-line"></span> 那些交到我們手上的明天</span>
     <h1>雨停之前，<br><span>請先確認</span><span class="title-dot">。</span></h1>
@@ -19,6 +19,7 @@
     <div class="title-actions">
       <button id="start-button" class="primary-button">開始故事 <span aria-hidden="true">↗</span></button>
       <button id="chapter-button" class="text-button">從第一章開始 <span aria-hidden="true">→</span></button>
+      <button id="chapter2-button" class="text-button">從第二章開始 <span aria-hidden="true">→</span></button>
     </div>
   </div>
   <div class="title-bottom"><span>一段關於信任、選擇與守護的故事</span></div>
@@ -36,16 +37,28 @@
   <section id="dialogue" class="dialogue" aria-label="劇情對話" hidden>
     <div id="dialogue-heading" class="dialogue-heading"><span id="speaker" class="speaker"></span></div>
     <p id="dialogue-text" class="dialogue-text"></p><span id="screenreader-line" class="sr-only" aria-live="polite"></span>
-    <div class="dialogue-footer"><div class="dialogue-actions"><button id="back-button" class="back-button">上一句</button><button id="advance-button" class="advance-button">繼續</button></div></div>
+    <div class="dialogue-footer"><div class="dialogue-actions"><button id="log-button" class="log-button" aria-haspopup="dialog" aria-controls="log-dialog">Log</button><button id="advance-button" class="advance-button">繼續</button></div></div>
+  </section>
+  <section id="choice-panel" class="choice-panel" aria-labelledby="choice-title" hidden>
+    <span class="choice-overline">選擇接下來的行動</span>
+    <h2 id="choice-title" tabindex="-1"></h2>
+    <div id="choice-options" class="choice-options"></div>
+    <div class="choice-footer"><button id="choice-log" class="log-button" aria-haspopup="dialog" aria-controls="log-dialog">Log</button></div>
   </section>
   <section id="ending" class="ending" hidden>
-    <span class="eyebrow">CHAPTER 01 · COMPLETE</span><h2>把自己的門關好。</h2>
-    <p>雨還沒停。<br>但你已經知道，可以向誰開口。</p>
-    <div class="ending-divider"></div><p class="ending-caption">序章與第一章試玩結束<br>下午的客戶會面，留待下一段故事。</p>
-    <div class="ending-actions"><button id="replay-button" class="primary-button">重玩第一章 <span aria-hidden="true">↻</span></button><button id="ending-home" class="text-button">回到標題</button></div>
-    <small>本次內容對應原稿序幕與第一幕。</small>
+    <span class="eyebrow">CHAPTER 02 · COMPLETE</span><h2>長得很像的門</h2>
+    <p>上午的工作暫時告一段落。<br>下午，還有人等著我們。</p>
+    <div class="ending-divider"></div><p id="ending-record" class="ending-record" aria-live="polite"></p>
+    <p class="ending-caption">第二章試玩結束<br>接續第三章：照片裡的人，照片外的人。</p>
+    <div class="ending-actions"><button id="replay-button" class="primary-button">重玩第二章 <span aria-hidden="true">↻</span></button><button id="ending-home" class="text-button">回到標題</button></div>
+    <button id="ending-log" class="text-button" aria-haspopup="dialog" aria-controls="log-dialog">Log</button>
+    <small class="ending-note">本次內容對應原稿序幕、第一幕與第二幕。<br>返回標題或重新整理後，本次閱讀紀錄會清除。</small>
   </section>
 </section>
+<dialog id="log-dialog" class="log-dialog" aria-labelledby="log-title">
+  <header class="log-header"><h2 id="log-title">Log</h2><button id="log-close" class="log-button" autofocus>關閉</button></header>
+  <div id="log-content" class="log-content" tabindex="0" role="region" aria-label="本章已讀內容"></div>
+</dialog>
 <div id="toast" class="toast" role="status" hidden></div>
 <noscript><div class="noscript">請啟用 JavaScript 以閱讀互動劇情。</div></noscript>
 </main>

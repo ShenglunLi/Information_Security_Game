@@ -8,11 +8,20 @@
     yijunGentle: 'assets/characters/chen_yijun/yijun_03_talk_gentle_v01.png',
     yijunPlayful: 'assets/characters/chen_yijun/yijun_04_talk_playful_v01.png',
     yijunFocused: 'assets/characters/chen_yijun/yijun_05_talk_focused_v01.png',
-    yinghe: 'assets/characters/xu_yinghe/yinghe_act01_explain_v01.png'
+    yinghe: 'assets/characters/xu_yinghe/yinghe_01_explain_v01.png',
+    yinghePoint: 'assets/characters/xu_yinghe/yinghe_02_point_focused_v01.png',
+    yingheTalk: 'assets/characters/xu_yinghe/yinghe_03_talk_composed_v01.png',
+    yingheConcerned: 'assets/characters/xu_yinghe/yinghe_04_talk_concerned_v01.png',
+    mingda: 'assets/characters/zhou_mingda/mingda_01_mug_smile_v01.png'
+  };
+  const characterNames = {
+    yijunTowel: '陳怡君', yijunGentle: '陳怡君', yijunPlayful: '陳怡君', yijunFocused: '陳怡君',
+    yinghe: '許映禾', yinghePoint: '許映禾', yingheTalk: '許映禾', yingheConcerned: '許映禾', mingda: '周明達'
   };
   const chapters = {
     prologue: { name: '序章', number: 'PROLOGUE', title: '有人把明天交給你', subtitle: '清晨的月台，雨還沒有停。', location: '車站月台 · 清晨', start: 'prologue-intro', background: 'station' },
-    chapter1: { name: '第一章', number: 'CHAPTER 01', title: '雨傘借給沒有準備的人', subtitle: '晴川保經，你的第一個星期一。', location: '晴川保經 · 上午', start: 'chapter1-intro', background: 'office' }
+    chapter1: { name: '第一章', number: 'CHAPTER 01', title: '雨傘借給沒有準備的人', subtitle: '晴川保經，你的第一個星期一。', location: '晴川保經 · 上午', start: 'chapter1-intro', background: 'office' },
+    chapter2: { name: '第二章', number: 'CHAPTER 02', title: '長得很像的門', subtitle: '熟悉的標誌，陌生的入口。', location: '晴川保經 · 上午十一點四十分', start: 'chapter2-intro', background: 'office' }
   };
   const nodes = {};
   function addSequence(chapter, entries, lastNext) {
@@ -46,14 +55,14 @@
     { id: 'c08', character: 'yinghe', text: '另一側，映禾把一張帳號啟用說明放在桌上。' },
     { id: 'c09', character: 'yinghe', speaker: '許映禾', role: '資訊與行政管理專員', text: '「公司系統從這裡進。先設定專用密碼，再完成多因素驗證。密碼管理工具已經裝好了。」' },
     { id: 'c10', character: 'yinghe', speaker: '林以澄', role: '你', text: '「我原本有一組很熟的——」' },
-    { id: 'c11', character: 'yinghe', speaker: '許映禾', role: '資訊與行政管理專員', text: '「留給原本那個帳號。」' },
+    { id: 'c11', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員', text: '「留給原本那個帳號。」' },
     { id: 'c12', character: 'yijunPlayful', text: '怡君笑了。' }
   ], 'c13');
   addSequence('chapter1', [
-    { id: 'c13', character: 'yinghe', text: '映禾指向螢幕上的通報按鈕。' },
-    { id: 'c14', character: 'yinghe', speaker: '許映禾', role: '資訊與行政管理專員', text: '「遇到可疑訊息，或不小心做了什麼，從這裡找我。急的話直接打電話。」' },
-    { id: 'c15', character: 'yinghe', speaker: '林以澄', role: '你', text: '「如果最後只是我想太多？」' },
-    { id: 'c16', character: 'yinghe', speaker: '許映禾', role: '資訊與行政管理專員', text: '「那就花五分鐘確認。比花五天猜測好。」' },
+    { id: 'c13', character: 'yinghePoint', text: '映禾指向螢幕上的通報按鈕。' },
+    { id: 'c14', character: 'yinghePoint', speaker: '許映禾', role: '資訊與行政管理專員', text: '「遇到可疑訊息，或不小心做了什麼，從這裡找我。急的話直接打電話。」' },
+    { id: 'c15', character: 'yingheTalk', speaker: '林以澄', role: '你', text: '「如果最後只是我想太多？」' },
+    { id: 'c16', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員', text: '「那就花五分鐘確認。比花五天猜測好。」' },
     { id: 'c17', character: 'yijunGentle', text: '桌面另一端，怡君的手機亮起。' },
     { id: 'c18', character: 'yijunGentle', speaker: '陳月琴', role: '手機訊息', text: '「醫院說資料可以領了，下午方便嗎？」' },
     { id: 'c19', character: 'yijunGentle', text: '她回覆之前，先看了一眼行事曆。' },
@@ -62,9 +71,50 @@
     { id: 'c22', character: 'yijunFocused', speaker: '陳怡君', role: '資深業務同事', text: '「那先學第一件事。」' },
     { id: 'c23', character: 'yijunFocused', text: '她指了指我螢幕上尚未完成的設定。' },
     { id: 'c24', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「把自己的門關好。」' }
+  ], 'chapter2-intro');
+  nodes['chapter2-intro'] = { type: 'chapter', chapter: 'chapter2', next: 'd01' };
+  addSequence('chapter2', [
+    { id: 'd01', text: '上午十一點四十分。電子郵件跳出通知。' },
+    { id: 'd02', text: '主旨：合作保險公司作業平台升級——請於今日完成驗證\n\n內文：逾時未更新，將暫停案件送件權限。請由下方入口登入。' },
+    { id: 'd03', text: '信末有熟悉的公司標誌，也寫著主管的名字。' },
+    { id: 'd04', character: 'mingda', text: '明達手裡拿著杯子，看了一眼時間。' },
+    { id: 'd05', character: 'mingda', speaker: '周明達', text: '「下午的案件別卡住，能先處理的就先處理。」' },
+    { id: 'd06', text: '我把游標移到按鈕上。' },
+    { id: 'd07', text: '顯示的網址與平常使用的不同。' },
+    { id: 'd08', text: '怡君正在通話；映禾的座位空著。' },
+    { id: 'd09', text: '畫面右下角，十二點的會議提醒開始閃爍。' }
+  ], 'platform-choice');
+  nodes['platform-choice'] = {
+    type: 'choice', chapter: 'chapter2', text: '下午的案件等著送出。你決定怎麼處理這封信？',
+    choices: [
+      { label: '從既有書籤進入平台，再以既有聯絡方式查證。', next: 'dA01', set: { credentialExposureSuspected: false } },
+      { label: '主管正在催，先用信中的入口完成登入。', next: 'dB01', set: { credentialExposureSuspected: true } }
+    ]
+  };
+  addSequence('chapter2', [
+    { id: 'dA01', text: '原本的平台沒有升級公告。' },
+    { id: 'dA02', text: '我撥給合作窗口。對方查證後，告訴我他們並未寄出這封信。' },
+    { id: 'dA03', character: 'yingheTalk', text: '映禾回來時，我正透過公司流程回報可疑郵件。' },
+    { id: 'dA04', character: 'yingheTalk', speaker: '林以澄', text: '「標誌、署名都有，連語氣都很像。」' },
+    { id: 'dA05', character: 'yingheTalk', speaker: '許映禾', text: '「外觀可以複製。要確認的是它要求你做什麼，以及你能不能從另一條可信任的路找到同一件事。」' },
+    { id: 'dA06', character: 'yijunPlayful', text: '怡君結束通話，將一顆牛奶糖放到我桌上。' },
+    { id: 'dA07', character: 'yijunPlayful', speaker: '陳怡君', text: '「恭喜，今天第一件完成的工作，是沒有急著完成工作。」' }
   ], 'trial-end');
-  nodes['trial-end'] = { type: 'end', chapter: 'chapter1' };
-  const story = { version: 'trial-01', title: '雨停之前，請先確認', assets, chapters, nodes, starts: ['prologue-intro', 'chapter1-intro'] };
+  addSequence('chapter2', [
+    { id: 'dB01', text: '頁面和我早上看過的幾乎一樣。' },
+    { id: 'dB02', text: '我輸入公司帳號與密碼。' },
+    { id: 'dB03', text: '接著，手機突然出現一筆登入驗證要求。\n\n但頁面仍停在「連線中」。' },
+    { id: 'dB04', text: '我看著手機上不熟悉的登入資訊，手指停住了，沒有核准。' },
+    { id: 'dB05', speaker: '林以澄', text: '「奇怪……」' },
+    { id: 'dB06', text: '我關掉頁面，以為只要沒完成驗證，就還來得及。' },
+    { id: 'dB07', character: 'yingheConcerned', text: '映禾經過，注意到我的表情。' },
+    { id: 'dB08', character: 'yingheConcerned', speaker: '許映禾', text: '「出什麼事了？」' },
+    { id: 'dB09', character: 'yingheConcerned', speaker: '林以澄', text: '「可能只是網站壞掉。」' },
+    { id: 'dB10', character: 'yingheConcerned', text: '話一出口，我自己都覺得太輕。' },
+    { id: 'dB11', text: '【事件紀錄】\n發生「帳密疑似外洩」；尚未處理。' }
+  ], 'trial-end');
+  nodes['trial-end'] = { type: 'end', chapter: 'chapter2' };
+  const story = { version: 'trial-02', title: '雨停之前，請先確認', assets, characterNames, chapters, nodes, starts: ['prologue-intro', 'chapter1-intro', 'chapter2-intro'] };
   if (typeof module !== 'undefined' && module.exports) module.exports = story;
   else root.VN_STORY = story;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

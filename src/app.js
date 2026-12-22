@@ -10,6 +10,7 @@
   let visualVersion = 0;
   let toastTimer;
   let openingHintShown = false;
+  let logTrigger = null;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function stopTyping() { clearInterval(typingTimer); typingTimer = null; isTyping = false; }
@@ -54,14 +55,16 @@
     byId('location-label').textContent = chapter.location;
     loadVisual(byId('background'), story.assets[chapter.background], version);
     const isLine = current.type === 'line';
+    const isChoice = current.type === 'choice';
     byId('chapter-card').hidden = current.type !== 'chapter';
     byId('dialogue').hidden = !isLine;
+    byId('choice-panel').hidden = !isChoice;
     byId('ending').hidden = current.type !== 'end';
-    byId('back-button').disabled = !state.history.length;
     const wrap = byId('character-wrap');
     if (current.character && isLine) {
+      if (byId('character').getAttribute('src') !== story.assets[current.character]) wrap.classList.remove('visible');
       loadVisual(byId('character'), story.assets[current.character], version, () => wrap.classList.add('visible'));
-      const characterName = current.character === 'yinghe' ? '許映禾' : '陳怡君';
+      const characterName = story.characterNames[current.character];
       wrap.classList.toggle('listening', current.speaker !== characterName);
     } else { wrap.classList.remove('visible', 'listening'); }
     if (current.type === 'chapter') {
@@ -76,8 +79,30 @@
       byId('dialogue').classList.toggle('is-monologue', isMonologue);
       byId('speaker').textContent = isMonologue ? '' : current.speaker;
       typeText(current.text);
+      byId('advance-button').focus({ preventScroll: true });
     }
-    if (current.type === 'end') { byId('replay-button').focus({ preventScroll: true }); }
+    if (isChoice) {
+      byId('choice-title').textContent = current.text;
+      byId('choice-options').replaceChildren();
+      current.choices.forEach((choice, index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'choice-button';
+        button.textContent = String.fromCharCode(65 + index) + '．' + choice.label;
+        button.addEventListener('click', () => {
+          if (engine.node(state) !== current) return;
+          state = engine.advance(state, index); render();
+        });
+        byId('choice-options').append(button);
+      });
+      byId('choice-title').focus({ preventScroll: true });
+    }
+    if (current.type === 'end') {
+      byId('ending-record').textContent = state.flags.credentialExposureSuspected
+        ? '本次紀錄：帳密疑似外洩，尚未處理。未核准驗證，不代表已輸入的帳密沒有風險。'
+        : '本次紀錄：已從既有入口查證，並依公司流程回報可疑郵件。';
+      byId('replay-button').focus({ preventScroll: true });
+    }
     document.title = chapter.name + '｜雨停之前，請先確認';
   }
   function start(startId) {
@@ -104,25 +129,69 @@
     byId('start-button').focus({ preventScroll: true });
   }
   function advance() {
-    if (!state || engine.node(state).type === 'end') return;
+    if (!state || byId('log-dialog').open || ['end', 'choice'].includes(engine.node(state).type)) return;
     if (isTyping) { finishText(); return; }
     state = engine.advance(state); render();
   }
   function back() {
-    if (!state || !state.history.length) return;
+    if (!state || byId('log-dialog').open || !state.history.length) return;
     state = engine.back(state); render();
+  }
+  function openLog(event) {
+    if (!state || byId('log-dialog').open) return;
+    if (isTyping) finishText();
+    logTrigger = event.currentTarget;
+    const current = engine.node(state);
+    byId('log-title').textContent = story.chapters[current.chapter].name + ' · Log';
+    const content = byId('log-content');
+    content.replaceChildren();
+    for (const entry of engine.log(state)) {
+      const article = document.createElement('article');
+      article.className = 'log-entry';
+      const heading = document.createElement('h3');
+      heading.textContent = entry.type === 'choice' ? '選擇' : entry.speaker || '旁白';
+      if (entry.role === '內心獨白') heading.textContent += '（內心獨白）';
+      const text = document.createElement('p');
+      text.textContent = entry.text;
+      article.append(heading, text);
+      if (entry.choiceLabel) {
+        const selected = document.createElement('p');
+        selected.className = 'log-selected';
+        selected.textContent = '已選擇：' + entry.choiceLabel;
+        article.append(selected);
+      }
+      content.append(article);
+    }
+    if (!content.childElementCount) {
+      const empty = document.createElement('p');
+      empty.textContent = '本章尚無對話紀錄。';
+      content.append(empty);
+    }
+    byId('log-dialog').showModal();
+    content.scrollTop = content.scrollHeight;
+  }
+  function closeLog() {
+    byId('log-dialog').close();
+    logTrigger?.focus({ preventScroll: true });
   }
   byId('start-button').addEventListener('click', () => start('prologue-intro'));
   byId('chapter-button').addEventListener('click', () => start('chapter1-intro'));
-  byId('replay-button').addEventListener('click', () => start('chapter1-intro'));
+  byId('chapter2-button').addEventListener('click', () => start('chapter2-intro'));
+  byId('replay-button').addEventListener('click', () => start('chapter2-intro'));
   ['home-button', 'controls-home', 'ending-home'].forEach(id => byId(id).addEventListener('click', home));
   byId('chapter-enter').addEventListener('click', advance);
   byId('advance-button').addEventListener('click', advance);
-  byId('back-button').addEventListener('click', back);
+  ['log-button', 'choice-log', 'ending-log'].forEach(id => byId(id).addEventListener('click', openLog));
+  byId('log-close').addEventListener('click', closeLog);
+  byId('log-dialog').addEventListener('cancel', event => { event.preventDefault(); closeLog(); });
   byId('play-screen').addEventListener('click', event => {
     if (!event.target.closest('button') && !event.target.closest('#ending')) advance();
   });
   document.addEventListener('keydown', event => {
+    if (byId('log-dialog').open) {
+      if (event.key === 'Escape') { event.preventDefault(); closeLog(); }
+      return;
+    }
     if (!state || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
     if (event.key === 'ArrowLeft') { event.preventDefault(); back(); }
     else if (event.key === 'ArrowRight') { event.preventDefault(); advance(); }

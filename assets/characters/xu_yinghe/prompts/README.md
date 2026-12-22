@@ -1,6 +1,9 @@
 # 許映禾｜提示詞
 
-[第一幕半身立繪 v01 提示詞](yinghe_act01_explain_v01.prompt.md)
+- [全套中文立繪提示詞與圖片對照](generation-prompts.md)：保存共通設定與 01–11 動作、表情描述；勝倫確認本批生成使用先前提供的中文提示詞。
+- [第一幕半身立繪 v01 最初提示詞](yinghe_act01_explain_v01.prompt.md)：保留最初生成的英文提示詞歷史原文。
 
-對應圖片在上一層 yinghe_act01_explain_v01.png；提示詞歷史原文保留，未修改生成內容。
+第 01 張目前圖片為 [yinghe_01_explain_v01.png](../yinghe_01_explain_v01.png)，舊檔名為 yinghe_act01_explain_v01.png。最初提示詞文件名稱與內文保留歷史原文，不作為目前圖檔路徑。
+
+五官辨識度修改設定已由勝倫捨棄，不作為本批有效提示詞。外部工具的逐次輸入、模型及參數未另提供，不補造相關紀錄。
 

@@ -1,0 +1,22 @@
+{
+  "character": "周明達",
+  "updated": "2026-12-22",
+  "format": "PNG_RGBA",
+  "count": 1,
+  "assets": [
+    {
+      "id": "01",
+      "file": "mingda_01_mug_smile_v01.png",
+      "label": "坐姿持杯・微笑",
+      "status": "勝倫確認使用；固定此動作與表情，暫不製作其他版本",
+      "width": 1199,
+      "height": 1312,
+      "sha256": "95f5634eb95614526f85d7e8e74e2e324d64bdb48640c5422e2f32f5d53a1830",
+      "in_game": true,
+      "prompt": "prompts/mingda_01_mug_smile_v01.prompt.md",
+      "reference": "prompts/references/mingda_01_pose_reference.png",
+      "tool": "image_gen",
+      "scene": "第二章：提醒下午案件進度"
+    }
+  ]
+}

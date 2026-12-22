@@ -28,7 +28,17 @@
       const previous = state.history[state.history.length - 1];
       return { startId: state.startId, nodeId: previous.nodeId, flags: cloneFlags(previous.flags), history: state.history.slice(0, -1) };
     }
-    return { start, node, advance, back };
+    function log(state) {
+      const chapter = node(state).chapter;
+      return [...state.history, { nodeId: state.nodeId }].flatMap(entry => {
+        const current = story.nodes[entry.nodeId];
+        if (current.chapter !== chapter) return [];
+        if (current.type === 'line') return [{ type: 'line', speaker: current.speaker || '', role: current.role || '', text: current.text }];
+        if (current.type === 'choice') return [{ type: 'choice', text: current.text, choiceLabel: entry.choiceLabel || '' }];
+        return [];
+      });
+    }
+    return { start, node, advance, back, log };
   }
   if (typeof module !== 'undefined' && module.exports) module.exports = { createEngine };
   else root.VN_ENGINE = { createEngine };
