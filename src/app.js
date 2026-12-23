@@ -19,6 +19,30 @@
   const interludeDuration = 2000;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  const saveKey = 'before-the-rain-ends.progress';
+  let savedSession = null;
+  let storageFailed = false;
+  let saveNotice = '尚無儲存進度';
+  function refreshContinue() {
+    byId('continue-button').disabled = !savedSession;
+    byId('save-status').textContent = storageFailed ? '無法保留關閉後的進度；本次仍可返回標題繼續。' : savedSession ? '上次進度：' + story.chapters[engine.node(savedSession.state).chapter].name + ' · 開始新遊戲將覆寫此進度' : saveNotice;
+  }
+  function saveProgress() {
+    savedSession = { version:story.version, savedAt:new Date().toISOString(), state };
+    try { window.localStorage.setItem(saveKey, JSON.stringify(savedSession)); }
+    catch { if (!storageFailed) toast('瀏覽器無法儲存進度，關閉網頁後可能無法繼續。'); storageFailed = true; }
+    refreshContinue();
+  }
+  try {
+    const raw = window.localStorage.getItem(saveKey);
+    if (raw) {
+      const saved = JSON.parse(raw);
+      if (saved.version === story.version) savedSession = { ...saved, state:engine.restore(saved.state) };
+      else saveNotice = '故事已更新，請開始新遊戲。';
+    }
+  } catch { savedSession = null; saveNotice = '上次進度無法讀取，請開始新遊戲。'; }
+  refreshContinue();
+
   function stopTyping() { clearInterval(typingTimer); typingTimer = null; isTyping = false; }
   function finishText() { stopTyping(); byId('dialogue-text').textContent = fullText; }
   function typeText(text) {
@@ -63,8 +87,9 @@
     const chapter = story.chapters[current.chapter];
     const version = ++visualVersion;
     byId('chapter-label').textContent = chapter.name;
-    byId('location-label').textContent = chapter.location;
-    const visualLoads = [loadVisual(byId('background'), story.assets[chapter.background], version)];
+    const visual = engine.visual(state);
+    byId('location-label').textContent = visual.location;
+    const visualLoads = [loadVisual(byId('background'), story.assets[visual.background], version)];
     const isLine = current.type === 'line';
     const isChoice = current.type === 'choice';
     byId('dialogue').hidden = !isLine;
@@ -81,7 +106,7 @@
       const isMonologue = !current.speaker || (current.speaker === '林以澄' && current.role === '內心獨白');
       byId('dialogue-heading').hidden = isMonologue;
       byId('dialogue').classList.toggle('is-monologue', isMonologue);
-      byId('speaker').textContent = isMonologue ? '' : current.speaker;
+      byId('speaker').textContent = isMonologue ? '' : current.speaker + (current.role === '電話' ? ' · 電話' : '');
       if (deferText) {
         fullText = current.text;
         byId('dialogue-text').textContent = '';
@@ -102,17 +127,30 @@
         }
         button.textContent = String.fromCharCode(65 + index) + '．' + choice.label;
         button.addEventListener('click', () => {
-          if (transitioning || engine.node(state) !== current) return;
-          state = engine.advance(state, index); render();
+          if (transitioning || story.nodes[state.nodeId] !== current) return;
+          present(engine.advance(state, index));
         });
         byId('choice-options').append(button);
       });
       byId('choice-title').focus({ preventScroll: true });
     }
     if (current.type === 'end') {
-      byId('ending-record').textContent = state.flags.credentialExposureSuspected
-        ? '本次紀錄：帳密疑似外洩，尚未處理。未核准驗證，不代表已輸入的帳密沒有風險。'
-        : '本次紀錄：已從既有入口查證，並依公司流程回報可疑郵件。';
+      const ending = story.endings[current.ending];
+      byId('ending-title').textContent = ending.name;
+      byId('ending-subtitle').textContent = ending.subtitle;
+      byId('ending-description').textContent = ending.description;
+      byId('ending-record').textContent = story.anyRisk(state.flags) ? '本次路線保留曾發生的風險紀錄；通報與補救不會抹去事件。' : '本次路線未發生帳密、公開分享或未核對變更的風險事件。';
+      byId('ending-summary').replaceChildren();
+      for (const entry of story.review(state.flags)) {
+        const article = document.createElement('article');
+        const heading = document.createElement('h3'); heading.textContent = entry.title;
+        const action = document.createElement('p'); action.textContent = entry.action;
+        const impact = document.createElement('p'); impact.textContent = '影響：' + entry.impact;
+        const alternative = document.createElement('p'); alternative.textContent = '可採取的做法：' + entry.alternative;
+        article.append(heading, action, impact, alternative);
+        byId('ending-summary').append(article);
+      }
+      byId('ending-reconsider').hidden = current.ending !== 'ending3';
       byId('replay-button').focus({ preventScroll: true });
     }
     document.title = chapter.name + '｜雨停之前，請先確認';
@@ -124,15 +162,19 @@
       openingHintShown = true;
     }
   }
-  async function present(nextState, starting = false) {
+  async function present(nextState, starting = false, resuming = false) {
     if (transitioning) return;
-    const sceneChanged = starting || engine.node(state).chapter !== engine.node(nextState).chapter;
+    const nextVisual = engine.visual(nextState);
+    const previousVisual = state ? engine.visual(state) : null;
+    const chapterChanged = starting || engine.node(state).chapter !== engine.node(nextState).chapter;
+    const sceneChanged = chapterChanged || previousVisual.background !== nextVisual.background || previousVisual.location !== nextVisual.location;
     const chapter = story.chapters[engine.node(nextState).chapter];
     const isForwardEntry = starting || nextState.history.length > state.history.length;
-    const interlude = sceneChanged && isForwardEntry ? chapter.interlude : null;
+    const interlude = !resuming && sceneChanged && isForwardEntry ? (engine.node(nextState).interlude || (chapterChanged ? chapter.interlude : null)) : null;
     const fade = () => reducedMotion ? Promise.resolve() : new Promise(resolve => setTimeout(resolve, fadeDuration));
     const enter = () => {
       state = nextState;
+      saveProgress();
       if (starting) {
         byId('title-screen').hidden = true;
         byId('play-screen').hidden = false;
@@ -160,7 +202,7 @@
       byId('character-wrap').classList.remove('visible', 'listening');
       byId('screenreader-line').textContent = '';
       const visualRequest = ++visualVersion;
-      await loadVisual(byId('background'), story.assets[chapter.background], visualRequest);
+      await loadVisual(byId('background'), story.assets[nextVisual.background], visualRequest);
       if (version !== transitionVersion) return;
       byId('interlude-elapsed').textContent = interlude.elapsed;
       byId('interlude-place').textContent = interlude.place;
@@ -209,7 +251,7 @@
     byId('character-wrap').classList.remove('visible');
     byId('opening-hint').hidden = true;
     loadVisual(byId('background'), story.assets.station, version);
-    document.title = '雨停之前，請先確認｜試玩版';
+    document.title = '雨停之前，請先確認';
     byId('start-button').focus({ preventScroll: true });
   }
   function advance() {
@@ -279,9 +321,14 @@
     skipTimer = setInterval(skipTick, skipInterval);
   }
   byId('start-button').addEventListener('click', () => start('prologue-intro'));
-  byId('chapter-button').addEventListener('click', () => start('chapter1-intro'));
-  byId('chapter2-button').addEventListener('click', () => start('chapter2-intro'));
-  byId('replay-button').addEventListener('click', () => start('chapter2-intro'));
+  byId('continue-button').addEventListener('click', () => {
+    if (!transitioning && savedSession) { stopSkip(); present(engine.restore(savedSession.state), true, true); }
+  });
+  byId('replay-button').addEventListener('click', () => start('prologue-intro'));
+  byId('ending-reconsider').addEventListener('click', () => {
+    if (!state || transitioning || engine.node(state).ending !== 'ending3') return;
+    present(engine.rewind(state, 'disclosure-choice'));
+  });
   ['home-button', 'controls-home', 'ending-home'].forEach(id => byId(id).addEventListener('click', home));
   byId('advance-button').addEventListener('click', advance);
   ['log-button', 'choice-log', 'ending-log'].forEach(id => byId(id).addEventListener('click', openLog));
@@ -313,6 +360,6 @@
   document.addEventListener('keyup', event => { if (event.key === 'Control') stopSkip(); });
   window.addEventListener('blur', stopSkip);
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopSkip(); });
-  // Preload locally bundled sprites; no server, registration, storage or external request is needed.
-  Object.values(story.assets).forEach(source => { const image = new Image(); image.src = source; });
+  // Preload locally bundled sprites; no registration or external request is needed.
+  Object.entries(story.assets).filter(([key]) => ['station','office','yijunTowel','yinghe'].includes(key)).forEach(([, source]) => { const image = new Image(); image.src = source; });
 })();

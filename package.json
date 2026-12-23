@@ -2,10 +2,13 @@
   "name": "before-the-rain-ends",
   "version": "0.1.0",
   "private": true,
-  "description": "雨停之前，請先確認：序章至第二章視覺小說試玩版",
+  "description": "雨停之前，請先確認：完整六幕與三個結局的職場資安視覺小說",
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "sync:story": "node scripts/build-story-content.cjs"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

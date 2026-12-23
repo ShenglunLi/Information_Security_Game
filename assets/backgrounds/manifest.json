@@ -1,9 +1,5 @@
 {
   "format": "PNG",
-  "nativeSize": [
-    1254,
-    1254
-  ],
   "rendering": {
     "fit": "cover",
     "position": "50% 50%",
@@ -13,7 +9,7 @@
       "9:16",
       "9:19.5"
     ],
-    "note": "比例預覽由 HTML/CSS 提供，尚未完成使用者視覺驗收。"
+    "note": "所有選用背景均為正方形，各圖尺寸獨立記錄；預覽頁支援全部11個場景與多種裁切比例，實際視覺檢視由勝倫進行。"
   },
   "scenes": [
     {
@@ -24,7 +20,11 @@
       "height": 1254,
       "objectPosition": "50% 50%",
       "description": "依使用者月台照片重製，沿軌道望向遠方；電纜沿鐵軌延伸，清晨陰雨、濕地反光。",
-      "dialogue": "父親留下的東西並不多。"
+      "dialogue": "父親留下的東西並不多。",
+      "bytes": 2815367,
+      "sha256": "238be70857d010ede7fda902da7c0d6551436acdcdcfb960b467b57f28512977",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
     },
     {
       "id": "act01-office",
@@ -34,8 +34,180 @@
       "height": 1254,
       "objectPosition": "50% 50%",
       "description": "雨天上午的保經辦公室，中央工作站、窗光及植栽保留辨識度。",
-      "dialogue": "「你就是林以澄？」"
+      "dialogue": "「你就是林以澄？」",
+      "bytes": 2472905,
+      "sha256": "840de9385485f69f70019aaed9a2431c7e57fc6bd774bc7a7a5eb7af74d4956c",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事",
+      "usedIn": [
+        "第一幕",
+        "第二幕"
+      ]
+    },
+    {
+      "id": "act03-breakfast-shop-rain",
+      "title": "第三幕｜雨天午後早餐店",
+      "file": "bg_act03_breakfast_shop_rain_afternoon_v05.png",
+      "width": 1254,
+      "height": 1254,
+      "objectPosition": "50% 50%",
+      "description": "雨天午後早餐店打烊狀態，鐵捲門降至約半關，開口可見部分料理檯與室內座位；冷白照明，戶外無桌椅，無人物。",
+      "dialogue": "陳阿姨把紙杯推到我們面前。",
+      "reference": "references/breakfast_shop_storefront_reference.png",
+      "source": "bg_act03_breakfast_shop_rain_afternoon_v04.png",
+      "bytes": 2510894,
+      "sha256": "3a1ea74e87342c537c115ff85e9477842a271c4c6d431a8872ad3b9a11ca20d4",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
+    },
+    {
+      "id": "act04-bus-rain",
+      "title": "第四幕｜雨天午後公車",
+      "file": "bg_act04_bus_rain_afternoon_v02.png",
+      "width": 2048,
+      "height": 2048,
+      "objectPosition": "50% 50%",
+      "description": "依公車參考照片繪製中段向後的車內視角，四位背景乘客、雨天車窗、紅藍座椅與冷白照明。",
+      "reference": "references/bus_interior_reference.png",
+      "dialogue": "怡君坐在走道另一側。",
+      "revisionNote": "採用工作區現有 v02，外部修訂提示詞與參數未提供。",
+      "bytes": 6823330,
+      "sha256": "41c879be79d13961c48d8fc448ed185656e69dfe5f35fca3090607b2cdb49a49",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
+    },
+    {
+      "id": "act04-arcade-rain",
+      "title": "第四幕｜雨天午後騎樓",
+      "file": "bg_act04_arcade_rain_afternoon_v01.png",
+      "width": 1254,
+      "height": 1254,
+      "objectPosition": "50% 50%",
+      "description": "普通街區方柱平頂騎樓，左側店面、右側臨街柱列，內側避雨通道留空，遠景兩名行人。",
+      "dialogue": "我們在下一站下車，走到較安靜的騎樓。",
+      "bytes": 2866863,
+      "sha256": "51de5c8d5e62cb79e29db045da8ae2807c266972d2eb452645a6c780f809f4ec",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
+    },
+    {
+      "id": "act05-office-evening",
+      "title": "第五幕｜傍晚辦公室",
+      "file": "bg-act05-office-evening-v01.png",
+      "description": "沿用辦公室格局，窗外深藍暮色，室內開燈。",
+      "dialogue": "螢幕上是明達的名字。",
+      "usedIn": [
+        "第五幕"
+      ],
+      "origin": "勝倫提供的完成圖片；生成提示詞及工具參數未提供。",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 5058599,
+      "sha256": "e2a50f4a646cb031889ec17d14f67ab8ff68ba1f78c015b39abb0fd174806d03",
+      "objectPosition": "50% 50%",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
+    },
+    {
+      "id": "act06-meeting-room",
+      "title": "第六幕｜小會議室事件回顧",
+      "file": "bg_act06_meeting_room_review_v01.png",
+      "width": 1254,
+      "height": 1254,
+      "objectPosition": "50% 50%",
+      "description": "淺木長方桌、六張黑色座椅、投影幕與壁掛冷氣，側面霧面玻璃隔間模糊外側空間；桌上三只水杯及兩本記事本，無人物。",
+      "dialogue": "映禾將事件時間軸投到螢幕上。",
+      "bytes": 2410311,
+      "sha256": "1d23d6b94704c72e626dc782ca5586abca738b2f83327b28db7a168092fd7ff8",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入第六幕，事件時間軸以動態劇情文字呈現"
+    },
+    {
+      "id": "ending01-breakfast-shop-sunny",
+      "title": "結局一｜兩天後晴天早餐店",
+      "file": "bg_ending01_breakfast_shop_sunny_v02.png",
+      "width": 1024,
+      "height": 1024,
+      "objectPosition": "50% 50%",
+      "description": "同一早餐店兩天後放晴，鐵捲門升起、地面乾燥無雨水，陽光照入料理檯與室內地板；無人物、戶外無桌椅。",
+      "source": "bg_act03_breakfast_shop_rain_afternoon_v05.png",
+      "supportingReference": "bg_act03_breakfast_shop_rain_afternoon_v04.png",
+      "revisionNote": "勝倫更新 v02；v01 生成提示詞僅為來源紀錄，不代表 v02 實際修改參數。",
+      "bytes": 2287647,
+      "sha256": "b70e51c62973dae6383cdecfbf6d8595c9dfbc5a745621f55639fc60e3eb8933",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
+    },
+    {
+      "id": "ending02-office-cloudy",
+      "title": "結局二｜陰天辦公室",
+      "file": "bg-ending02-office-cloudy-v01.png",
+      "description": "事件處理後一週的陰天辦公室，窗外陰天，室內正常照明。",
+      "dialogue": "回公司後，我把事件時間軸補完。",
+      "usedIn": [
+        "結局二"
+      ],
+      "origin": "勝倫提供的完成圖片；生成提示詞及工具參數未提供。",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1957165,
+      "sha256": "5139cc1023719409d13f6c887756a66c642da904dfc9df5a286c2208b7c547bd",
+      "objectPosition": "50% 50%",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
+    },
+    {
+      "id": "ending03-office-midnight",
+      "title": "結局三｜深夜辦公室",
+      "file": "bg-ending03-office-midnight-v02.png",
+      "description": "深夜辦公室，大部分頂燈關閉，保留檯燈及微弱窗外光。",
+      "dialogue": "「你說的時間，和紀錄對不起來。」",
+      "usedIn": [
+        "結局三"
+      ],
+      "origin": "勝倫提供的完成圖片；生成提示詞及工具參數未提供。",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 4534423,
+      "sha256": "0306c2343e0a971a7e75178a981dfa7a6aeeb0dd2c6e934339115daabb5d3c44",
+      "objectPosition": "50% 50%",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
+    },
+    {
+      "id": "ending03-meeting-room-empty",
+      "title": "結局三｜空著的客戶會談室",
+      "file": "bg_ending03_meeting_room_empty_v01.png",
+      "width": 1254,
+      "height": 1254,
+      "objectPosition": "50% 50%",
+      "description": "沿用第六幕會議室，移除水杯及記事本，投影關閉、布幕收起，保留霧面玻璃與六張座椅。",
+      "source": "bg_act06_meeting_room_review_v01.png",
+      "bytes": 2430254,
+      "sha256": "02b44e1d278379231efb06448d8b6d9673c6e3de82e8f13520e1b3f7e7e9d4e4",
+      "assetStatus": "背景素材已完成；實際裁切與角色疊圖待檢視",
+      "implementationStatus": "已接入完整故事"
     }
-  ]
+  ],
+  "nativeSizes": [
+    [
+      1254,
+      1254
+    ],
+    [
+      2048,
+      2048
+    ],
+    [
+      1024,
+      1024
+    ]
+  ],
+  "summary": {
+    "selectedScenes": 11,
+    "totalBackgroundPng": 18,
+    "historicalVersions": 7,
+    "scriptCoverage": "完整六幕與三個結局背景均已接入；會談室與小會議室共用空間。",
+    "inventory": "inventory.json"
+  }
 }
-

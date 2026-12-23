@@ -1,0 +1,169 @@
+{
+  "summary": {
+    "selectedScenes": 11,
+    "totalBackgroundPng": 18,
+    "historicalVersions": 7,
+    "scriptCoverage": "完整六幕與三個結局背景均已接入；會談室與小會議室共用空間。",
+    "inventory": "inventory.json"
+  },
+  "backgrounds": [
+    {
+      "file": "bg-act05-office-evening-v01.png",
+      "selection": "目前選用",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 5058599,
+      "sha256": "e2a50f4a646cb031889ec17d14f67ab8ff68ba1f78c015b39abb0fd174806d03"
+    },
+    {
+      "file": "bg-ending02-office-cloudy-v01.png",
+      "selection": "目前選用",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1957165,
+      "sha256": "5139cc1023719409d13f6c887756a66c642da904dfc9df5a286c2208b7c547bd"
+    },
+    {
+      "file": "bg-ending03-office-midnight-v01.png",
+      "selection": "歷史版本，保留原檔",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1833264,
+      "sha256": "68a2c333f004e50f058162a1f2795046fb06f360325dd8f5c70068aef466cf37"
+    },
+    {
+      "file": "bg-ending03-office-midnight-v02.png",
+      "selection": "目前選用",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 4534423,
+      "sha256": "0306c2343e0a971a7e75178a981dfa7a6aeeb0dd2c6e934339115daabb5d3c44"
+    },
+    {
+      "file": "bg_act01_office_morning_v01.png",
+      "selection": "目前選用",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2472905,
+      "sha256": "840de9385485f69f70019aaed9a2431c7e57fc6bd774bc7a7a5eb7af74d4956c"
+    },
+    {
+      "file": "bg_act03_breakfast_shop_rain_afternoon_v03.png",
+      "selection": "歷史版本，保留原檔",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2828174,
+      "sha256": "5e3a154f50d62831cb3cdcf70d4309f38b00dc4189028cacb6317567d7323397"
+    },
+    {
+      "file": "bg_act03_breakfast_shop_rain_afternoon_v04.png",
+      "selection": "歷史版本，保留原檔",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2748320,
+      "sha256": "d7fd70c91e7cd4efe998fc19dbb0b73c5339ebd23edc9f1d5090464528012f7e"
+    },
+    {
+      "file": "bg_act03_breakfast_shop_rain_afternoon_v05.png",
+      "selection": "目前選用",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2510894,
+      "sha256": "3a1ea74e87342c537c115ff85e9477842a271c4c6d431a8872ad3b9a11ca20d4"
+    },
+    {
+      "file": "bg_act04_arcade_rain_afternoon_v01.png",
+      "selection": "目前選用",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2866863,
+      "sha256": "51de5c8d5e62cb79e29db045da8ae2807c266972d2eb452645a6c780f809f4ec"
+    },
+    {
+      "file": "bg_act04_bus_rain_afternoon_v01.png",
+      "selection": "歷史版本，保留原檔",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2627525,
+      "sha256": "97fca38c5667c99cbc438f21c7ed74710ad49b9f41f68867a84ea3d04465779f"
+    },
+    {
+      "file": "bg_act04_bus_rain_afternoon_v02.png",
+      "selection": "目前選用",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 6823330,
+      "sha256": "41c879be79d13961c48d8fc448ed185656e69dfe5f35fca3090607b2cdb49a49"
+    },
+    {
+      "file": "bg_act06_meeting_room_review_v01.png",
+      "selection": "目前選用",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2410311,
+      "sha256": "1d23d6b94704c72e626dc782ca5586abca738b2f83327b28db7a168092fd7ff8"
+    },
+    {
+      "file": "bg_ending01_breakfast_shop_sunny_v01.png",
+      "selection": "歷史版本，保留原檔",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2654931,
+      "sha256": "cc9b57b0e7b286b48b8b2b594a480bec1f7debacc0866c36a8bbe17bdefded03"
+    },
+    {
+      "file": "bg_ending01_breakfast_shop_sunny_v02.png",
+      "selection": "目前選用",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 2287647,
+      "sha256": "b70e51c62973dae6383cdecfbf6d8595c9dfbc5a745621f55639fc60e3eb8933"
+    },
+    {
+      "file": "bg_ending03_meeting_room_empty_v01.png",
+      "selection": "目前選用",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2430254,
+      "sha256": "02b44e1d278379231efb06448d8b6d9673c6e3de82e8f13520e1b3f7e7e9d4e4"
+    },
+    {
+      "file": "bg_prologue_station_rain_morning_v01.png",
+      "selection": "歷史版本，保留原檔",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2926053,
+      "sha256": "c8f749fd854cde870b4b500f320aad92eef5b96b88f15a9933eb4895c98da879"
+    },
+    {
+      "file": "bg_prologue_station_rain_morning_v02.png",
+      "selection": "歷史版本，保留原檔",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2553288,
+      "sha256": "bea4b3e14001f4ff1d4431a8f75d27e1db7fa9497b34621de83c64bb13634bb0"
+    },
+    {
+      "file": "bg_prologue_station_rain_morning_v04.png",
+      "selection": "目前選用",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2815367,
+      "sha256": "238be70857d010ede7fda902da7c0d6551436acdcdcfb960b467b57f28512977"
+    }
+  ],
+  "references": [
+    {
+      "file": "references/breakfast_shop_storefront_reference.png",
+      "role": "參考圖片，不計入背景張數"
+    },
+    {
+      "file": "references/bus_interior_reference.png",
+      "role": "參考圖片，不計入背景張數"
+    },
+    {
+      "file": "references/station_layout_reference.png",
+      "role": "參考圖片，不計入背景張數"
+    }
+  ]
+}

@@ -45,15 +45,15 @@
   ], 'chapter1-intro');
   nodes['chapter1-intro'] = { type: 'scene', chapter: 'chapter1', next: 'c01' };
   addSequence('chapter1', [
-    { id: 'c01', text: '推開晴川的門，雨傘收攏的聲音落在腳邊。辦公室裡，比月台暖了一些。' },
+    { id: 'c01', text: '推開晴川的門，雨傘收攏的聲音落在腳邊。辦公室裡，比戶外陰冷的空氣溫暖許多。' },
     { id: 'c02', character: 'yijunTowel', speaker: '陳怡君', role: '資深業務同事', text: '「你就是林以澄？」' },
     { id: 'c03', character: 'yijunTowel', text: '她遞來一條乾毛巾，袖口繡著很小的黃色花朵。' },
     { id: 'c03-intro', character: 'yijunTowel', speaker: '林以澄', role: '內心獨白', text: '陳怡君。報到通知上寫著，這位資深業務同事會帶我熟悉工作。我原本把幾個問題都背好了，見面時卻只顧著擦乾頭髮。' },
-    { id: 'c03-observe', character: 'yijunTowel', speaker: '林以澄', role: '內心獨白', text: '她的深棕長髮垂在米白色外套旁，遞出毛巾時，先替我讓開了進門的位置。我低頭看著自己滴水的袖口，總算敢把一直僵著的肩膀放下來。' },
+    { id: 'c03-observe', character: 'yijunTowel', speaker: '林以澄', role: '內心獨白', text: '她的深棕長髮垂在米白色外套旁，遞出毛巾時，先替我讓開了進門的位置。我低頭看著自己滴水的袖口，總算敢把一直僵著的肩膀放鬆一些。' },
     { id: 'c04', character: 'yijunTowel', speaker: '林以澄', role: '你', text: '「謝謝。這也是新人配備？」' },
     { id: 'c05', character: 'yijunPlayful', speaker: '陳怡君', role: '資深業務同事', text: '「不是。新人配備只有帳號、識別證，還有月底看不懂的報表。」' },
     { id: 'c06', character: 'yijunGentle', text: '她把椅子往旁邊挪了半格。' },
-    { id: 'c07', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「坐這裡。下午會漏光進來，冬天很好看。」' },
+    { id: 'c07', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「坐這裡。下午會漏光進來，窗景很美，冬天也比較不會冷。」' },
     { id: 'c07-observe', character: 'yijunGentle', speaker: '林以澄', role: '內心獨白', text: '我順著她的手看向窗邊。來之前，我只想過座位離主管多遠、電話該怎麼接；她卻先告訴我，這裡什麼時候會有陽光。' },
     { id: 'c08', character: 'yinghe', text: '另一側，映禾把一張帳號啟用說明放在桌上。' },
     { id: 'c08-intro', character: 'yinghe', speaker: '林以澄', role: '內心獨白', text: '許映禾，負責公司的資訊與行政管理。剛才領識別證時，我已經在簽收單上看過她的名字，沒想到連電腦和帳號也是她先替我準備好的。' },
@@ -67,7 +67,7 @@
     { id: 'c13', character: 'yinghePoint', text: '映禾指向螢幕上的通報按鈕。' },
     { id: 'c14', character: 'yinghePoint', speaker: '許映禾', role: '資訊與行政管理專員', text: '「遇到可疑訊息，或不小心做了什麼，從這裡找我。急的話直接打電話。」' },
     { id: 'c15', character: 'yingheTalk', speaker: '林以澄', role: '你', text: '「如果最後只是我想太多？」' },
-    { id: 'c16', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員', text: '「那就花五分鐘確認。比花五天猜測好。」' },
+    { id: 'c16', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員', text: '「那就花五分鐘確認，總比整天提心吊膽好。」' },
     { id: 'c16-observe', character: 'yingheTalk', speaker: '林以澄', role: '內心獨白', text: '我又看了一眼那個通報按鈕。剛才還擔心，問得太多會不會顯得什麼都不懂；聽她這樣說，我把原本想關掉的說明頁留在了螢幕上。' },
     { id: 'c17', character: 'yijunGentle', text: '桌面另一端，怡君的手機亮起。' },
     { id: 'c18', character: 'yijunGentle', speaker: '陳月琴', role: '手機訊息', text: '「醫院說資料可以領了，下午方便嗎？」' },
@@ -76,7 +76,7 @@
     { id: 'c21', character: 'yijunGentle', speaker: '林以澄', role: '你', text: '「我會努力幫上忙。」' },
     { id: 'c22', character: 'yijunFocused', speaker: '陳怡君', role: '資深業務同事', text: '「那先學第一件事。」' },
     { id: 'c23', character: 'yijunFocused', text: '她指了指我螢幕上尚未完成的設定。' },
-    { id: 'c24', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「把自己的門關好。」' }
+    { id: 'c24', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「記得登出帳號，把自己的門關好。」' }
   ], 'chapter2-intro');
   nodes['c12'].next = 'security-question-intro';
   nodes['security-question-intro'] = {
@@ -150,8 +150,157 @@
     { id: 'dB10', character: 'yingheConcerned', text: '話一出口，我自己都覺得太輕。' },
     { id: 'dB11', text: '【事件紀錄】\n發生「帳密疑似外洩」；尚未處理。' }
   ], 'trial-end');
-  nodes['trial-end'] = { type: 'end', chapter: 'chapter2' };
-  const story = { version: 'trial-02', title: '雨停之前，請先確認', assets, characterNames, chapters, nodes, starts: ['prologue-intro', 'chapter1-intro', 'chapter2-intro'] };
+  const content = typeof module !== 'undefined' && module.exports ? require('./story-scenes.js') : root.VN_STORY_SCENES;
+  Object.assign(assets, {
+    breakfastRain: 'assets/backgrounds/bg_act03_breakfast_shop_rain_afternoon_v05.png',
+    breakfastSunny: 'assets/backgrounds/bg_ending01_breakfast_shop_sunny_v02.png',
+    bus: 'assets/backgrounds/bg_act04_bus_rain_afternoon_v02.png',
+    arcade: 'assets/backgrounds/bg_act04_arcade_rain_afternoon_v01.png',
+    officeEvening: 'assets/backgrounds/bg-act05-office-evening-v01.png',
+    officeCloudy: 'assets/backgrounds/bg-ending02-office-cloudy-v01.png',
+    officeMidnight: 'assets/backgrounds/bg-ending03-office-midnight-v02.png',
+    meeting: 'assets/backgrounds/bg_act06_meeting_room_review_v01.png',
+    meetingEmpty: 'assets/backgrounds/bg_ending03_meeting_room_empty_v01.png',
+    yijunRelieved: 'assets/characters/chen_yijun/yijun_02_towel_relieved_v01.png',
+    yijunListening: 'assets/characters/chen_yijun/yijun_06_talk_listening_v01.png',
+    yijunDisappointed: 'assets/characters/chen_yijun/yijun_07_talk_disappointed_v01.png',
+    yijunPhone: 'assets/characters/chen_yijun/magnific_yijun-08-phone-focused-v01_jUugdPkLD0.png',
+    yijunPhoneConcerned: 'assets/characters/chen_yijun/yijun_09_phone_concerned_v02.png',
+    yijunUmbrella: 'assets/characters/chen_yijun/yijun_10_umbrella_gentle_v08.png',
+    yijunRegretful: 'assets/characters/chen_yijun/yijun_11_umbrella_regretful_v06.png',
+    yijunClosedUmbrella: 'assets/characters/chen_yijun/yijun_12_closed_umbrella_gentle_v02.png',
+    yingheMemo: 'assets/characters/xu_yinghe/yinghe_07_memo_explain_v01.png',
+    yingheAsking: 'assets/characters/xu_yinghe/yinghe_08_memo_asking_v01.png',
+    yingheSerious: 'assets/characters/xu_yinghe/yinghe_09_memo_serious_v01.png'
+  });
+  for (const key of Object.keys(assets)) {
+    if (key.startsWith('yijun')) characterNames[key] = '陳怡君';
+    if (key.startsWith('yinghe')) characterNames[key] = '許映禾';
+  }
+  function chapter(id, name, title, location, background, elapsed, place) {
+    chapters[id] = { name, title, location, background, start: id + '-intro', interlude: { elapsed, place } };
+  }
+  chapter('chapter3', '第三幕', '照片裡的人，照片外的人', '早餐店 · 午後', 'breakfastRain', '當天下午', '陳阿姨的早餐店');
+  chapter('chapter4', '第四幕', '你最想先告訴誰', '返回公司的公車', 'bus', '回程途中', '公車上');
+  chapter('chapter5', '第五幕', '主管的聲音', '晴川保經 · 傍晚', 'officeEvening', '當天傍晚', '晴川保經辦公室');
+  chapter('chapter6', '第六幕', '今天還沒有結束', '晴川保經 · 小會議室', 'meeting', '稍後', '晴川保經小會議室');
+  chapter('ending1', '結局一', '確認之後的明天', '陳阿姨的早餐店 · 上午', 'breakfastSunny', '兩天後上午', '陳阿姨的早餐店');
+  chapter('ending2', '結局二', '尚未修好的晴天', '晴川保經 · 陰天', 'officeCloudy', '事件處理後一週', '晴川保經辦公室');
+  chapter('ending3', '結局三', '被延後的明天', '晴川保經 · 深夜', 'officeMidnight', '當天深夜', '晴川保經辦公室');
+
+  const destinations = {
+    act3: ['chapter3', 'data-choice'], act3a: ['chapter3', 'chapter4-intro'], act3b: ['chapter3', 'chapter4-intro'],
+    act4: ['chapter4', 'report-entry'], act4a: ['chapter4', 'chapter5-intro'], act4b: ['chapter4', 'chapter5-intro'], act4c: ['chapter4', 'chapter5-intro'],
+    act4safea: ['chapter4', 'chapter5-intro'], act4safeb: ['chapter4', 'chapter5-intro'], act4safec: ['chapter4', 'chapter5-intro'],
+    act5: ['chapter5', 'bank-choice'], act5a: ['chapter5', 'chapter6-intro'], act5b: ['chapter5', 'chapter6-intro'],
+    act6: ['chapter6', 'disclosure-choice'], act6safe: ['chapter6', 'work-choice'], act6safea: ['chapter6', 'ending1-intro'], act6safeb: ['chapter6', 'ending1-intro'], ending1: ['ending1', 'epilogue-route'],
+    epilogueYinghe: ['ending1', 'ending1close-01'], epilogueYijun: ['ending1', 'ending1close-01'], ending1close: ['ending1', 'ending1-end'],
+    ending2: ['ending2', 'ending2-end'], ending3: ['ending3', 'ending3-reconsider']
+  };
+  for (const [key, [chapterId, next]] of Object.entries(destinations)) {
+    let outdoor = false;
+    let returned = false;
+    const entries = content.sections[key].map((entry, index) => {
+      const result = { id: key + '-' + String(index + 1).padStart(2, '0'), ...entry };
+      if (key === 'act3a' && entry.text.startsWith('離開早餐店後')) outdoor = true;
+      if ((key === 'act4b' && entry.text.startsWith('我們在下一站下車')) || (key === 'act4safeb' && entry.text.startsWith('我們下車後'))) outdoor = true;
+      if ((key === 'act4c' || key === 'act4safec') && entry.text.startsWith('回到公司後')) returned = true;
+      if (outdoor) { result.background = 'arcade'; result.location = '街邊騎樓 · 午後'; }
+      if (returned || key === 'act4safea') { result.background = 'officeEvening'; result.location = '晴川保經 · 傍晚'; }
+      if (key === 'act4safea' && index === 0) result.interlude = { elapsed: '回到公司', place: '晴川保經辦公室' };
+      if (entry.emptyRoom) { result.background = 'meetingEmpty'; result.location = '晴川保經 · 客戶會談室'; }
+      if (entry.emptyRoom && !content.sections[key][index - 1]?.emptyRoom) result.interlude = { elapsed: '數日後', place: '空著的客戶會談室' };
+      if (key.startsWith('epilogue') || key === 'ending1close') { result.background = 'officeEvening'; result.location = '晴川保經 · 下班前'; }
+      if (key === 'epilogueYinghe' && index === 0) result.interlude = { elapsed: '下班前', place: '晴川保經辦公室' };
+      if (key === 'epilogueYijun' && index === 0) result.interlude = { elapsed: '下班前', place: '晴川保經辦公室門口' };
+      const speaker = entry.speaker;
+      if (speaker === '陳月琴' || speaker === '覆核人員' || speaker === '來電聲音') {
+        // No substitute sprite for a character whose artwork is still pending.
+        if (speaker === '覆核人員' || speaker === '來電聲音') result.role = '電話';
+      } else if (key === 'act4a') {
+        // Yinghe is on the phone, not physically present on the bus.
+        if (speaker === '許映禾') result.role = '電話';
+      } else if (key === 'act4safea') result.character = 'yingheTalk';
+      else if (key === 'act4safeb') result.character = 'yijunGentle';
+      else if (key === 'act4b') result.character = 'yijunPhoneConcerned';
+      else if (key === 'act4') result.character = 'yijunPhone';
+      else if (key === 'act3' || key === 'act3a') result.character = outdoor ? 'yijunGentle' : 'yijunListening';
+      else if (key === 'act3b') result.character = 'yijunPhoneConcerned';
+      else if (key.startsWith('act6')) result.character = speaker === '周明達' ? 'mingda' : 'yingheMemo';
+      else if (key === 'act5a') {
+        if (index < 4) { if (speaker === '周明達') result.role = '電話'; }
+        else result.character = 'yingheTalk';
+      } else if (key === 'act5b' && index >= 4) result.character = 'mingda';
+      else if (key === 'ending1' && speaker !== '陳月琴') result.character = 'yijunGentle';
+      else if (key === 'epilogueYijun') result.character = 'yijunClosedUmbrella';
+      else if (key === 'ending2') {
+        if (speaker === '周明達') result.character = 'mingda';
+        else if (entry.text.startsWith('怡君把那條') || index > content.sections[key].findIndex(e => e.text.startsWith('怡君把那條'))) result.character = 'yijunRelieved';
+        else if (speaker !== '陳月琴') result.character = 'yingheMemo';
+      } else if (key === 'ending3' && !entry.emptyRoom) {
+        result.character = index < 2 ? 'yingheSerious' : index < 6 ? 'yingheAsking' : 'yijunDisappointed';
+      }
+      return result;
+    });
+    addSequence(chapterId, entries, next);
+  }
+  nodes['act4-03'].next = 'phone-status';
+  nodes['phone-status'] = { type: 'line', chapter: 'chapter4', textKey: 'phone', next: 'act4-04' };
+  for (const [id, section] of Object.entries({chapter3:'act3',chapter4:'act4',chapter5:'act5',chapter6:'act6',ending1:'ending1',ending2:'ending2',ending3:'ending3'})) {
+    nodes[id + '-intro'] = { type: 'scene', chapter: id, next: section + '-01' };
+  }
+  nodes['chapter6-intro'] = { type:'route', chapter:'chapter6', flag:'anyRisk', yes:'act6-01', no:'act6safe-01' };
+  nodes.dA07.next = 'chapter3-intro';
+  nodes.dB11.next = 'chapter3-intro';
+  function choice(id, chapterId, text, labels, targets, sets) {
+    nodes[id] = { type: 'choice', chapter: chapterId, text, choices: labels.map((label, i) => ({ label, next: targets[i], set: sets[i] })) };
+  }
+  choice('data-choice', 'chapter3', '這些文件，現在可以交給誰？', content.choices.data, ['act3a-01', 'act3b-01'], [{customerDataExposureSuspected:false}, {customerDataExposureSuspected:true}]);
+  choice('report-choice', 'chapter4', '這件事，你想先告訴誰？', content.choices.report, ['act4a-01', 'act4b-01', 'act4c-01'], [{reportingRequired:true,reportedImmediately:true,reportRoute:'yinghe'}, {reportingRequired:true,reportedImmediately:true,reportRoute:'yijun'}, {reportingRequired:true,reportedImmediately:false,reportRoute:'withheld'}]);
+  nodes['report-entry'] = { type:'route', chapter:'chapter4', flag:'anyRisk', yes:'report-choice', no:'social-choice' };
+  choice('social-choice', 'chapter4', '回公司的路上，你想怎麼利用這段時間？', content.choices.social, ['act4safea-01', 'act4safeb-01', 'act4safec-01'], [{reportingRequired:false,reportRoute:'yinghe'}, {reportingRequired:false,reportRoute:'yijun'}, {reportingRequired:false,reportRoute:'routine'}]);
+  choice('bank-choice', 'chapter5', '熟悉的聲音催促你送件，你決定怎麼做？', content.choices.bank, ['act5a-01', 'act5b-01'], [{unverifiedChangeSubmitted:false}, {unverifiedChangeSubmitted:true}]);
+  choice('disclosure-choice', 'chapter6', '你願意補上完整經過嗎？', content.choices.disclosure, ['ending-route', 'ending3-intro'], [{fullDisclosure:true}, {fullDisclosure:false}]);
+  choice('work-choice', 'chapter6', '今天的確認都已留下紀錄，接下來你想先做什麼？', content.choices.work, ['act6safea-01', 'act6safeb-01'], [{workReview:'planning'}, {workReview:'learning'}]);
+  nodes['ending-route'] = { type:'route', chapter:'chapter6', flag:'anyRisk', yes:'ending2-intro', no:'ending1-intro' };
+  nodes['epilogue-route'] = { type:'route', chapter:'ending1', flag:'reportRoute', equals:'yinghe', yes:'epilogueYinghe-01', no:'epilogue-yijun-route' };
+  nodes['epilogue-yijun-route'] = { type:'route', chapter:'ending1', flag:'reportRoute', equals:'yijun', yes:'epilogueYijun-01', no:'ending1close-01' };
+  nodes['ending3-reconsider'] = { type:'choice', chapter:'ending3', text:'是否回到會議室，把尚未說出的部分補上？', background:'meetingEmpty', location:'晴川保經 · 客戶會談室', choices:[
+    {label:'回到選項五。',next:'disclosure-choice',rewind:true}, {label:'結束本次故事，查看事件回顧。',next:'ending3-end'}
+  ] };
+  const endings = {
+    ending1:{ name:'確認之後的明天', subtitle:'雨停之前，請先確認', description:'你留下了確認的時間，也守住了交到手上的信任。' },
+    ending2:{ name:'尚未修好的晴天', subtitle:'裂縫仍然有人接住', description:'風險曾經發生。完整說明之後，處置與修復才有機會繼續。' },
+    ending3:{ name:'被延後的明天', subtitle:'沒有回覆的訊息', description:'尚未說出的細節，讓別人只能在不完整的資訊下繼續工作。' }
+  };
+  for (const id of Object.keys(endings)) nodes[id+'-end'] = { type:'end',chapter:id,ending:id,...(id==='ending3'?{background:'meetingEmpty',location:'晴川保經 · 客戶會談室'}:id==='ending1'?{background:'officeEvening',location:'晴川保經 · 下班前'}:{}) };
+  function anyRisk(flags) { return !!(flags.credentialExposureSuspected || flags.customerDataExposureSuspected || flags.unverifiedChangeSubmitted); }
+  function review(flags) {
+    const seen = key => Object.prototype.hasOwnProperty.call(flags, key);
+    const report = !seen('reportingRequired')
+      ? { title:'第四幕通報與交流', action:'未經歷此段。', impact:'沒有本段選擇紀錄。', alternative:'有疑似外洩時立即通報；日常問題可依需要請教。' }
+      : flags.reportingRequired
+        ? { title:'通報時間', action:flags.reportedImmediately?(flags.reportRoute==='yijun'?'向怡君坦白，一起立即聯絡映禾。':'立即向映禾完整說明。'):'選擇先不說，未即時通報。', impact:flags.reportedImmediately?'團隊能提早確認與處置；歷史風險仍保留。':'延後通報可能增加調查與處置的困難。', alternative:'先通報已知經過與不確定處，不必等自己查清楚。' }
+        : { title:'第四幕日常交流', action:'當時未發生帳密或客戶資料疑似外洩，無須新增事件通報。'+(flags.reportRoute==='yinghe'?'向映禾請教後續流程。':flags.reportRoute==='yijun'?'與怡君交流客戶會面的心得。':'整理待辦事項，依原定流程繼續工作。'), impact:'日常請教與正常工作均不構成延誤通報；可疑郵件的查證回報另行記錄。', alternative:'依需要請教同事；若後續發現異常，再立即通報。' };
+    return [
+      { title:'可疑郵件', action:!seen('credentialExposureSuspected')?'未經歷此段。':flags.credentialExposureSuspected?'曾在可疑頁面輸入帳密，沒有核准驗證。':'由既有書籤與聯絡方式查證並回報。', impact:flags.credentialExposureSuspected?'未核准驗證仍須處理帳密風險。':'避免把熟悉外觀當成可信任入口。', alternative:'以既有入口查證，誤輸帳密時立即通報。' },
+      { title:'客戶資料', action:!seen('customerDataExposureSuspected')?'未經歷此段。':flags.customerDataExposureSuspected?'曾將整包客戶文件放入公開分享連結。':'先確認身分、客戶意願與授權，依程序提供必要資料。', impact:flags.customerDataExposureSuspected?'撤銷連結也不能保證先前沒有下載。':'客戶保有決定資料提供範圍的權利。', alternative:'確認收件人、授權及必要範圍，使用核准的傳送方式。' },
+      report,
+      { title:'冒名指示與變更申請', action:!seen('unverifiedChangeSubmitted')?'未經歷此段。':flags.unverifiedChangeSubmitted?'未核對就送出帳戶變更，已由覆核攔下。':'透過既有電話回撥，發現冒名指示並停止變更。', impact:flags.unverifiedChangeSubmitted?'未進入後續撥款，但仍保留未核對即送件的紀錄。':'熟悉聲音與案件細節不能單獨證明身分。', alternative:'回撥既有電話，依程序確認申請人與帳戶。' },
+      !anyRisk(flags) ? { title:'工作回顧與後續安排', action:!seen('workReview')?'尚未完成日常回顧。':flags.workReview==='planning'?'確認後續工作與客戶聯繫安排。':'整理今天學到的查證重點。', impact:'以正常工作回顧銜接後續服務。', alternative:'留下核對紀錄與負責窗口，遇到新的要求再確認。' } : { title:'完整說明', action:!seen('fullDisclosure')?'尚未進入會議選擇。':flags.fullDisclosure?'補上完整經過與不確定之處。':'只說已被發現的部分。', impact:flags.fullDisclosure?'團隊可以依完整經過繼續處置；曾發生的事件不會因此消失。':'缺漏的時間軸讓團隊難以確認實際影響。', alternative:'完整說明已知與未知，配合調查及後續聯繫。' }
+    ];
+  }
+  function describe(key, flags) {
+    if (key === 'timeline') return review(flags).slice(0,4).map(entry=>entry.title+'：'+entry.action).join('\n\n');
+    if (key === 'phone') {
+      const lines=[];
+      if(flags.credentialExposureSuspected) lines.push('先前那筆未核准的登入驗證通知，還留在手機裡。');
+      if(flags.customerDataExposureSuspected) lines.push('剛送出的分享連結停在對話裡，我還沒確認誰看過。');
+      return lines.length?lines.join('\n\n'):'下午的待辦清單還有幾項沒有完成。';
+    }
+    return '';
+  }
+  const story = { version: 'full-03', title: '雨停之前，請先確認', assets, characterNames, chapters, nodes, endings, anyRisk, review, describe, starts: ['prologue-intro', 'chapter1-intro', 'chapter2-intro', 'chapter3-intro', 'chapter4-intro', 'chapter5-intro', 'chapter6-intro'] };
   if (typeof module !== 'undefined' && module.exports) module.exports = story;
   else root.VN_STORY = story;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
