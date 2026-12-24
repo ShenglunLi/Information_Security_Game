@@ -58,7 +58,7 @@
     { id: 'c08', character: 'yinghe', text: '另一側，映禾把一張帳號啟用說明放在桌上。' },
     { id: 'c08-intro', character: 'yinghe', speaker: '林以澄', role: '內心獨白', text: '許映禾，負責公司的資訊與行政管理。剛才領識別證時，我已經在簽收單上看過她的名字，沒想到連電腦和帳號也是她先替我準備好的。' },
     { id: 'c08-observe', character: 'yinghe', speaker: '林以澄', role: '內心獨白', text: '她留著俐落的黑色短髮，銀框眼鏡後的目光在我和螢幕之間停了停。我坐正了一點。她沒有催，只把說明紙轉到我看得清楚的方向。' },
-    { id: 'c09', character: 'yinghe', speaker: '許映禾', role: '資訊與行政管理專員', text: '「公司系統從這裡進。先設定專用密碼，再完成多因素驗證。密碼管理工具已經裝好了。」' },
+    { id: 'c09', character: 'yinghe', speaker: '許映禾', role: '資訊與行政管理專員', text: '「帳號已經開通了，接下來完成登入設定。」' },
     { id: 'c10', character: 'yinghe', speaker: '林以澄', role: '你', text: '「我原本有一組很熟的——」' },
     { id: 'c11', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員', text: '「留給原本那個帳號。」' },
     { id: 'c12', character: 'yijunPlayful', text: '怡君笑了。' }
@@ -78,18 +78,15 @@
     { id: 'c23', character: 'yijunFocused', text: '她指了指我螢幕上尚未完成的設定。' },
     { id: 'c24', character: 'yijunGentle', speaker: '陳怡君', role: '資深業務同事', text: '「記得登出帳號，把自己的門關好。」' }
   ], 'chapter2-intro');
-  nodes['c12'].next = 'security-question-intro';
-  nodes['security-question-intro'] = {
-    type: 'line', chapter: 'chapter1', character: 'yingheTalk', speaker: '許映禾',
-    text: '「目前為止有問題想問嗎？」', next: 'security-questions'
-  };
+  nodes['c12'].next = 'security-questions';
   nodes['security-questions'] = {
-    type: 'choice', chapter: 'chapter1', text: '目前為止有問題想問嗎？',
-    choices: [
-      { label: '什麼是多因素驗證？', next: 'mfa-explain-01', usedFlag: 'askedMfa', set: { askedMfa: true } },
-      { label: '密碼管理工具？', next: 'password-manager-01', usedFlag: 'askedPasswordManager', set: { askedPasswordManager: true } },
-      { label: '為什麼不能沿用之前的密碼？', next: 'password-reuse-01', usedFlag: 'askedPasswordReuse', set: { askedPasswordReuse: true } },
-      { label: '沒有問題，收到！', next: 'c13' }
+    type: 'line', chapter: 'chapter1', character: 'yingheTalk', speaker: '許映禾', role: '資訊與行政管理專員',
+    text: '「公司系統從這裡進。先設定專用密碼，再完成多因素驗證。密碼管理工具已經裝好了。目前為止有問題嗎？」',
+    next: 'c13',
+    interactions: [
+      { label: '設定專用密碼', next: 'password-reuse-01', completedFlag: 'askedPasswordReuse' },
+      { label: '多因素驗證', next: 'mfa-explain-01', completedFlag: 'askedMfa' },
+      { label: '密碼管理工具', next: 'password-manager-01', completedFlag: 'askedPasswordManager' }
     ]
   };
   addSequence('chapter1', [
@@ -107,6 +104,9 @@
     { id: 'password-reuse-02', character: 'yingheTalk', speaker: '許映禾', text: '「所以每個帳號都要有不同的密碼，公司帳號也不要沿用私人帳號的。只在舊密碼後面加個數字或公司名稱，仍然容易被猜到。」' },
     { id: 'password-reuse-03', character: 'yingheTalk', speaker: '許映禾', text: '「不用全部靠自己記。讓密碼管理工具產生並保存不同的長密碼，再搭配多因素驗證，就能減少一個帳號出事、其他帳號也跟著受影響的風險。」' }
   ], 'security-questions');
+  nodes['mfa-explain-03'].set = { askedMfa: true };
+  nodes['password-manager-03'].set = { askedPasswordManager: true };
+  nodes['password-reuse-03'].set = { askedPasswordReuse: true };
   nodes['chapter2-intro'] = { type: 'scene', chapter: 'chapter2', next: 'd01' };
   addSequence('chapter2', [
     { id: 'd01', text: '到職後的第二個星期一，上午十一點四十分。電子郵件跳出通知。' },
@@ -300,7 +300,7 @@
     }
     return '';
   }
-  const story = { version: 'full-03', title: '雨停之前，請先確認', assets, characterNames, chapters, nodes, endings, anyRisk, review, describe, starts: ['prologue-intro', 'chapter1-intro', 'chapter2-intro', 'chapter3-intro', 'chapter4-intro', 'chapter5-intro', 'chapter6-intro'] };
+  const story = { version: 'full-04', title: '雨停之前，請先確認', assets, characterNames, chapters, nodes, endings, anyRisk, review, describe, starts: ['prologue-intro', 'chapter1-intro', 'chapter2-intro', 'chapter3-intro', 'chapter4-intro', 'chapter5-intro', 'chapter6-intro'] };
   if (typeof module !== 'undefined' && module.exports) module.exports = story;
   else root.VN_STORY = story;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

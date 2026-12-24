@@ -13,7 +13,7 @@ function run(choices, { stop, state = engine.start() } = {}) {
     const current = engine.node(state);
     if (stop?.(state) || current.type === 'end') return { state, visited };
     visited.push({ id:state.nodeId, text:current.text, flags:{...state.flags} });
-    const index = state.nodeId === 'security-questions' ? 3 : (choices[state.nodeId] ?? (state.nodeId === 'social-choice' ? choices['report-choice'] : undefined) ?? 0);
+    const index = choices[state.nodeId] ?? (state.nodeId === 'social-choice' ? choices['report-choice'] : undefined) ?? 0;
     state = engine.advance(state, current.type === 'choice' ? index : undefined);
   }
   throw Error('路線未在預期步數內結束');

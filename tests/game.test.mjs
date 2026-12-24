@@ -31,7 +31,7 @@ test('所有章節、條件路由與素材連結有效，七個起點皆可抵�
       assert.equal(['line', 'choice'].includes(engine.node(state).type), true, '場景標記不應成為需要操作的節點');
       assert.ok(!visited.has(state.nodeId), '劇情不能形成死循環');
       visited.add(state.nodeId);
-      state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : engine.node(state).type === 'choice' ? choiceIndex : undefined);
+      state = engine.advance(state, engine.node(state).type === 'choice' ? choiceIndex : undefined);
     }
     assert.ok(['ending1-end', 'ending2-end', 'ending3-end'].includes(state.nodeId));
     assert.equal(visited.has('c24'), ['prologue-intro','chapter1-intro'].includes(start));
@@ -76,7 +76,7 @@ test('Log 只顯示目前章節已讀至當前句的內容，跨章及重玩不�
   let state = engine.start();
   assert.deepEqual(engine.log(state).map(entry => entry.text), [story.nodes.p01.text]);
   assert.ok(!engine.log(state).some(entry => entry.text === story.nodes.p02.text));
-  while (engine.node(state).chapter !== 'chapter1') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
+  while (engine.node(state).chapter !== 'chapter1') state = engine.advance(state, undefined);
   assert.deepEqual(engine.log(state).map(entry => entry.text), [story.nodes.c01.text]);
   assert.deepEqual(engine.log(engine.start('chapter2-intro')).map(entry => entry.text), [story.nodes.d01.text]);
 });
@@ -84,11 +84,11 @@ test('Log 只顯示目前章節已讀至當前句的內容，跨章及重玩不�
 test('各起點直接進入敘述，跨場景回溯回到上一場景末句', () => {
   for (const start of story.starts) assert.equal(engine.node(engine.start(start)).type, 'line');
   let state = engine.start();
-  while (state.nodeId !== 'p11') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
+  while (state.nodeId !== 'p11') state = engine.advance(state, undefined);
   const nextScene = engine.advance(state);
   assert.equal(nextScene.nodeId, 'c01');
   assert.deepEqual(engine.back(nextScene), state);
-  while (state.nodeId !== 'c24') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
+  while (state.nodeId !== 'c24') state = engine.advance(state, undefined);
   const secondScene = engine.advance(state);
   assert.equal(secondScene.nodeId, 'd01');
   assert.deepEqual(engine.back(secondScene), state);
@@ -96,7 +96,7 @@ test('各起點直接進入敘述，跨場景回溯回到上一場景末句', ()
 
 test('Log 記錄實際選項與所走分支，回溯後不保留被撤回的內容，也不改變遊戲狀態', () => {
   let state = engine.start('chapter2-intro');
-  while (engine.node(state).type !== 'choice') state = engine.advance(state, state.nodeId === 'security-questions' ? 3 : undefined);
+  while (engine.node(state).type !== 'choice') state = engine.advance(state, undefined);
   const unselected = engine.log(state).at(-1);
   assert.equal(unselected.type, 'choice');
   assert.equal(unselected.choiceLabel, '');
@@ -115,23 +115,47 @@ test('Log 記錄實際選項與所走分支，回溯後不保留被撤回的內�
   assert.equal(engine.log(state).at(-1).text, story.nodes.dA01.text);
 });
 
-test('安全問答可循環詢問並保留已問標記，只有確認無問題才離開', () => {
+test('互動教學讀完才記錄，全部完成自動接續，支援重讀、存檔及回溯', () => {
   let state = engine.start('chapter1-intro');
   while (state.nodeId !== 'security-questions') state = engine.advance(state);
   const before = state;
-  for (const index of [0, 1, 2, 0]) {
+  assert.equal(engine.advance(state).nodeId, 'c13');
+  assert.throws(() => engine.advance(state, 3), /請先選擇/);
+  for (const [step, index] of [0, 0, 1, 2].entries()) {
+    const item = story.nodes['security-questions'].interactions[index];
+    const wasRead = !!state.flags[item.completedFlag];
     state = engine.advance(state, index);
-    let count = 0;
-    while (state.nodeId !== 'security-questions') { state = engine.advance(state); assert.ok(++count < 10); }
-    assert.equal(state.flags.askedMfa, true);
+    assert.equal(!!state.flags[item.completedFlag], wasRead);
+    assert.deepEqual(engine.restore(state), state);
+    state = engine.advance(state);
+    state = engine.advance(state);
+    assert.equal(!!state.flags[item.completedFlag], wasRead);
+    state = engine.advance(state);
+    assert.equal(state.flags[item.completedFlag], true);
+    assert.equal(state.nodeId, step === 3 ? 'c13' : 'security-questions');
+    assert.deepEqual(engine.restore(state), state);
   }
-  assert.equal(state.flags.askedPasswordManager, true);
-  assert.equal(state.flags.askedPasswordReuse, true);
-  assert.equal(engine.advance(state, 3).nodeId, 'c13');
-  assert.ok(engine.log(state).some(entry => entry.text === story.nodes['mfa-explain-01'].text));
+  assert.ok(engine.log(state).some(entry => entry.choiceLabel === '設定專用密碼'));
+  assert.equal(engine.back(state).flags.askedPasswordManager, undefined);
   while (state.history.length > before.history.length) state = engine.back(state);
   assert.deepEqual(state, before);
   assert.deepEqual(engine.start('chapter1-intro').flags, {});
+});
+
+test('六種教學閱讀順序都能自動接續，未讀項目不會提前完成', () => {
+  for (const order of [[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]]) {
+    let state = engine.start('chapter1-intro');
+    while (state.nodeId !== 'security-questions') state = engine.advance(state);
+    for (const [step, index] of order.entries()) {
+      state = engine.advance(state, index);
+      for (let line = 0; line < 3; line++) state = engine.advance(state);
+      assert.equal(state.nodeId, step === 2 ? 'c13' : 'security-questions');
+      for (const [topic, item] of story.nodes['security-questions'].interactions.entries()) {
+        assert.equal(!!state.flags[item.completedFlag], order.slice(0, step + 1).includes(topic));
+      }
+    }
+    assert.deepEqual(engine.restore(state), state);
+  }
 });
 
 test('劇情不包含臨時帳號設定操作，頁面無註冊或存檔欄位', async () => {
@@ -140,7 +164,7 @@ test('劇情不包含臨時帳號設定操作，頁面無註冊或存檔欄位',
   const app = await readFile(new URL('../src/app.js', import.meta.url), 'utf8');
   const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
   assert.match(app, /localStorage/);
-  assert.doesNotMatch(html, /<input|save-button|chapter-select/);
+  assert.doesNotMatch(html, /type="(?:text|password)"|save-button|chapter-select/);
   for (const match of app.matchAll(/byId\('([^']+)'\)/g)) assert.ok(html.includes(`id="${match[1]}"`), `缺少介面元素 ${match[1]}`);
 });
 

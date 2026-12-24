@@ -10,7 +10,7 @@
     const cloneFlags = flags => ({ ...flags });
     function enterScene(state) {
       const visited = new Set();
-      while (node(state)?.type === 'scene' || node(state)?.type === 'route' || !matches(state.flags, node(state)?.when)) {
+      while (node(state)?.type === 'scene' || node(state)?.type === 'route' || !matches(state.flags, node(state)?.when) || node(state)?.interactions?.every(item => state.flags[item.completedFlag])) {
         if (visited.has(state.nodeId)) throw new Error('場景連結形成循環');
         visited.add(state.nodeId);
         const current = node(state);
@@ -30,11 +30,12 @@
       const current = node(state);
       if (!current || current.type === 'end') return state;
       let target = current.next;
-      let flags = cloneFlags(state.flags);
+      let flags = { ...state.flags, ...current.set };
       let choiceLabel = null;
-      if (current.type === 'choice') {
-        if (!Number.isInteger(choiceIndex) || !current.choices[choiceIndex]) throw new Error('請先選擇一個選項');
-        const choice = current.choices[choiceIndex];
+      if (current.type === 'choice' || (current.interactions && choiceIndex !== undefined)) {
+        const choices = current.interactions || current.choices;
+        if (!Number.isInteger(choiceIndex) || !choices[choiceIndex]) throw new Error('請先選擇一個選項');
+        const choice = choices[choiceIndex];
         if (choice.rewind) return rewind(state, choice.next);
         target = choice.next;
         flags = { ...flags, ...choice.set };
@@ -65,7 +66,7 @@
       return [...state.history, { nodeId: state.nodeId }].flatMap(entry => {
         const current = node({ nodeId:entry.nodeId, flags:entry.flags || state.flags });
         if (current.chapter !== chapter) return [];
-        if (current.type === 'line') return [{ type: 'line', speaker: current.speaker || '', role: current.role || '', text: current.text }];
+        if (current.type === 'line') return [{ type: 'line', speaker: current.speaker || '', role: current.role || '', text: current.text, choiceLabel: entry.choiceLabel || '' }];
         if (current.type === 'choice') return [{ type: 'choice', text: current.text, choiceLabel: entry.choiceLabel || '' }];
         return [];
       });
@@ -77,7 +78,8 @@
         if (entry.nodeId !== restored.nodeId) throw new Error('進度路線不符');
         const current = node(restored);
         if (current.type === 'end') throw new Error('結局後仍有進度');
-        const index = current.type === 'choice' ? current.choices.findIndex(c => c.label === entry.choiceLabel && !c.rewind) : undefined;
+        const choices = current.interactions || current.choices;
+        const index = choices && entry.choiceLabel !== null ? choices.findIndex(c => c.label === entry.choiceLabel && !c.rewind) : undefined;
         restored = advance(restored, index);
       }
       if (JSON.stringify(restored) !== JSON.stringify(saved)) throw new Error('進度內容不符');

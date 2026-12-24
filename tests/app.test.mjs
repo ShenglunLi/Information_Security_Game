@@ -38,7 +38,7 @@ function createApp({ reducedMotion = true, storage = new Map(), blocked = false 
     closest(selector) { return selector === 'button' && this.tag === 'button' ? this : null; }
     showModal() { this.open = true; }
     close() { this.open = false; }
-    click() { if (this.disabled) return; for (const handler of this.events.click || []) handler({ currentTarget: this, target: this }); }
+    click() { if (this.disabled) return; for (const handler of this.events.click || []) handler({ currentTarget: this, target: this, stopPropagation() {} }); }
   }
   const elements = new Map([...html.matchAll(/<([a-z]+)([^>]*\bid="([^"]+)"[^>]*)>/g)].map(([, tag, attributes, id]) => {
     const element = new Element(tag);
@@ -74,6 +74,7 @@ function createApp({ reducedMotion = true, storage = new Map(), blocked = false 
     blur() { windowEvents.blur(); },
     hide() { document.hidden = true; document.events.visibilitychange(); },
     skipTick() { for (const { callback, delay } of [...intervals.values()]) if (delay === 120) callback(); },
+    typingTick() { for (const { callback, delay } of [...intervals.values()]) if (delay === 24) callback(); },
     async until(predicate) {
       for (let attempt = 0; attempt < 30; attempt++) {
         for (let microtask = 0; microtask < 6; microtask++) await Promise.resolve();
@@ -190,45 +191,51 @@ test('序幕至第一幕在辦公室背景顯示三年後，過場期間隱藏�
   assert.equal(app.get('dialogue-text').textContent, story.nodes.c01.text);
 });
 
-test('安全問答已讀變淡仍可再次詢問，並能確認後繼續', async () => {
+test('對話文字可開啟教學，全部讀完自動接續，提示設定可儲存及關閉', async () => {
   const app = createApp();
+  assert.equal(app.get('interaction-hints').checked, false);
+  app.get('interaction-hints').checked = true;
+  app.get('interaction-hints').events.change[0]();
+  assert.ok(app.get('game').classList.has('show-interaction-hints'));
+  const reloaded = createApp({storage:app.storage});
+  assert.equal(reloaded.get('interaction-hints').checked, true);
+  reloaded.get('interaction-hints').checked = false;
+  reloaded.get('interaction-hints').events.change[0]();
+  assert.ok(!reloaded.get('game').classList.has('show-interaction-hints'));
   app.startAt('chapter1-intro');
   await app.settle();
-  for (let i = 0; i < 40 && app.get('dialogue-text').textContent !== story.nodes.c11.text; i++) app.get('advance-button').click();
-  assert.equal(app.get('dialogue-text').textContent, story.nodes.c11.text);
-  app.get('advance-button').click();
-  assert.equal(app.get('dialogue-text').textContent, story.nodes.c12.text);
-  app.get('advance-button').click();
-  assert.equal(app.get('speaker').textContent, '許映禾');
-  assert.equal(app.get('dialogue-text').textContent, '「目前為止有問題想問嗎？」');
+  for (let i = 0; i < 40 && app.get('dialogue-text').textContent !== story.nodes['security-questions'].text; i++) app.next();
+  const options = () => app.get('dialogue-text').children.filter(child => child.tag === 'button');
   assert.equal(app.get('choice-panel').hidden, true);
-  assert.ok(app.get('character-wrap').classList.has('visible'));
-  app.get('advance-button').click();
-  assert.equal(app.get('choice-panel').hidden, false);
-  for (let i = 0; i < 40 && app.get('choice-panel').hidden; i++) app.get('advance-button').click();
-  assert.equal(app.get('choice-title').textContent, '目前為止有問題想問嗎？');
-  const options = () => app.get('choice-options').children;
-  assert.ok(!options()[0].classList.has('is-used'));
-  for (const index of [0, 1, 2, 0]) {
+  assert.deepEqual(options().map(button => button.textContent), ['設定專用密碼', '多因素驗證', '密碼管理工具']);
+  const staleButton = options()[0];
+  for (const [step, index] of [0, 0, 1, 2].entries()) {
     options()[index].click();
-    assert.equal(app.get('speaker').textContent, '許映禾');
-    for (let i = 0; i < 3; i++) app.get('advance-button').click();
-    assert.equal(app.get('choice-panel').hidden, false);
-    assert.ok(options()[index].classList.has('is-used'));
+    assert.equal(app.get('dialogue-text').textContent, story.nodes[story.nodes['security-questions'].interactions[index].next].text);
+    staleButton.click(); // Detached buttons cannot choose on behalf of the current line.
+    for (let i = 0; i < 3; i++) app.next();
+    assert.equal(app.get('dialogue-text').textContent, step === 3 ? story.nodes.c13.text : story.nodes['security-questions'].text);
   }
-  assert.ok(options()[0].classList.has('is-used'));
-  assert.ok(options()[1].classList.has('is-used'));
-  assert.ok(!options()[3].classList.has('is-used'));
-  app.get('choice-log').click();
-  assert.ok(app.get('log-content').textContent.includes('什麼是多因素驗證？'));
+  app.get('log-button').click();
+  assert.ok(app.get('log-content').textContent.includes('已選擇：設定專用密碼'));
   app.get('log-close').click();
-  options()[3].click();
-  assert.equal(app.get('dialogue-text').textContent, story.nodes.c13.text);
-  app.key('Escape');
+});
+
+test('逐字顯示完成後建立互動文字，按繼續補完整句不會略過提問', async () => {
+  const app = createApp({ reducedMotion: false });
   app.startAt('chapter1-intro');
   await app.settle();
-  for (let i = 0; i < 40 && app.get('choice-panel').hidden; i++) app.get('advance-button').click();
-  assert.ok(!options()[0].classList.has('is-used'));
+  for (let i = 0; i < 80 && app.get('screenreader-line').textContent !== story.nodes['security-questions'].text; i++) app.next();
+  assert.equal(app.get('dialogue-text').children.length, 0);
+  for (let i = 0; i < 200; i++) app.typingTick();
+  assert.equal(app.get('dialogue-text').children.filter(child => child.tag === 'button').length, 3);
+  app.get('dialogue-text').children.find(child => child.tag === 'button').click();
+  for (let i = 0; i < 6; i++) app.next();
+  assert.equal(app.get('screenreader-line').textContent, story.nodes['security-questions'].text);
+  assert.equal(app.get('dialogue-text').children.length, 0);
+  app.next();
+  assert.equal(app.get('dialogue-text').textContent, story.nodes['security-questions'].text);
+  assert.equal(app.get('dialogue-text').children.filter(child => child.tag === 'button').length, 3);
 });
 
 test('按住 Ctrl 補完整句並連續推進，放開、失焦、隱藏頁面及快捷鍵都停止', async () => {
@@ -248,18 +255,18 @@ test('按住 Ctrl 補完整句並連續推進，放開、失焦、隱藏頁面�
   }
 });
 
-test('Ctrl 不代選選項，開啟 Log 後停止；過場期間放開不會重新啟動跳過', async () => {
+test('Ctrl 遇到互動對話停止，開啟 Log 後停止；過場期間放開不會重新啟動跳過', async () => {
   const app = createApp({ reducedMotion: false });
   app.startAt('chapter1-intro');
   await app.settle();
   app.key('Control', { ctrlKey: true });
-  for (let i = 0; i < 40 && app.get('choice-panel').hidden; i++) app.skipTick();
-  assert.equal(app.get('choice-panel').hidden, false);
+  for (let i = 0; i < 40 && app.get('screenreader-line').textContent !== story.nodes['security-questions'].text; i++) app.skipTick();
+  assert.equal(app.get('screenreader-line').textContent, story.nodes['security-questions'].text);
   app.skipTick();
   app.key('Control', { ctrlKey: true, repeat: true });
   app.skipTick();
-  assert.equal(app.get('choice-panel').hidden, false);
-  app.get('choice-options').children[3].click();
+  assert.equal(app.get('screenreader-line').textContent, story.nodes['security-questions'].text);
+  app.next();
   app.skipTick();
   assert.equal(app.get('screenreader-line').textContent, story.nodes.c13.text);
   app.release();

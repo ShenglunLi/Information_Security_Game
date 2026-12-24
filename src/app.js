@@ -20,6 +20,16 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   const saveKey = 'before-the-rain-ends.progress';
+  const hintKey = 'before-the-rain-ends.interaction-hints';
+  let interactionHints = false;
+  try { interactionHints = window.localStorage.getItem(hintKey) === 'true'; } catch {}
+  byId('interaction-hints').checked = interactionHints;
+  byId('game').classList.toggle('show-interaction-hints', interactionHints);
+  byId('interaction-hints').addEventListener('change', () => {
+    interactionHints = byId('interaction-hints').checked;
+    byId('game').classList.toggle('show-interaction-hints', interactionHints);
+    try { window.localStorage.setItem(hintKey, String(interactionHints)); } catch {}
+  });
   let savedSession = null;
   let storageFailed = false;
   let saveNotice = '尚無儲存進度';
@@ -44,7 +54,36 @@
   refreshContinue();
 
   function stopTyping() { clearInterval(typingTimer); typingTimer = null; isTyping = false; }
-  function finishText() { stopTyping(); byId('dialogue-text').textContent = fullText; }
+  function renderInteractiveText() {
+    const interactionState = state;
+    const current = state && engine.node(state);
+    if (!current?.interactions) return;
+    const container = byId('dialogue-text');
+    container.replaceChildren();
+    let position = 0;
+    const appendText = text => { const span = document.createElement('span'); span.textContent = text; container.append(span); };
+    // Match labels in reading order, independent of the order used in story data.
+    const links = current.interactions.map((item, index) => ({ ...item, index, position: fullText.indexOf(item.label) })).sort((a, b) => a.position - b.position);
+    for (const item of links) {
+      if (item.position < position) continue;
+      appendText(fullText.slice(position, item.position));
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'inline-question';
+      button.textContent = item.label;
+      button.setAttribute('aria-label', item.label + '：查看說明' + (state.flags[item.completedFlag] ? '（已讀）' : ''));
+      button.addEventListener('click', event => {
+        event.stopPropagation();
+        if (transitioning || state !== interactionState || isTyping) return;
+        stopSkip();
+        present(engine.advance(state, item.index));
+      });
+      container.append(button);
+      position = item.position + item.label.length;
+    }
+    appendText(fullText.slice(position));
+  }
+  function finishText() { stopTyping(); byId('dialogue-text').textContent = fullText; renderInteractiveText(); }
   function typeText(text) {
     stopTyping(); fullText = text;
     byId('screenreader-line').textContent = text;
@@ -57,7 +96,7 @@
     typingTimer = setInterval(() => {
       position += 1;
       byId('dialogue-text').textContent = letters.slice(0, position).join('');
-      if (position >= letters.length) stopTyping();
+      if (position >= letters.length) { stopTyping(); renderInteractiveText(); }
     }, 24);
   }
   function toast(message) {
@@ -84,6 +123,7 @@
     stopTyping();
     byId('opening-hint').hidden = true;
     const current = engine.node(state);
+    if (current.interactions) stopSkip();
     const chapter = story.chapters[current.chapter];
     const version = ++visualVersion;
     byId('chapter-label').textContent = chapter.name;
@@ -308,7 +348,7 @@
   function skipTick() {
     if (!state || byId('log-dialog').open || document.hidden) { stopSkip(); return; }
     if (transitioning) return;
-    if (engine.node(state).type !== 'line') { stopSkip(); return; }
+    if (engine.node(state).type !== 'line' || engine.node(state).interactions) { stopSkip(); return; }
     finishText();
     present(engine.advance(state));
     if (!transitioning && engine.node(state).type === 'line') finishText();
@@ -317,6 +357,7 @@
   function startSkip() {
     if (skipTimer !== null || !state || byId('log-dialog').open || document.hidden) return;
     if (!transitioning && engine.node(state).type !== 'line') return;
+    if (!transitioning && engine.node(state).interactions) { finishText(); return; }
     if (!transitioning) finishText();
     skipTimer = setInterval(skipTick, skipInterval);
   }
