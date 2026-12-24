@@ -173,7 +173,9 @@ test('靜態伺服器可載入頁面、程式與全部遊戲圖片', async t => 
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   t.after(() => new Promise(resolve => { server.close(resolve); server.closeAllConnections(); }));
   const base = `http://127.0.0.1:${server.address().port}`;
-  for (const file of ['/', '/src/story.js', '/src/engine.js', '/src/app.js', '/styles/game.css', ...Object.values(story.assets).map(asset => '/' + asset)]) {
+  const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const icons = [...html.matchAll(/<link rel="(?:icon|apple-touch-icon)"[^>]*href="([^"]+)"/g)].map(match => '/' + match[1]);
+  for (const file of ['/', '/src/story.js', '/src/engine.js', '/src/app.js', '/styles/game.css', ...icons, ...Object.values(story.assets).map(asset => '/' + asset)]) {
     const response = await fetch(base + file, { method: 'HEAD' });
     assert.equal(response.status, 200, file);
     assert.ok(Number(response.headers.get('content-length')) > 0);
