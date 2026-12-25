@@ -4,6 +4,8 @@
 
 [完整腳本](docs/story/v2/完整腳本.md)｜[腳本修改指南](docs/story/腳本修改指南.md)｜[v1 封存](archive/v1/封存說明.md)｜[六章規劃](docs/story/劇情重構大綱_四位可攻略角色版.md)
 
+[目前工作狀態與接續紀錄](docs/progress/2026-12-25-v2-handoff.md)
+
 ## 遊玩
 
 執行 `npm start`，開啟 [本機遊戲](http://127.0.0.1:4173)。也可直接開啟 index.html，無外部套件或建置需求。修改主稿後須先執行 `npm run sync:story`。
