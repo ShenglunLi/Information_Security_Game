@@ -1,0 +1,42 @@
+{
+  "character": "沈知遠",
+  "count": 1,
+  "assets": [
+    {
+      "id": "01",
+      "file": "zhiyuan_01_phone_smile_v02.png",
+      "original_file": null,
+      "label": "持手機・微笑",
+      "status": "工作區現有 v02；來源與修正紀錄待補",
+      "width": 756,
+      "height": 1344,
+      "pixel_format": null,
+      "sha256": "368110497c6c38dd1ff1c70c4380e7212be57a7b9fc439572c984f64ccc09ddd",
+      "in_game": true,
+      "prompt": "prompts/zhiyuan_character_design_v01.prompt.md",
+      "tool": null,
+      "accessories": {
+        "bracelet": "角色左手腕（畫面右側）"
+      }
+    }
+  ],
+  "history": [
+    {
+      "id": "01",
+      "file": "zhiyuan_01_phone_smile_v01.png",
+      "original_file": "assets/characters/shen_zhiyuan/shen_zhiyuan_v01.png",
+      "label": "持手機・微笑",
+      "status": "勝倫提供的第一版；帶灰色紋理背景；手環位於角色左手腕",
+      "width": 756,
+      "height": 1344,
+      "pixel_format": "Format32bppArgb",
+      "sha256": "360184aab047986a129dbf78f5070c96cd59afd9419f5d78045645af3317ba10",
+      "in_game": false,
+      "prompt": "prompts/zhiyuan_character_design_v01.prompt.md",
+      "tool": null,
+      "accessories": {
+        "bracelet": "角色左手腕（畫面右側）"
+      }
+    }
+  ]
+}

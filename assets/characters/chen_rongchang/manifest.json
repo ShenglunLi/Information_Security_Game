@@ -1,0 +1,20 @@
+{
+  "character": "陳榮昌",
+  "count": 1,
+  "assets": [
+    {
+      "id": "01",
+      "file": "rongchang_01_folder_smile_v01.png",
+      "original_file": "assets/characters/退休董事長.png",
+      "label": "持皮革文件夾・微笑",
+      "status": "勝倫提供的第一版；透明背景 PNG",
+      "width": 756,
+      "height": 1344,
+      "pixel_format": "Format32bppArgb",
+      "sha256": "de38b936e421ccd80cda71c0c2ac89be5913306ae27389fc6537923baa25d540",
+      "in_game": true,
+      "prompt": null,
+      "tool": null
+    }
+  ]
+}

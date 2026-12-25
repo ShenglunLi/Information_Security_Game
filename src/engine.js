@@ -8,6 +8,14 @@
     const value = (flags, key) => key === 'anyRisk' ? story.anyRisk(flags) : flags[key];
     const matches = (flags, when) => !when || Object.entries(when).every(([key, expected]) => expected === false ? !value(flags, key) : value(flags, key) === expected);
     const cloneFlags = flags => ({ ...flags });
+    function effects(flags, item) {
+      const result = { ...flags, ...item.set };
+      for (const [key, amount] of Object.entries(item.add || {})) {
+        if (!Number.isFinite(amount) || (result[key] !== undefined && !Number.isFinite(result[key]))) throw new Error('無效的積分變化');
+        result[key] = (result[key] || 0) + amount;
+      }
+      return result;
+    }
     function enterScene(state) {
       const visited = new Set();
       while (node(state)?.type === 'scene' || node(state)?.type === 'route' || !matches(state.flags, node(state)?.when) || node(state)?.interactions?.every(item => state.flags[item.completedFlag])) {
@@ -24,13 +32,13 @@
     }
     function start(startId = story.starts[0]) {
       if (!story.starts.includes(startId)) throw new Error('未知的起始章節');
-      return enterScene({ startId, nodeId: startId, flags: {}, history: [] });
+      return enterScene({ startId, nodeId: startId, flags: { ...story.initialFlags }, history: [] });
     }
     function advance(state, choiceIndex) {
       const current = node(state);
       if (!current || current.type === 'end') return state;
       let target = current.next;
-      let flags = { ...state.flags, ...current.set };
+      let flags = effects(state.flags, current);
       let choiceLabel = null;
       if (current.type === 'choice' || (current.interactions && choiceIndex !== undefined)) {
         const choices = current.interactions || current.choices;
@@ -38,7 +46,7 @@
         const choice = choices[choiceIndex];
         if (choice.rewind) return rewind(state, choice.next);
         target = choice.next;
-        flags = { ...flags, ...choice.set };
+        flags = effects(flags, choice);
         choiceLabel = choice.label;
       }
       if (!story.nodes[target]) throw new Error('劇情連結不存在：' + target);

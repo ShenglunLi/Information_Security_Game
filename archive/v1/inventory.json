@@ -1,0 +1,116 @@
+{
+  "version": "v1",
+  "sourceVersion": "full-04",
+  "files": [
+    {
+      "file": "雨停之前，請先確認_第一版腳本.md",
+      "sha256": "6ca1075247e988c74941bb810cb49984b3f2d3127c5dec6cf822d492551d9f30",
+      "bytes": 32952
+    },
+    {
+      "file": "README.md",
+      "sha256": "b74541a18e4bccd81f6343865ebdee504b9b6d662e8d9fa4b2448bcf1a7fbbe6",
+      "bytes": 6153
+    },
+    {
+      "file": "package.json",
+      "sha256": "28cf9fa7686ed4b652e690e8a833178700880c9d18b66cabc3073d48a5168ff7",
+      "bytes": 375
+    },
+    {
+      "file": "index.html",
+      "sha256": "09435d501178606d4f5c433691c455fbc12cf9a589694e3cb51bb4b978b8d166",
+      "bytes": 5727
+    },
+    {
+      "file": "server.mjs",
+      "sha256": "7ec4fcf795c197d5b920f77955b1baf6ae856bace3d39aaa82c16d602ba432ac",
+      "bytes": 2472
+    },
+    {
+      "file": "src/story.js",
+      "sha256": "39c9474d27e087b1465a75f8518ccfdcd42fd58e3374544c1acf935598487f8c",
+      "bytes": 32855
+    },
+    {
+      "file": "src/story-scenes.js",
+      "sha256": "b27af53a44047a56bafa296730c29e2b6c96fcb6a40c1b55a8af854a26d39ede",
+      "bytes": 25458
+    },
+    {
+      "file": "src/engine.js",
+      "sha256": "416de558826ba9c895a41a207bcfb2b2fcb7e501c370148a253d3ab8207429f0",
+      "bytes": 5216
+    },
+    {
+      "file": "src/app.js",
+      "sha256": "33bd2983cc534d1a276fda448d737513c7e8f24ffc97c290a41fdcfbad419156",
+      "bytes": 19553
+    },
+    {
+      "file": "styles/game.css",
+      "sha256": "b0ba46b4501fbc406d534b1b0321a0cea65bf06d0819918c1828f9001847f194",
+      "bytes": 17903
+    },
+    {
+      "file": "scripts/build-story-content.cjs",
+      "sha256": "32146cc7bac4e2e530156856004297bd04024e848b7de06079493d630bde724e",
+      "bytes": 4605
+    },
+    {
+      "file": "tests/app.test.mjs",
+      "sha256": "1269e74c3ab9858f3ca34998314c709028fac39815d56a0c0bff4acf24ba43f8",
+      "bytes": 21942
+    },
+    {
+      "file": "tests/full-story.test.mjs",
+      "sha256": "eed9e645a800e1f90736926413fea5213ac5deca46774c3376f88d907e14d2d9",
+      "bytes": 9442
+    },
+    {
+      "file": "tests/game.test.mjs",
+      "sha256": "06ea27357a1ae6915fc511a92b093dbd079d283782677f1c136340905d29eaa3",
+      "bytes": 10141
+    },
+    {
+      "file": "docs/story/劇情分支_編輯稿.md",
+      "sha256": "2f7dc113a4a123f8f735ee9d96694824922a4597bc4b8e9fe70eb6764b0da5fa",
+      "bytes": 31259
+    },
+    {
+      "file": "docs/story/劇情分支流程圖.mmd",
+      "sha256": "9a6f48acbbfbdf4503b91c3499b24888cc33315a23e1ed2a5e241931128f7bb8",
+      "bytes": 2422
+    },
+    {
+      "file": "docs/story/完整六幕_分支規劃說明.md",
+      "sha256": "51a1a64d8c0cb011181809ce7e76d4dc47c17a11830ce5af950fd3ec2b274917",
+      "bytes": 4864
+    },
+    {
+      "file": "docs/story/完整六幕_分支規劃.json",
+      "sha256": "919f6d483dca47669e044083c5ebe140d9f16fc709cec00c28ed5dfd0ae4968d",
+      "bytes": 21595
+    },
+    {
+      "file": "docs/story/完整六幕_分支流程圖.mmd",
+      "sha256": "7268741ca5c63af52d5480200dc3c0e0c5dd271d8b47244ea68bfc563d4b9ecd",
+      "bytes": 7852
+    },
+    {
+      "file": "docs/story/第一幕_安全問答.md",
+      "sha256": "ea5780c2f6176a5a2fb7fdce5cfa324cc4a87e5130577638b95660bb5f4e72e4",
+      "bytes": 3118
+    },
+    {
+      "file": "docs/story/figjam-node-map.json",
+      "sha256": "1a056bde42c7f92fbf489ac8a659d1459242e464b0ebfd8d08284be79ac55ad9",
+      "bytes": 3212
+    },
+    {
+      "file": "docs/story/腳本修改指南.md",
+      "sha256": "abf224bd39de2cccbb8c62a31e00d95b0212389aefe897d40520e24a54c51319",
+      "bytes": 6094
+    }
+  ]
+}

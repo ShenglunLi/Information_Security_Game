@@ -19,7 +19,7 @@
   const interludeDuration = 2000;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const saveKey = 'before-the-rain-ends.progress';
+  const saveKey = 'before-the-rain-ends.v2.progress';
   const hintKey = 'before-the-rain-ends.interaction-hints';
   let interactionHints = false;
   try { interactionHints = window.localStorage.getItem(hintKey) === 'true'; } catch {}
@@ -128,7 +128,6 @@
     const version = ++visualVersion;
     byId('chapter-label').textContent = chapter.name;
     const visual = engine.visual(state);
-    byId('location-label').textContent = visual.location;
     const visualLoads = [loadVisual(byId('background'), story.assets[visual.background], version)];
     const isLine = current.type === 'line';
     const isChoice = current.type === 'choice';
@@ -179,7 +178,7 @@
       byId('ending-title').textContent = ending.name;
       byId('ending-subtitle').textContent = ending.subtitle;
       byId('ending-description').textContent = ending.description;
-      byId('ending-record').textContent = story.anyRisk(state.flags) ? '本次路線保留曾發生的風險紀錄；通報與補救不會抹去事件。' : '本次路線未發生帳密、公開分享或未核對變更的風險事件。';
+      byId('ending-record').textContent = story.completionRecord || (story.anyRisk(state.flags) ? '本次路線保留曾發生的風險紀錄；通報與補救不會抹去事件。' : '本次路線未發生帳密、公開分享或未核對變更的風險事件。');
       byId('ending-summary').replaceChildren();
       for (const entry of story.review(state.flags)) {
         const article = document.createElement('article');
@@ -361,11 +360,11 @@
     if (!transitioning) finishText();
     skipTimer = setInterval(skipTick, skipInterval);
   }
-  byId('start-button').addEventListener('click', () => start('prologue-intro'));
+  byId('start-button').addEventListener('click', () => start(story.starts[0]));
   byId('continue-button').addEventListener('click', () => {
     if (!transitioning && savedSession) { stopSkip(); present(engine.restore(savedSession.state), true, true); }
   });
-  byId('replay-button').addEventListener('click', () => start('prologue-intro'));
+  byId('replay-button').addEventListener('click', () => start(story.starts[0]));
   byId('ending-reconsider').addEventListener('click', () => {
     if (!state || transitioning || engine.node(state).ending !== 'ending3') return;
     present(engine.rewind(state, 'disclosure-choice'));

@@ -1,0 +1,20 @@
+{
+  "character": "葉書衡",
+  "count": 1,
+  "assets": [
+    {
+      "id": "01",
+      "file": "shuheng_01_folder_smile_v01.png",
+      "original_file": "assets/characters/01.png",
+      "label": "持文件夾・微笑",
+      "status": "勝倫提供的第一版；帶灰色紋理背景",
+      "width": 895,
+      "height": 1120,
+      "pixel_format": "Format32bppArgb",
+      "sha256": "59698716ddd4ed373445b8bf447cca372f95eb49946b2e397c313d108af64587",
+      "in_game": true,
+      "prompt": "prompts/shuheng_01_folder_smile_v01.prompt.md",
+      "tool": null
+    }
+  ]
+}
