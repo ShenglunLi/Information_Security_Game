@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>學習成果回顧｜版面預覽</title>
+  <link rel="stylesheet" href="../../styles/learning-report-preview.css">
+  <script defer src="../story-scenes.js"></script>
+  <script defer src="../story.js"></script>
+  <script defer src="../engine.js"></script>
+  <script defer src="../achievements.js"></script>
+  <script defer src="learning-report.js"></script>
+</head>
+<body>
+  <div class="preview-bar">
+    <p><span class="preview-mark">版面預覽</span>範例資料，不讀取目前存檔</p>
+    <div class="sample-switch" role="group" aria-label="切換評價範例">
+      <button type="button" data-sample="retained" aria-pressed="true">維持現職範例</button>
+      <button type="button" data-sample="promoted" aria-pressed="false">升職範例</button>
+    </div>
+  </div>
+
+  <main class="report" aria-labelledby="report-title">
+    <header class="report-header">
+      <div>
+        <p class="eyebrow">雨停之前　請先確認 <span>／ 學習回顧</span></p>
+        <h1 id="report-title">本次學習成果</h1>
+        <p class="subtitle">從讀懂知識，到做出適當的選擇。</p>
+      </div>
+      <div class="player">
+        <span class="route">A 路線</span>
+        <strong>陳怡君</strong>
+        <span>第一線保險經紀業務</span>
+      </div>
+    </header>
+
+    <section class="assessment" aria-labelledby="assessment-title" aria-live="polite">
+      <div class="assessment-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 5h20v23H6zM11 11h10M11 16h10M11 21h6"/></svg></div>
+      <div class="assessment-main">
+        <p class="eyebrow">主管評價</p>
+        <h2 id="assessment-title">維持現職</h2>
+        <p id="assessment-description">明天下班前繳交檢討報告，先接續尚未處理的風險。</p>
+      </div>
+      <div class="assessment-reason">
+        <span>這次判定的依據</span>
+        <p id="assessment-reason">八項決策中仍有處置缺口，部分必要事項尚未完成。</p>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="學習與應用總覽">
+      <article class="metric" data-metric="learned">
+        <p>知識補充讀完</p>
+        <div class="metric-number"><strong id="learned-count">6</strong><span>／8 項</span></div>
+        <div class="segments" role="progressbar" aria-label="知識補充讀完" aria-valuemin="0" aria-valuemax="8" aria-valuenow="6"></div>
+        <small>主動提問，並完成閱讀</small>
+      </article>
+      <article class="metric" data-metric="safe">
+        <p>安全選擇次數</p>
+        <div class="metric-number"><strong id="safe-count">6</strong><span>／8 次</span></div>
+        <div class="segments" role="progressbar" aria-label="安全選擇次數" aria-valuemin="0" aria-valuemax="8" aria-valuenow="6"></div>
+        <small>本次資安積分</small>
+      </article>
+      <article class="metric" data-metric="best">
+        <p>最佳處置完成</p>
+        <div class="metric-number"><strong id="best-count">4</strong><span>／8 項</span></div>
+        <div class="segments" role="progressbar" aria-label="最佳處置完成" aria-valuemin="0" aria-valuemax="8" aria-valuenow="4"></div>
+        <small>兼顧安全、查證與必要接續</small>
+      </article>
+    </section>
+    <p class="metric-note">讀完知識不等於已正確運用；安全積分也不能單獨決定升職。</p>
+
+    <section class="knowledge" aria-labelledby="knowledge-title">
+      <div class="section-heading">
+        <div><span class="section-number">01</span><h2 id="knowledge-title">八項知識，這次如何運用</h2></div>
+        <span class="section-hint">展開可看選擇與影響</span>
+      </div>
+      <div id="knowledge-grid" class="knowledge-grid"></div>
+      <div class="legend" aria-label="處置狀態圖例">
+        <span><i class="dot best"></i>最佳處置</span>
+        <span><i class="dot incomplete"></i>安全但未完整</span>
+        <span><i class="dot risk"></i>有風險的選擇</span>
+      </div>
+    </section>
+
+    <div class="followup-grid">
+      <section class="risk-panel" aria-labelledby="risk-title">
+        <div class="section-heading"><div><span class="section-number">02</span><h2 id="risk-title">目前的風險狀態</h2></div></div>
+        <div id="risk-list" class="risk-list"></div>
+        <p class="panel-note">補救保留歷史影響；「未受控」不等於已證實全部資料外洩。</p>
+      </section>
+      <section class="next-panel" aria-labelledby="next-title">
+        <div class="section-heading"><div><span class="section-number">03</span><h2 id="next-title">下一步，先做這些事</h2></div></div>
+        <ol id="next-actions" class="next-actions"></ol>
+        <p id="next-note" class="panel-note">報告需列改善措施、負責窗口、完成期限與確認方式。</p>
+      </section>
+    </div>
+
+    <aside class="feedback" aria-labelledby="feedback-title">
+      <span class="feedback-symbol" aria-hidden="true">✓</span>
+      <div><h2 id="feedback-title">已做到的，也留下來</h2><p id="feedback-text">首次疑慮就完整通報，並依指示處理私人副本；原先另存的紀錄仍保留。</p></div>
+    </aside>
+    <footer class="report-footer"><span>學習紀錄 · 實際行動 · 風險與責任</span><a href="../../index.html">前往正式遊戲</a></footer>
+  </main>
+  <noscript><p class="no-script">請啟用 JavaScript，以顯示八項成果與切換範例。</p></noscript>
+</body>
+</html>

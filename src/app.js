@@ -103,6 +103,9 @@
     }
   } catch { savedSession = null; saveNotice = '上次進度無法讀取，請開始新遊戲。'; }
   refreshContinue();
+  const results = story.version.startsWith('v3') ? window.VN_RESULTS.create({story,engine,document,storage:{getItem:key=>window.localStorage.getItem(key),setItem:(key,value)=>window.localStorage.setItem(key,value)},onHome:home}) : null;
+  byId('achievements-button').hidden = !results;
+  if (results && savedSession && engine.node(savedSession.state).type === 'end') results.collect(savedSession.state);
 
   function stopTyping() { clearInterval(typingTimer); typingTimer = null; isTyping = false; }
   function renderInteractiveText() {
@@ -182,6 +185,11 @@
     const visualLoads = [loadVisual(byId('background'), story.assets[visual.background], version)];
     const isLine = current.type === 'line';
     const isChoice = current.type === 'choice';
+    const isResults = current.type === 'end' && !!results;
+    byId('game').classList.toggle('is-results', isResults);
+    byId('legacy-ending').hidden = isResults;
+    byId('learning-report').hidden = !isResults;
+    byId('report-certificate').hidden = !isResults;
     byId('dialogue').hidden = !isLine;
     byId('choice-panel').hidden = !isChoice;
     byId('ending').hidden = current.type !== 'end';
@@ -243,12 +251,14 @@
         byId('ending-summary').append(article);
       }
       byId('ending-reconsider').hidden = current.ending !== 'ending3';
-      byId('replay-button').focus({ preventScroll: true });
+      if (isResults) { results.renderReport(state); byId('game').scrollTop = 0; }
+      byId(isResults ? 'report-certificate' : 'replay-button').focus({ preventScroll: true });
     }
-    document.title = chapter.name + '｜雨停之前，請先確認';
+    document.title = (isResults ? '本次學習成果' : chapter.name) + '｜雨停之前，請先確認';
     return Promise.all(visualLoads);
   }
   function showOpeningHint() {
+    if (!state || engine.node(state).type !== 'line') return;
     if (!openingHintShown) {
       byId('opening-hint').hidden = false;
       openingHintShown = true;
@@ -330,6 +340,9 @@
     if (!transitioning) present(engine.start(startId), true);
   }
   function home() {
+    results?.closeAll();
+    byId('game').classList.remove('is-results');
+    byId('game').scrollTop = 0;
     stopSkip();
     ++transitionVersion;
     transitioning = false;
@@ -449,6 +462,7 @@
     if (!event.target.closest('button') && !event.target.closest('#ending')) advance();
   });
   document.addEventListener('keydown', event => {
+    if (results?.handleKey(event)) return;
     if (!byId('role-section').hidden) {
       if (event.altKey || event.ctrlKey || event.metaKey) return;
       if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {

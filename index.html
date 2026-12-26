@@ -10,7 +10,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/yijun-flower-192-v2.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/yijun-flower-180-v2.png">
 <link rel="stylesheet" href="styles/game.css">
-<script defer src="src/story-scenes.js"></script><script defer src="src/story.js"></script><script defer src="src/engine.js"></script><script defer src="src/app.js"></script>
+<link rel="stylesheet" href="styles/results.css">
+<script defer src="src/story-scenes.js"></script><script defer src="src/story.js"></script><script defer src="src/engine.js"></script><script defer src="src/achievements.js"></script><script defer src="src/results-ui.js"></script><script defer src="src/app.js"></script>
 </head>
 <body>
 <main id="game" class="game" aria-label="雨停之前，請先確認">
@@ -24,6 +25,7 @@
     <div class="title-actions">
       <button id="start-button" class="primary-button">開始遊戲</button>
       <button id="continue-button" class="text-button" disabled>繼續遊戲</button>
+      <button id="achievements-button" class="secondary-button">成就稱號</button>
     </div>
     <p id="save-status" class="save-status" role="status">尚無儲存進度</p>
     <p class="fullscreen-hint">電腦版建議按 F11 進入全螢幕，提升遊戲體驗。</p>
@@ -81,15 +83,52 @@
     <div class="choice-footer"><button id="choice-log" class="log-button" aria-haspopup="dialog" aria-controls="log-dialog">Log</button></div>
   </section>
   <section id="ending" class="ending" hidden>
+    <div id="legacy-ending">
     <span id="ending-overline" class="eyebrow">遊玩回顧</span><h2 id="ending-title"></h2>
     <p id="ending-subtitle"></p><p id="ending-description"></p>
     <div class="ending-divider"></div><p id="ending-record" class="ending-record" aria-live="polite"></p>
     <details class="ending-review" open><summary>本次遊玩回顧</summary><div id="ending-summary"></div></details>
     <button id="ending-reconsider" class="text-button" hidden>回到選項五，補上完整說明</button>
+    </div>
+    <div id="learning-report" class="results-report" hidden></div>
+    <button id="report-certificate" class="primary-button" hidden>查看分享證書</button>
     <div class="ending-actions"><button id="replay-button" class="primary-button">重新選擇人物 <span aria-hidden="true">↻</span></button><button id="ending-home" class="text-button">回到起始畫面</button></div>
     <button id="ending-log" class="text-button" aria-haspopup="dialog" aria-controls="log-dialog">Log</button>
     <small class="ending-note">進度保留於此瀏覽器。選擇人物不會清除進度；按下開始才覆寫本版進度。</small>
   </section>
+</section>
+<section id="achievements-page" class="collection-page" aria-labelledby="achievements-title" hidden>
+  <header class="results-page-header"><button id="achievement-close" class="secondary-button">返回起始畫面</button><span id="achievement-count">0／8 個稱號</span></header>
+  <div class="collection-intro">
+    <div class="collection-title"><p class="results-eyebrow">一路學習，一路留下紀錄</p><h2 id="achievements-title">成就稱號</h2></div>
+    <div class="collection-instructions">
+      <p class="collection-description">四條路線，各有「一般通過」與「最佳通過」兩枚稱號。取得後可開啟專屬證書。</p>
+      <p class="collection-description">一般通過代表完成三幕；最佳通過需逐項最佳、必要事項完成且風險受控。目前開放 A 路線。</p>
+    </div>
+  </div>
+  <div id="achievement-grid" class="achievement-grid"></div>
+  <p id="achievement-storage-note" class="collection-note" role="status"></p>
+</section>
+<section id="certificate-page" class="certificate-page" aria-labelledby="certificate-title" hidden>
+  <div class="certificate-controls">
+    <button id="certificate-close" class="secondary-button">返回上一頁</button>
+    <label>證書暱稱（選填，不儲存）<input id="certificate-nickname" type="text" maxlength="12" placeholder="最多 12 字" autocomplete="off"></label>
+    <button id="certificate-capture" class="primary-button">截圖模式</button>
+    <p>證書區域可直接截圖。截圖模式中，點選證書或按 Escape 返回一般檢視。</p>
+  </div>
+  <article id="certificate-card" class="certificate-card" tabindex="-1" aria-label="學習紀念證書">
+    <p class="certificate-brand">雨停之前　請先確認</p>
+    <p class="certificate-overline">學習紀念證書</p>
+    <img id="certificate-badge" class="certificate-medal" alt="專屬勳章">
+    <p id="certificate-tier" class="certificate-tier"></p>
+    <h2 id="certificate-title"></h2>
+    <p id="certificate-subtitle" class="certificate-subtitle"></p>
+    <p id="certificate-player" class="certificate-player">完成本路線的你</p>
+    <p id="certificate-description" class="certificate-description"></p>
+    <p id="certificate-route" class="certificate-route"></p>
+    <p id="certificate-result" class="certificate-result"></p>
+    <footer><p id="certificate-date"></p><p>每一次確認，都讓下一次選擇更有依據。</p></footer>
+  </article>
 </section>
 <dialog id="log-dialog" class="log-dialog" aria-labelledby="log-title">
   <header class="log-header"><h2 id="log-title">Log</h2><button id="log-close" class="log-button" autofocus>關閉</button></header>

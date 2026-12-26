@@ -8,6 +8,8 @@ const require = createRequire(import.meta.url);
 const defaultStory = require('../src/story.js');
 const { createEngine } = require('../src/engine.js');
 const source = await readFile(new URL('../src/app.js', import.meta.url), 'utf8');
+const resultsSource = await readFile(new URL('../src/results-ui.js', import.meta.url), 'utf8');
+const achievements = require('../src/achievements.js');
 const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 
 // Minimal DOM host for interaction checks, without controlling the user's browser.
@@ -21,6 +23,7 @@ export function createApp({ reducedMotion = true, storage = new Map(), blocked =
       this.tag = tag; this.children = []; this.events = {}; this.attributes = {};
       this.hidden = false; this.open = false; this.complete = true; this.naturalWidth = 100;
       this.classList = new Set();
+      this.classList.contains = name => this.classList.has(name);
       this.classList.remove = (...names) => names.forEach(name => this.classList.delete(name));
       this.classList.toggle = (name, enabled) => enabled ? this.classList.add(name) : this.classList.delete(name);
     }
@@ -54,13 +57,16 @@ export function createApp({ reducedMotion = true, storage = new Map(), blocked =
     addEventListener(type, handler) { this.events[type] = handler; }
   };
   const image = class { set src(value) { this.onload?.(); } };
-  vm.runInNewContext(source, {
+  const context = vm.createContext({
     window: { localStorage: { getItem(key) { if(blocked) throw Error('blocked'); return storage.get(key) ?? null; }, setItem(key,value) { if(blocked) throw Error('blocked'); storage.set(key,value); } }, VN_STORY: story, VN_ENGINE: { createEngine }, matchMedia: () => ({ matches: reducedMotion }), addEventListener(type, handler) { windowEvents[type] = handler; } },
-    document, Image: image,
+    document, Image: image, VN_ACHIEVEMENTS:achievements,
     setInterval: (callback, delay) => { const id = ++timerId; intervals.set(id, { callback, delay }); return id; }, clearInterval: id => intervals.delete(id),
     setTimeout: callback => { const id = ++timerId; timeouts.set(id, callback); return id; },
     clearTimeout: id => timeouts.delete(id)
   });
+  vm.runInContext(resultsSource,context);
+  context.window.VN_RESULTS=context.VN_RESULTS;
+  vm.runInContext(source,context);
   return {
     storage,
     startAt(startId) {
