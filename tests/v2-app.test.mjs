@@ -1,12 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
-import {createApp} from './app-host.mjs';
-const require=createRequire(import.meta.url),story=require('../src/story.js'),engine=require('../src/engine.js').createEngine(story);
+import {createApp as createHost} from './app-host.mjs';
+import {v2Story as story} from './v2-fixture.mjs';
+const createApp=options=>createHost({...options,story});
+const require=createRequire(import.meta.url),engine=require('../src/engine.js').createEngine(story);
 const key='before-the-rain-ends.v2.progress';
 const save=app=>JSON.parse(app.storage.get(key));
 async function to(app,predicate){for(let i=0;i<650;i++){await app.settle();if(predicate())return;if(!app.get('choice-panel').hidden)app.get('choice-options').children[0].click();else app.next();}throw Error('未到達目標');}
-test('主系統從 v2 序章開始，讀至第二章顯示待續而非假結局',async()=>{
+test('保留的 v2 路線從序章推進至第二章待續，不判假結局',async()=>{
  const app=createApp();app.get('start-button').click();await app.settle();assert.equal(save(app).state.nodeId,'v2-p-start-001');
  await to(app,()=>!app.get('ending').hidden);assert.equal(app.get('ending-title').textContent,'第二章・待續');assert.equal(app.get('ending-summary').children.length,3);assert(app.get('ending-record').textContent.includes('不作升遷'));
  app.get('ending-log').click();assert(app.get('log-dialog').open);app.get('log-close').click();app.get('replay-button').click();await app.settle();assert.equal(save(app).state.nodeId,'v2-p-start-001');

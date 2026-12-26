@@ -14,12 +14,14 @@
   let transitioning = false;
   let transitionVersion = 0;
   let skipTimer = null;
+  let selectedRole = null;
+  let selectedRoleIndex = 0;
   const skipInterval = 120;
   const fadeDuration = 300;
   const interludeDuration = 2000;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const saveKey = 'before-the-rain-ends.v2.progress';
+  const saveKey = story.saveKey || 'before-the-rain-ends.v2.progress';
   const hintKey = 'before-the-rain-ends.interaction-hints';
   let interactionHints = false;
   try { interactionHints = window.localStorage.getItem(hintKey) === 'true'; } catch {}
@@ -33,8 +35,57 @@
   let savedSession = null;
   let storageFailed = false;
   let saveNotice = '尚無儲存進度';
+  function renderRoleSelection() {
+    if (!story.roles?.length) return;
+    const role = story.roles[selectedRoleIndex];
+    selectedRole = role.id;
+    const paintPortrait = (imageId, silhouetteId, person) => {
+      const image = byId(imageId);
+      image.hidden = !person.portrait;
+      byId(silhouetteId).hidden = !!person.portrait;
+      if (person.portrait) image.src = story.assets[person.portrait];
+      image.alt = person.portrait ? person.name + '立繪' : '';
+    };
+    const previous = story.roles[(selectedRoleIndex - 1 + story.roles.length) % story.roles.length];
+    const next = story.roles[(selectedRoleIndex + 1) % story.roles.length];
+    paintPortrait('role-portrait', 'role-silhouette', role);
+    paintPortrait('role-preview-prev-image', 'role-preview-prev-silhouette', previous);
+    paintPortrait('role-preview-next-image', 'role-preview-next-silhouette', next);
+    byId('role-preview-prev').setAttribute('aria-label', '切換至' + previous.name);
+    byId('role-preview-next').setAttribute('aria-label', '切換至' + next.name);
+    byId('role-name').textContent = role.name;
+    byId('role-job').textContent = role.job;
+    byId('role-description').textContent = role.description;
+    byId('role-confirm').disabled = !role.available;
+    byId('role-confirm').textContent = '選擇' + role.name;
+    byId('role-selection-status').textContent = role.available ? '' : role.name + '的故事尚未開放。';
+  }
+  function showRoleSelection() {
+    if (state || transitioning) return;
+    if (!story.roles?.length) { start(story.starts[0]); return; }
+    stopSkip();
+    selectedRoleIndex = 0;
+    renderRoleSelection();
+    byId('title-screen').hidden = true;
+    byId('role-section').hidden = false;
+    byId('game').classList.add('is-selecting');
+    byId('role-confirm').focus({ preventScroll: true });
+  }
+  function moveRole(direction) {
+    if (byId('role-section').hidden || state || transitioning || !story.roles?.length) return;
+    selectedRoleIndex = (selectedRoleIndex + direction + story.roles.length) % story.roles.length;
+    renderRoleSelection();
+  }
   function refreshContinue() {
     byId('continue-button').disabled = !savedSession;
+    byId('continue-button').textContent = '繼續遊戲';
+    byId('continue-button').classList.toggle('primary-button', !!savedSession);
+    byId('continue-button').classList.toggle('text-button', !savedSession);
+    byId('start-button').textContent = savedSession ? '開始新遊戲' : '開始遊戲';
+    byId('start-button').classList.toggle('primary-button', !savedSession);
+    byId('start-button').classList.remove('text-button');
+    byId('start-button').classList.toggle('secondary-button', !!savedSession);
+    byId('title-screen').classList.toggle('has-progress', !!savedSession);
     byId('save-status').textContent = storageFailed ? '無法保留關閉後的進度；本次仍可返回標題繼續。' : savedSession ? '上次進度：' + story.chapters[engine.node(savedSession.state).chapter].name + ' · 開始新遊戲將覆寫此進度' : saveNotice;
   }
   function saveProgress() {
@@ -47,7 +98,7 @@
     const raw = window.localStorage.getItem(saveKey);
     if (raw) {
       const saved = JSON.parse(raw);
-      if (saved.version === story.version) savedSession = { ...saved, state:engine.restore(saved.state) };
+      if (saved.version === story.version || story.compatibleVersions?.includes(saved.version)) savedSession = { ...saved, version:story.version, state:engine.restoreVersioned(saved.state, saved.version) };
       else saveNotice = '故事已更新，請開始新遊戲。';
     }
   } catch { savedSession = null; saveNotice = '上次進度無法讀取，請開始新遊戲。'; }
@@ -142,7 +193,7 @@
       wrap.classList.toggle('listening', current.speaker !== characterName);
     } else { wrap.classList.remove('visible', 'listening'); }
     if (isLine) {
-      const isMonologue = !current.speaker || (current.speaker === '林以澄' && current.role === '內心獨白');
+      const isMonologue = !current.speaker || current.role === '內心獨白';
       byId('dialogue-heading').hidden = isMonologue;
       byId('dialogue').classList.toggle('is-monologue', isMonologue);
       byId('speaker').textContent = isMonologue ? '' : current.speaker + (current.role === '電話' ? ' · 電話' : '');
@@ -154,6 +205,7 @@
       byId('advance-button').focus({ preventScroll: true });
     }
     if (isChoice) {
+      const choiceState = state;
       byId('choice-title').textContent = current.text;
       byId('choice-options').replaceChildren();
       current.choices.forEach((choice, index) => {
@@ -166,7 +218,7 @@
         }
         button.textContent = String.fromCharCode(65 + index) + '．' + choice.label;
         button.addEventListener('click', () => {
-          if (transitioning || story.nodes[state.nodeId] !== current) return;
+          if (transitioning || state !== choiceState) return;
           present(engine.advance(state, index));
         });
         byId('choice-options').append(button);
@@ -175,6 +227,7 @@
     }
     if (current.type === 'end') {
       const ending = story.endings[current.ending];
+      byId('ending-overline').textContent = story.version.startsWith('v3') ? 'A 路線完成' : 'TO BE CONTINUED';
       byId('ending-title').textContent = ending.name;
       byId('ending-subtitle').textContent = ending.subtitle;
       byId('ending-description').textContent = ending.description;
@@ -216,6 +269,8 @@
       saveProgress();
       if (starting) {
         byId('title-screen').hidden = true;
+        byId('role-section').hidden = true;
+        byId('game').classList.remove('is-selecting');
         byId('play-screen').hidden = false;
         byId('game').classList.add('is-playing');
       }
@@ -285,13 +340,16 @@
     stopTyping(); state = null;
     const version = ++visualVersion;
     byId('title-screen').hidden = false;
+    byId('role-section').hidden = true;
+    byId('game').classList.remove('is-selecting');
     byId('play-screen').hidden = true;
     byId('game').classList.remove('is-playing');
     byId('character-wrap').classList.remove('visible');
     byId('opening-hint').hidden = true;
-    loadVisual(byId('background'), story.assets.station, version);
+    loadVisual(byId('background'), story.assets[story.titleBackground || 'station'], version);
     document.title = '雨停之前，請先確認';
-    byId('start-button').focus({ preventScroll: true });
+    selectedRole = null;
+    byId(savedSession ? 'continue-button' : 'start-button').focus({ preventScroll: true });
   }
   function advance() {
     if (!state || transitioning || byId('log-dialog').open || ['end', 'choice'].includes(engine.node(state).type)) return;
@@ -314,7 +372,7 @@
     for (const entry of engine.log(state)) {
       const article = document.createElement('article');
       article.className = 'log-entry';
-      const isNarration = !entry.speaker || (entry.speaker === '林以澄' && entry.role === '內心獨白');
+      const isNarration = !entry.speaker || entry.role === '內心獨白';
       if (entry.type === 'choice' || !isNarration) {
         const heading = document.createElement('h3');
         heading.textContent = entry.type === 'choice' ? '選擇' : entry.speaker;
@@ -360,11 +418,24 @@
     if (!transitioning) finishText();
     skipTimer = setInterval(skipTick, skipInterval);
   }
-  byId('start-button').addEventListener('click', () => start(story.starts[0]));
+  byId('start-button').addEventListener('click', showRoleSelection);
+  byId('role-close').addEventListener('click', home);
+  byId('role-prev').addEventListener('click', () => moveRole(-1));
+  byId('role-next').addEventListener('click', () => moveRole(1));
+  byId('role-preview-prev').addEventListener('click', () => moveRole(-1));
+  byId('role-preview-next').addEventListener('click', () => moveRole(1));
+  byId('role-confirm').addEventListener('click', () => {
+    if (byId('role-section').hidden) return;
+    const role = story.roles?.find(role => role.id === selectedRole && role.available);
+    if (role) start(role.start);
+  });
   byId('continue-button').addEventListener('click', () => {
     if (!transitioning && savedSession) { stopSkip(); present(engine.restore(savedSession.state), true, true); }
   });
-  byId('replay-button').addEventListener('click', () => start(story.starts[0]));
+  byId('replay-button').addEventListener('click', () => {
+    if (story.roles) { home(); showRoleSelection(); }
+    else start(story.starts[0]);
+  });
   byId('ending-reconsider').addEventListener('click', () => {
     if (!state || transitioning || engine.node(state).ending !== 'ending3') return;
     present(engine.rewind(state, 'disclosure-choice'));
@@ -378,6 +449,21 @@
     if (!event.target.closest('button') && !event.target.closest('#ending')) advance();
   });
   document.addEventListener('keydown', event => {
+    if (!byId('role-section').hidden) {
+      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        moveRole(event.key === 'ArrowLeft' ? -1 : 1);
+      } else if (event.key === 'Escape') {
+        event.preventDefault(); home();
+      } else if (event.key === 'Tab') {
+        const controls = ['role-close', 'role-prev', 'role-next', 'role-confirm', 'role-guide-toggle'].map(byId).filter(item => !item.disabled);
+        const current = controls.indexOf(document.activeElement);
+        const next = current < 0 ? (event.shiftKey ? controls.length - 1 : 0) : (current + (event.shiftKey ? -1 : 1) + controls.length) % controls.length;
+        event.preventDefault(); controls[next].focus({ preventScroll: true });
+      }
+      return;
+    }
     if (event.key === 'Control') {
       if (!event.repeat && !event.altKey && !event.metaKey && !event.shiftKey) startSkip();
       return;
@@ -400,6 +486,7 @@
   document.addEventListener('keyup', event => { if (event.key === 'Control') stopSkip(); });
   window.addEventListener('blur', stopSkip);
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopSkip(); });
+  renderRoleSelection();
   // Preload locally bundled sprites; no registration or external request is needed.
-  Object.entries(story.assets).filter(([key]) => ['station','office','yijunTowel','yinghe'].includes(key)).forEach(([, source]) => { const image = new Image(); image.src = source; });
+  Object.entries(story.assets).filter(([key]) => [story.titleBackground || 'station','meeting','yijun','yinghe','yingheExplain',...(story.roles || []).map(role => role.portrait)].includes(key)).forEach(([, source]) => { const image = new Image(); image.src = source; });
 })();

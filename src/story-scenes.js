@@ -1,6 +1,6 @@
-// Generated from docs/story/v2/完整腳本.md by npm run sync:story.
+// Generated from docs/story/v3/完整腳本.md by npm run sync:story.
 (function(root){const data={
-  "version": "v2-02",
+  "version": "v3-04",
   "title": "雨停之前，請先確認",
   "assets": {
     "station": "assets/backgrounds/bg_prologue_station_rain_morning_v04.png",
@@ -16,7 +16,11 @@
     "mingda": "assets/characters/zhou_mingda/mingda_01_mug_smile_v01.png",
     "shuheng": "assets/characters/ye_shuheng/shuheng_01_folder_smile_v01.png",
     "zhiyuan": "assets/characters/shen_zhiyuan/zhiyuan_01_phone_smile_v02.png",
-    "rongchang": "assets/characters/chen_rongchang/rongchang_01_folder_smile_v01.png"
+    "rongchang": "assets/characters/chen_rongchang/rongchang_01_folder_smile_v01.png",
+    "selectYijun": "assets/characters/chen_yijun/yijun_03_talk_gentle_v02.png",
+    "selectZhiyuan": "assets/characters/shen_zhiyuan/zhiyuan_01_phone_smile_v03.png",
+    "selectYinghe": "assets/characters/xu_yinghe/yinghe_03_talk_composed_v02.png",
+    "selectShuheng": "assets/characters/ye_shuheng/shuheng_01_folder_smile_v02.png"
   },
   "characterNames": {
     "yijun": "陳怡君",
@@ -29,4881 +33,5884 @@
     "yingheExplain": "許映禾"
   },
   "chapters": {
-    "prologue": {
-      "name": "序章",
-      "number": "PROLOGUE",
-      "title": "那些交到手上的明天",
-      "location": "車站月台 · 清晨",
-      "background": "station",
-      "start": "v2-p-start"
+    "act1": {
+      "name": "第一幕",
+      "number": "ACT 01",
+      "title": "映禾的流程表",
+      "location": "晴川保經小會議室 · 上午",
+      "background": "meeting",
+      "start": "v3-a-act1-start"
     },
-    "chapter1": {
-      "name": "第一章",
-      "number": "CHAPTER 01",
-      "title": "同一張桌子的不同位置",
-      "location": "晴川保經 · 上午",
+    "act2": {
+      "name": "第二幕",
+      "number": "ACT 02",
+      "title": "今天可以處理好嗎？",
+      "location": "晴川保經辦公室 · 上午",
       "background": "office",
-      "start": "v2-c1-start",
+      "start": "v3-a-act2-start",
       "interlude": {
-        "elapsed": "三年後",
+        "elapsed": "隔天上午",
         "place": "晴川保經辦公室"
       }
     },
-    "chapter2": {
-      "name": "第二章",
-      "number": "CHAPTER 02",
-      "title": "可以慢慢問的事",
-      "location": "晴川保經 · 第二週",
-      "background": "office",
-      "start": "v2-c2-start",
+    "act3": {
+      "name": "第三幕",
+      "number": "ACT 03",
+      "title": "把責任接起來",
+      "location": "晴川保經小會議室 · 上午",
+      "background": "meeting",
+      "start": "v3-a-act3-start",
       "interlude": {
-        "elapsed": "到職第二週",
-        "place": "晴川保經辦公室"
+        "elapsed": "隔天上午",
+        "place": "晴川保經小會議室"
       }
     }
   },
   "nodes": {
-    "v2-p-start": {
-      "id": "v2-p-start",
+    "v3-a-act1-start": {
+      "id": "v3-a-act1-start",
       "type": "scene",
-      "chapter": "prologue",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-001"
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-start-001"
     },
-    "v2-p-start-001": {
-      "id": "v2-p-start-001",
+    "v3-a-act1-start-001": {
+      "id": "v3-a-act1-start-001",
       "type": "line",
-      "chapter": "prologue",
-      "text": "父親留下的手錶，總是慢三分鐘。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-002"
+      "chapter": "act1",
+      "text": "我抱著筆記本走進小會議室時，映禾已經接好筆電，正在整理桌上的流程表。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-start-002"
     },
-    "v2-p-start-002": {
-      "id": "v2-p-start-002",
+    "v3-a-act1-start-002": {
+      "id": "v3-a-act1-start-002",
       "type": "line",
-      "chapter": "prologue",
-      "text": "母親催過他幾次，他總說慢一點沒關係。那只手錶便一直沒有送修。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-003"
-    },
-    "v2-p-start-003": {
-      "id": "v2-p-start-003",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "他走的那個冬天，我才知道一個人的離開，會留下多少需要填寫的欄位。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-004"
-    },
-    "v2-p-start-004": {
-      "id": "v2-p-start-004",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "餐桌上放著診斷證明、收據，還有一張被摺過四次的保單。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-005"
-    },
-    "v2-p-start-005": {
-      "id": "v2-p-start-005",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "母親照著清單找文件。我拿著電話，在幾個窗口之間來回說明同一件事。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-006"
-    },
-    "v2-p-start-006": {
-      "id": "v2-p-start-006",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "每次對方說稍等，我都盯著父親的手錶。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-007"
-    },
-    "v2-p-start-007": {
-      "id": "v2-p-start-007",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "如果我再快一點，是不是就能讓她少等一次？",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "speaker": "林以澄",
+      "chapter": "act1",
+      "text": "我到晴川保經還不到一年。今天明達安排我接受客戶個資保護訓練，由映禾帶訓。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
       "role": "內心獨白",
-      "next": "v2-p-start-008"
+      "next": "v3-a-act1-start-003"
     },
-    "v2-p-start-008": {
-      "id": "v2-p-start-008",
+    "v3-a-act1-start-003": {
+      "id": "v3-a-act1-start-003",
       "type": "line",
-      "chapter": "prologue",
-      "text": "有一天，母親把一張申請書推過來，問這裡簽下去，接下來會怎麼樣。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-009"
-    },
-    "v2-p-start-009": {
-      "id": "v2-p-start-009",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "我讀了兩遍，還是不知道該怎麼回答她。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-010"
-    },
-    "v2-p-start-010": {
-      "id": "v2-p-start-010",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "後來，協助我們的經紀人把文件分開，留下當天需要處理的幾份。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-011"
-    },
-    "v2-p-start-011": {
-      "id": "v2-p-start-011",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "他沒有承諾馬上完成，只把下一次聯絡的日期寫在紙上。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-012"
-    },
-    "v2-p-start-012": {
-      "id": "v2-p-start-012",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "母親把那張紙收進資料夾。那天晚上，她終於沒有再把所有文件攤滿桌面。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-013"
-    },
-    "v2-p-start-013": {
-      "id": "v2-p-start-013",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "我記住了母親收好資料後，終於鬆了一口氣的樣子。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-014"
-    },
-    "v2-p-start-014": {
-      "id": "v2-p-start-014",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "三年後，晴川保經的面試官問我，為什麼想做這份工作。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-015"
-    },
-    "v2-p-start-015": {
-      "id": "v2-p-start-015",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "我想成為能替別人把事情整理好的人。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "speaker": "林以澄",
-      "next": "v2-p-start-016"
-    },
-    "v2-p-start-016": {
-      "id": "v2-p-start-016",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "回答時，我把左手藏在桌下。父親的手錶戴在那裡，錶帶還有一點鬆。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-017"
-    },
-    "v2-p-start-017": {
-      "id": "v2-p-start-017",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "錄取通知寄來時，我第一個念頭，是終於能讓別人不必像我們那樣等待。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "next": "v2-p-start-018"
-    },
-    "v2-p-start-018": {
-      "id": "v2-p-start-018",
-      "type": "line",
-      "chapter": "prologue",
-      "text": "我想，至少這次能由我來幫忙，讓別人少一點慌張。",
-      "background": "station",
-      "location": "車站月台 · 清晨",
-      "speaker": "林以澄",
+      "chapter": "act1",
+      "text": "映禾負責資訊與行政管理。這幾個月下來，我已經知道，連交接表的檔名她都有固定格式。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
       "role": "內心獨白",
-      "next": "v2-c1-start"
+      "next": "v3-a-act1-start-004"
     },
-    "v2-c1-start": {
-      "id": "v2-c1-start",
+    "v3-a-act1-start-004": {
+      "id": "v3-a-act1-start-004",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我有準時吧？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act1-start-005"
+    },
+    "v3-a-act1-start-005": {
+      "id": "v3-a-act1-start-005",
+      "type": "line",
+      "chapter": "act1",
+      "text": "有，還有兩分鐘。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-006"
+    },
+    "v3-a-act1-start-006": {
+      "id": "v3-a-act1-start-006",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我剛剛差點又答應幫客戶多打一通電話，幸好先過來了。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-007"
+    },
+    "v3-a-act1-start-007": {
+      "id": "v3-a-act1-start-007",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我把筆記本放到她對面的位子，拉開椅子坐下。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-008"
+    },
+    "v3-a-act1-start-008": {
+      "id": "v3-a-act1-start-008",
+      "type": "line",
+      "chapter": "act1",
+      "text": "今天會考試嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-009"
+    },
+    "v3-a-act1-start-009": {
+      "id": "v3-a-act1-start-009",
+      "type": "line",
+      "chapter": "act1",
+      "text": "今天先熟悉流程，妳不用那麼緊張。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-010"
+    },
+    "v3-a-act1-start-010": {
+      "id": "v3-a-act1-start-010",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那我可以把筆收起來嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-011"
+    },
+    "v3-a-act1-start-011": {
+      "id": "v3-a-act1-start-011",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳才剛拿出來。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-012"
+    },
+    "v3-a-act1-start-012": {
+      "id": "v3-a-act1-start-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我笑著翻開筆記本。映禾把流程表推到我面前。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-013"
+    },
+    "v3-a-act1-start-013": {
+      "id": "v3-a-act1-start-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "今天用的客戶和文件都是虛構範例，不會碰到真實客戶資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-014"
+    },
+    "v3-a-act1-start-014": {
+      "id": "v3-a-act1-start-014",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那範例客戶應該不會上課上到一半打來催我。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-015"
+    },
+    "v3-a-act1-start-015": {
+      "id": "v3-a-act1-start-015",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳的手機可以先調成靜音。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-016"
+    },
+    "v3-a-act1-start-016": {
+      "id": "v3-a-act1-start-016",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我看了她一眼，還是把手機調成靜音，放進包包。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-017"
+    },
+    "v3-a-act1-start-017": {
+      "id": "v3-a-act1-start-017",
+      "type": "line",
+      "chapter": "act1",
+      "text": "在我講解的過程中，有不懂的地方就盡量提問，不用客氣。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-018"
+    },
+    "v3-a-act1-start-018": {
+      "id": "v3-a-act1-start-018",
+      "type": "line",
+      "chapter": "act1",
+      "text": "問太多會不會耽誤妳的工作？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-019"
+    },
+    "v3-a-act1-start-019": {
+      "id": "v3-a-act1-start-019",
+      "type": "line",
+      "chapter": "act1",
+      "text": "這段時間就是留給妳的。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-start-020"
+    },
+    "v3-a-act1-start-020": {
+      "id": "v3-a-act1-start-020",
+      "type": "line",
+      "chapter": "act1",
+      "text": "她說得很平常。我原本想先點頭、回去再慢慢看的念頭，稍微停了一下。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1"
+    },
+    "v3-a-act1-topic1": {
+      "id": "v3-a-act1-topic1",
       "type": "scene",
-      "chapter": "chapter1",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "next": "v2-c1-start-001"
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic1-001"
     },
-    "v2-c1-start-001": {
-      "id": "v2-c1-start-001",
+    "v3-a-act1-topic1-001": {
+      "id": "v3-a-act1-topic1-001",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "推開門時，雨傘上的水沿著手背滑進袖口。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "next": "v2-c1-start-002"
-    },
-    "v2-c1-start-002": {
-      "id": "v2-c1-start-002",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "你就是林以澄？先擦一下，毛巾是乾淨的。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "陳怡君",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-003"
-    },
-    "v2-c1-start-003": {
-      "id": "v2-c1-start-003",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "她遞來一條毛巾。針織衫的袖口繡著一朵小黃花。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-004"
-    },
-    "v2-c1-start-004": {
-      "id": "v2-c1-start-004",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "陳怡君。報到通知上寫著，這位資深同事會帶我熟悉工作。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-005"
-    },
-    "v2-c1-start-005": {
-      "id": "v2-c1-start-005",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我原本想好要怎麼打招呼，這時卻只顧著擦乾頭髮。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-006"
-    },
-    "v2-c1-start-006": {
-      "id": "v2-c1-start-006",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "謝謝。我有帶傘，沒想到袖子還是濕了。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-007"
-    },
-    "v2-c1-start-007": {
-      "id": "v2-c1-start-007",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "今天風大，撐傘也擋不住。坐下來慢慢擦。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "陳怡君",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-008"
-    },
-    "v2-c1-start-008": {
-      "id": "v2-c1-start-008",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "她指了指窗旁的位子。桌面很乾淨，連插座的位置都先留好了。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-009"
-    },
-    "v2-c1-start-009": {
-      "id": "v2-c1-start-009",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "坐這邊。下午會有陽光，冬天比較不冷。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "陳怡君",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-010"
-    },
-    "v2-c1-start-010": {
-      "id": "v2-c1-start-010",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "來之前，我只想過座位離主管多遠。她卻先告訴我，這裡什麼時候曬得到太陽。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "yijunTowel",
-      "next": "v2-c1-start-011"
-    },
-    "v2-c1-start-011": {
-      "id": "v2-c1-start-011",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "先別把包包放在主機旁邊，那裡等一下要接線。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "先從收件開始。這是範例客戶傳來的申請資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-012"
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-002"
     },
-    "v2-c1-start-012": {
-      "id": "v2-c1-start-012",
+    "v3-a-act1-topic1-002": {
+      "id": "v3-a-act1-topic1-002",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "她把帳號啟用說明轉向我，隔著銀框眼鏡看了看我的螢幕，沒有催促的意思。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-013"
+      "chapter": "act1",
+      "text": "她把筆電轉向我。畫面上列著申請書、證件影本和診斷證明。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-003"
     },
-    "v2-c1-start-013": {
-      "id": "v2-c1-start-013",
+    "v3-a-act1-topic1-003": {
+      "id": "v3-a-act1-topic1-003",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "許映禾，負責公司的資訊與行政管理。剛才領識別證時，我已在簽收單上看過她的名字。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-014"
+      "chapter": "act1",
+      "text": "這種我熟。客戶通常會問，能不能一次全部傳給我。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-004"
     },
-    "v2-c1-start-014": {
-      "id": "v2-c1-start-014",
+    "v3-a-act1-topic1-004": {
+      "id": "v3-a-act1-topic1-004",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "沒想到連座位上的電腦，也是她先替我準備好的。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-015"
-    },
-    "v2-c1-start-015": {
-      "id": "v2-c1-start-015",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "包包可以先放椅子旁邊。等線接好了，我們再一起看設定。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "妳通常怎麼回答？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-016"
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-005"
     },
-    "v2-c1-start-016": {
-      "id": "v2-c1-start-016",
+    "v3-a-act1-topic1-005": {
+      "id": "v3-a-act1-topic1-005",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "好，麻煩妳了。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-017"
+      "chapter": "act1",
+      "text": "我先幫您整理。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-006"
     },
-    "v2-c1-start-017": {
-      "id": "v2-c1-start-017",
+    "v3-a-act1-topic1-006": {
+      "id": "v3-a-act1-topic1-006",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "我挪好包包，將毛巾摺起來放在桌角。映禾接好線，確認螢幕亮了，才指向說明紙上的第一項。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-018"
+      "chapter": "act1",
+      "text": "映禾看著我，沒有立刻往下說。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-007"
     },
-    "v2-c1-start-018": {
-      "id": "v2-c1-start-018",
+    "v3-a-act1-topic1-007": {
+      "id": "v3-a-act1-topic1-007",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "帳號設定先用專用密碼。密碼管理工具已經準備好，接著做多因素驗證。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "……這句也要討論？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-008"
+    },
+    "v3-a-act1-topic1-008": {
+      "id": "v3-a-act1-topic1-008",
+      "type": "line",
+      "chapter": "act1",
+      "text": "要，從妳接到文件開始。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-009"
+    },
+    "v3-a-act1-topic1-009": {
+      "id": "v3-a-act1-topic1-009",
+      "type": "line",
+      "chapter": "act1",
+      "text": "客戶文件裡可能包含個人資料與就醫紀錄，處理時要注意哪些事，清楚嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yingheExplain",
       "interactions": [
         {
-          "label": "專用密碼",
-          "next": "v2-c1-start-019",
-          "completedFlag": "learned_C01"
-        },
+          "label": "個人資料與就醫紀錄",
+          "next": "v3-a-act1-topic1-010",
+          "completedFlag": "learned_D01"
+        }
+      ],
+      "next": "v3-a-act1-topic1-018"
+    },
+    "v3-a-act1-topic1-010": {
+      "id": "v3-a-act1-topic1-010",
+      "type": "line",
+      "chapter": "act1",
+      "text": "個人資料與就醫紀錄有什麼要特別注意的？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic1-011"
+    },
+    "v3-a-act1-topic1-011": {
+      "id": "v3-a-act1-topic1-011",
+      "type": "line",
+      "chapter": "act1",
+      "text": "姓名、聯絡方式、身分證號和帳戶資料，都可能讓人辨識客戶身分。就醫紀錄本身也是個人資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic1-012"
+    },
+    "v3-a-act1-topic1-012": {
+      "id": "v3-a-act1-topic1-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "個資法規範資料的蒐集、處理與利用。拿到客戶文件，不代表我們可以任意保存、轉傳或改作其他用途。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic1-013"
+    },
+    "v3-a-act1-topic1-013": {
+      "id": "v3-a-act1-topic1-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "病歷、醫療、基因、性生活、健康檢查及犯罪前科，是個資法第六條列舉的資料，通常稱為特種個資。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic1-014"
+    },
+    "v3-a-act1-topic1-014": {
+      "id": "v3-a-act1-topic1-014",
+      "type": "line",
+      "chapter": "act1",
+      "text": "這些資料的蒐集、處理與利用有較嚴格的限制，須符合該條規定的情形，不能只憑一般資料條款就認定可以使用。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic1-015"
+    },
+    "v3-a-act1-topic1-015": {
+      "id": "v3-a-act1-topic1-015",
+      "type": "line",
+      "chapter": "act1",
+      "text": "所以收到診斷證明，也不能直接轉給需要協助的同事？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic1-016"
+    },
+    "v3-a-act1-topic1-016": {
+      "id": "v3-a-act1-topic1-016",
+      "type": "line",
+      "chapter": "act1",
+      "text": "先確認對方是否有權接觸，以及這次工作需要哪些內容。身分證號和帳戶資料也要保護，不是只有病歷需要小心。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic1-017"
+    },
+    "v3-a-act1-topic1-017": {
+      "id": "v3-a-act1-topic1-017",
+      "type": "line",
+      "chapter": "act1",
+      "text": "文件放在公司核准的案件空間，紙本也要妥善保管。不要為了方便，另外存進私人手機或傳到私人群組。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "set": {
+        "learned_D01": true
+      },
+      "next": "v3-a-act1-topic1-009"
+    },
+    "v3-a-act1-topic1-018": {
+      "id": "v3-a-act1-topic1-018",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我在流程表旁寫下「收件」，又看了看筆電上的範例文件。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-019"
+    },
+    "v3-a-act1-topic1-019": {
+      "id": "v3-a-act1-topic1-019",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我以前最怕少收一份，讓客戶再跑一趟。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-020"
+    },
+    "v3-a-act1-topic1-020": {
+      "id": "v3-a-act1-topic1-020",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我知道。今天也會談怎麼減少來回。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic1-021"
+    },
+    "v3-a-act1-topic1-021": {
+      "id": "v3-a-act1-topic1-021",
+      "type": "line",
+      "chapter": "act1",
+      "text": "這個我有興趣。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2"
+    },
+    "v3-a-act1-topic2": {
+      "id": "v3-a-act1-topic2",
+      "type": "scene",
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic2-001"
+    },
+    "v3-a-act1-topic2-001": {
+      "id": "v3-a-act1-topic2-001",
+      "type": "line",
+      "chapter": "act1",
+      "text": "下一個情況，客戶請女兒協助送件。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-002"
+    },
+    "v3-a-act1-topic2-002": {
+      "id": "v3-a-act1-topic2-002",
+      "type": "line",
+      "chapter": "act1",
+      "text": "她通常比客戶更清楚文件放在哪裡，也常常要趁工作空檔聯絡。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-003"
+    },
+    "v3-a-act1-topic2-003": {
+      "id": "v3-a-act1-topic2-003",
+      "type": "line",
+      "chapter": "act1",
+      "text": "所以我們也要把需要確認的事情說清楚。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-004"
+    },
+    "v3-a-act1-topic2-004": {
+      "id": "v3-a-act1-topic2-004",
+      "type": "line",
+      "chapter": "act1",
+      "text": "對，不然她一說「剩下就麻煩妳了」，我就很難再請她多跑一趟。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-005"
+    },
+    "v3-a-act1-topic2-005": {
+      "id": "v3-a-act1-topic2-005",
+      "type": "line",
+      "chapter": "act1",
+      "text": "家屬代辦時，也要確認授權範圍，這樣夠清楚嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "interactions": [
         {
-          "label": "密碼管理工具",
-          "next": "v2-c1-start-023",
-          "completedFlag": "learned_C02"
-        },
+          "label": "授權範圍",
+          "next": "v3-a-act1-topic2-006",
+          "completedFlag": "learned_D03"
+        }
+      ],
+      "next": "v3-a-act1-topic2-013"
+    },
+    "v3-a-act1-topic2-006": {
+      "id": "v3-a-act1-topic2-006",
+      "type": "line",
+      "chapter": "act1",
+      "text": "如果是客戶的女兒，而且一直都是她在幫忙，還需要確認嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic2-007"
+    },
+    "v3-a-act1-topic2-007": {
+      "id": "v3-a-act1-topic2-007",
+      "type": "line",
+      "chapter": "act1",
+      "text": "需要。親屬關係和長期協助的經驗，可以幫我們了解情況，但不能代替確認這次的代理依據與範圍。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic2-008"
+    },
+    "v3-a-act1-topic2-008": {
+      "id": "v3-a-act1-topic2-008",
+      "type": "line",
+      "chapter": "act1",
+      "text": "代送申請文件、代辦案件、接收資料，是不同的事情。客戶同意女兒送件，不一定同意把完整診斷資料寄給她。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic2-009"
+    },
+    "v3-a-act1-topic2-009": {
+      "id": "v3-a-act1-topic2-009",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那我要怎麼確認，才不會讓客戶和家屬一直來回補資料？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic2-010"
+    },
+    "v3-a-act1-topic2-010": {
+      "id": "v3-a-act1-topic2-010",
+      "type": "line",
+      "chapter": "act1",
+      "text": "先查案件裡既有的授權紀錄，確認對方身分、可以辦理的事項，以及能接收哪些資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic2-011"
+    },
+    "v3-a-act1-topic2-011": {
+      "id": "v3-a-act1-topic2-011",
+      "type": "line",
+      "chapter": "act1",
+      "text": "不足的部分，再依案件性質和公司程序確認。不要要求對方反覆提供我們已經核對過、而且仍有效的資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic2-012"
+    },
+    "v3-a-act1-topic2-012": {
+      "id": "v3-a-act1-topic2-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "確認前先不提供超出依據的內容，也要說明接下來怎麼辦、由誰接手，讓案件能繼續處理。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "set": {
+        "learned_D03": true
+      },
+      "next": "v3-a-act1-topic2-005"
+    },
+    "v3-a-act1-topic2-013": {
+      "id": "v3-a-act1-topic2-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳有沒有覺得，我每次說「我來處理」，事情就會慢慢變多？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-014"
+    },
+    "v3-a-act1-topic2-014": {
+      "id": "v3-a-act1-topic2-014",
+      "type": "line",
+      "chapter": "act1",
+      "text": "有。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-015"
+    },
+    "v3-a-act1-topic2-015": {
+      "id": "v3-a-act1-topic2-015",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳回答得好快。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-016"
+    },
+    "v3-a-act1-topic2-016": {
+      "id": "v3-a-act1-topic2-016",
+      "type": "line",
+      "chapter": "act1",
+      "text": "因為妳上週說了三次。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-017"
+    },
+    "v3-a-act1-topic2-017": {
+      "id": "v3-a-act1-topic2-017",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳連這個都有紀錄？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-018"
+    },
+    "v3-a-act1-topic2-018": {
+      "id": "v3-a-act1-topic2-018",
+      "type": "line",
+      "chapter": "act1",
+      "text": "其中兩次，妳後來來找我。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic2-019"
+    },
+    "v3-a-act1-topic2-019": {
+      "id": "v3-a-act1-topic2-019",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我把差點要說出口的第四次「我來處理」收了回去。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3"
+    },
+    "v3-a-act1-topic3": {
+      "id": "v3-a-act1-topic3",
+      "type": "scene",
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic3-001"
+    },
+    "v3-a-act1-topic3-001": {
+      "id": "v3-a-act1-topic3-001",
+      "type": "line",
+      "chapter": "act1",
+      "text": "映禾切換到一則範例訊息，上面寫著「今天先交，程序明天補」。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic3-002"
+    },
+    "v3-a-act1-topic3-002": {
+      "id": "v3-a-act1-topic3-002",
+      "type": "line",
+      "chapter": "act1",
+      "text": "這句看起來好熟悉。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act1-topic3-003"
+    },
+    "v3-a-act1-topic3-003": {
+      "id": "v3-a-act1-topic3-003",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳遇過？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3-004"
+    },
+    "v3-a-act1-topic3-004": {
+      "id": "v3-a-act1-topic3-004",
+      "type": "line",
+      "chapter": "act1",
+      "text": "遇過。通常今天先交了，明天就會冒出更多事情要補。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3-005"
+    },
+    "v3-a-act1-topic3-005": {
+      "id": "v3-a-act1-topic3-005",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那我們就從這種要求談起。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3-006"
+    },
+    "v3-a-act1-topic3-006": {
+      "id": "v3-a-act1-topic3-006",
+      "type": "line",
+      "chapter": "act1",
+      "text": "遇到臨時要求，要用原有聯絡管道查證，這個做法清楚嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "interactions": [
         {
-          "label": "多因素驗證",
-          "next": "v2-c1-start-028",
+          "label": "原有聯絡管道查證",
+          "next": "v3-a-act1-topic3-007",
+          "completedFlag": "learned_B03"
+        }
+      ],
+      "next": "v3-a-act1-topic3-014"
+    },
+    "v3-a-act1-topic3-007": {
+      "id": "v3-a-act1-topic3-007",
+      "type": "line",
+      "chapter": "act1",
+      "text": "如果對方的聲音像主管，也知道案件細節，還不能相信嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic3-008"
+    },
+    "v3-a-act1-topic3-008": {
+      "id": "v3-a-act1-topic3-008",
+      "type": "line",
+      "chapter": "act1",
+      "text": "聲音和畫面可能被 AI 工具偽造。對方知道的案件資訊，也可能來自先前外洩或其他管道。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic3-009"
+    },
+    "v3-a-act1-topic3-009": {
+      "id": "v3-a-act1-topic3-009",
+      "type": "line",
+      "chapter": "act1",
+      "text": "即使是真正的帳號，也可能遭人冒用。聲音熟悉、照片正確或知道細節，都不能單獨證明要求可信。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic3-010"
+    },
+    "v3-a-act1-topic3-010": {
+      "id": "v3-a-act1-topic3-010",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我在同一個聊天室再問一次，請對方確認是本人，這樣可以嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic3-011"
+    },
+    "v3-a-act1-topic3-011": {
+      "id": "v3-a-act1-topic3-011",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那仍是由同一個來源回答。改用公司原有通訊錄、已確認的窗口，或既有官方管道聯絡。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic3-012"
+    },
+    "v3-a-act1-topic3-012": {
+      "id": "v3-a-act1-topic3-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "不要只撥可疑訊息新提供的電話。確認對方身分後，也要核對要求的事情是否在授權與工作範圍內。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic3-013"
+    },
+    "v3-a-act1-topic3-013": {
+      "id": "v3-a-act1-topic3-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "還沒確認前，先暫停新增的交付或操作，說明需要查證，再安排後續，不用靠自己辨識影像真假。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "set": {
+        "learned_B03": true
+      },
+      "next": "v3-a-act1-topic3-006"
+    },
+    "v3-a-act1-topic3-014": {
+      "id": "v3-a-act1-topic3-014",
+      "type": "line",
+      "chapter": "act1",
+      "text": "如果我收到妳的訊息，叫我立刻把整個資料夾開放給妳呢？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3-015"
+    },
+    "v3-a-act1-topic3-015": {
+      "id": "v3-a-act1-topic3-015",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳可以打公司分機找我。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3-016"
+    },
+    "v3-a-act1-topic3-016": {
+      "id": "v3-a-act1-topic3-016",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我以為妳會說，妳不會用那種語氣。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3-017"
+    },
+    "v3-a-act1-topic3-017": {
+      "id": "v3-a-act1-topic3-017",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我也可能有很急的時候，還是要確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic3-018"
+    },
+    "v3-a-act1-topic3-018": {
+      "id": "v3-a-act1-topic3-018",
+      "type": "line",
+      "chapter": "act1",
+      "text": "好，那我打分機。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic4"
+    },
+    "v3-a-act1-topic4": {
+      "id": "v3-a-act1-topic4",
+      "type": "scene",
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic4-001"
+    },
+    "v3-a-act1-topic4-001": {
+      "id": "v3-a-act1-topic4-001",
+      "type": "line",
+      "chapter": "act1",
+      "text": "下一頁是一張登入驗證通知的示意圖，旁邊註明「教學範例」。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic4-002"
+    },
+    "v3-a-act1-topic4-002": {
+      "id": "v3-a-act1-topic4-002",
+      "type": "line",
+      "chapter": "act1",
+      "text": "這種通知我收過，常常是在忙別的事情時跳出來。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act1-topic4-003"
+    },
+    "v3-a-act1-topic4-003": {
+      "id": "v3-a-act1-topic4-003",
+      "type": "line",
+      "chapter": "act1",
+      "text": "所以今天也要談它。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic4-004"
+    },
+    "v3-a-act1-topic4-004": {
+      "id": "v3-a-act1-topic4-004",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳的流程表是不是照我的一天排的？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic4-005"
+    },
+    "v3-a-act1-topic4-005": {
+      "id": "v3-a-act1-topic4-005",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我還沒排到午餐。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic4-006"
+    },
+    "v3-a-act1-topic4-006": {
+      "id": "v3-a-act1-topic4-006",
+      "type": "line",
+      "chapter": "act1",
+      "text": "一次性驗證碼與登入核准通知都要確認用途，不能替別人完成驗證，這部分需要再說明嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "interactions": [
+        {
+          "label": "一次性驗證碼與登入核准通知",
+          "next": "v3-a-act1-topic4-007",
           "completedFlag": "learned_C04"
         }
       ],
-      "next": "v2-c1-start-032"
+      "next": "v3-a-act1-topic5"
     },
-    "v2-c1-start-019": {
-      "id": "v2-c1-start-019",
+    "v3-a-act1-topic4-007": {
+      "id": "v3-a-act1-topic4-007",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "專用，是不能跟其他網站相同的意思嗎？",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
+      "chapter": "act1",
+      "text": "一次性驗證碼？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
       "character": "yingheExplain",
-      "next": "v2-c1-start-020"
+      "next": "v3-a-act1-topic4-008"
     },
-    "v2-c1-start-020": {
-      "id": "v2-c1-start-020",
+    "v3-a-act1-topic4-008": {
+      "id": "v3-a-act1-topic4-008",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "對。每個帳號各用不同的密碼，公司帳號也不要沿用私人帳號的。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "有些登入或敏感操作，會透過簡訊、電子郵件或驗證器提供短時間有效的驗證碼，用來確認這次操作。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yingheExplain",
-      "next": "v2-c1-start-021"
+      "next": "v3-a-act1-topic4-009"
     },
-    "v2-c1-start-021": {
-      "id": "v2-c1-start-021",
+    "v3-a-act1-topic4-009": {
+      "id": "v3-a-act1-topic4-009",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "某個網站的保護出了問題，至少不會因為重複使用，連其他帳號也一起受影響。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "即使用過就失效，交給別人仍可能讓他完成登入、重設密碼或其他操作，不能當成一般訊息轉傳。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yingheExplain",
-      "next": "v2-c1-start-022"
+      "next": "v3-a-act1-topic4-010"
     },
-    "v2-c1-start-022": {
-      "id": "v2-c1-start-022",
+    "v3-a-act1-topic4-010": {
+      "id": "v3-a-act1-topic4-010",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "只在同一組後面加年份或網站名稱，仍是容易預測的變形。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "只在你自行發起、並確認可信任的正式流程中輸入。不要因為有人自稱客服或資訊人員，就把驗證碼告訴他。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yingheExplain",
-      "set": {
-        "learned_C01": true
-      },
-      "next": "v2-c1-start-018"
+      "next": "v3-a-act1-topic4-011"
     },
-    "v2-c1-start-023": {
-      "id": "v2-c1-start-023",
+    "v3-a-act1-topic4-011": {
+      "id": "v3-a-act1-topic4-011",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "每個地方都不同，真的記得住嗎？",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
+      "chapter": "act1",
+      "text": "如果沒有數字，只跳出要我按核准的通知呢？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
       "character": "yingheExplain",
-      "next": "v2-c1-start-024"
+      "next": "v3-a-act1-topic4-012"
     },
-    "v2-c1-start-024": {
-      "id": "v2-c1-start-024",
+    "v3-a-act1-topic4-012": {
+      "id": "v3-a-act1-topic4-012",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "不用全靠自己記。核准的工具可以產生、保存不同的長密碼，需要時協助填入。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "一樣要確認是不是你發起的登入，以及通知內容是否符合。沒有發起，就不要核准，也不要為了讓通知停止而按同意。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yingheExplain",
-      "next": "v2-c1-start-025"
+      "next": "v3-a-act1-topic4-013"
     },
-    "v2-c1-start-025": {
-      "id": "v2-c1-start-025",
+    "v3-a-act1-topic4-013": {
+      "id": "v3-a-act1-topic4-013",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "用來解鎖工具的主密碼要獨立、夠長，復原方式也要保護好。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "從公司既有資訊服務管道回報，說明通知時間和相關聯繫，讓權責人員確認帳號風險。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yingheExplain",
-      "next": "v2-c1-start-026"
+      "next": "v3-a-act1-topic4-014"
     },
-    "v2-c1-start-026": {
-      "id": "v2-c1-start-026",
+    "v3-a-act1-topic4-014": {
+      "id": "v3-a-act1-topic4-014",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "不用刻意堆滿符號。避免短而好猜的組合，依公司的帳號規範設定。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "許映禾",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-027"
-    },
-    "v2-c1-start-027": {
-      "id": "v2-c1-start-027",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "自動填入與否都不是網站可信的保證。有異常時，仍要核對入口。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "許映禾",
-      "character": "yingheExplain",
-      "set": {
-        "learned_C02": true
-      },
-      "next": "v2-c1-start-018"
-    },
-    "v2-c1-start-028": {
-      "id": "v2-c1-start-028",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "多因素，是多輸入一組密碼嗎？",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-029"
-    },
-    "v2-c1-start-029": {
-      "id": "v2-c1-start-029",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "需要不同類型的證明。密碼是你知道的東西，驗證器可以證明你持有裝置。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "許映禾",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-030"
-    },
-    "v2-c1-start-030": {
-      "id": "v2-c1-start-030",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "兩組密碼仍是同一類。沒有發起登入，卻收到驗證要求，就不要核准。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "許映禾",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-031"
-    },
-    "v2-c1-start-031": {
-      "id": "v2-c1-start-031",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "驗證碼也不要交給別人。如果已在可疑頁面輸入密碼，即使沒核准仍須通報。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
+      "chapter": "act1",
+      "text": "如果你已經輸入密碼、提供驗證碼或按下核准，也要立刻說明。後續拒絕一次通知，不代表先前的風險已經消失。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yingheExplain",
       "set": {
         "learned_C04": true
       },
-      "next": "v2-c1-start-018"
+      "next": "v3-a-act1-topic4-006"
     },
-    "v2-c1-start-032": {
-      "id": "v2-c1-start-032",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我先照這份說明完成。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-033"
-    },
-    "v2-c1-start-033": {
-      "id": "v2-c1-start-033",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我照著說明進入公司系統。映禾確認登入畫面正常，才將說明紙留在桌上。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "yingheExplain",
-      "next": "v2-c1-start-034"
-    },
-    "v2-c1-start-034": {
-      "id": "v2-c1-start-034",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "以澄，坐得還習慣嗎？有不懂的就問，別一個人卡到下班。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "周明達",
-      "character": "mingda",
-      "next": "v2-c1-start-035"
-    },
-    "v2-c1-start-035": {
-      "id": "v2-c1-start-035",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "拿著粉紅色杯子的主管走到桌旁，笑著看了看我還沒整理好的座位。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "mingda",
-      "next": "v2-c1-start-036"
-    },
-    "v2-c1-start-036": {
-      "id": "v2-c1-start-036",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "周明達，帶我們這一組的業務主管。面試時，就是他聽我說了想來晴川的原因。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "mingda",
-      "next": "v2-c1-start-037"
-    },
-    "v2-c1-start-037": {
-      "id": "v2-c1-start-037",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他又帶我認了一下附近的同事，交代下午會有人帶我看收件資料。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "mingda",
-      "next": "v2-c1-start-038"
-    },
-    "v2-c1-start-038": {
-      "id": "v2-c1-start-038",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他下午可以幫忙整理收件吧？我跟他一起做。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c1-start-039"
-    },
-    "v2-c1-start-039": {
-      "id": "v2-c1-start-039",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我還沒開口，她已經在自己的清單旁寫下我的名字。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "yijun",
-      "next": "v2-c1-start-040"
-    },
-    "v2-c1-start-040": {
-      "id": "v2-c1-start-040",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "先讓他熟悉。做不完就告訴我，我來排順序。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "周明達",
-      "character": "mingda",
-      "next": "v2-c1-start-041"
-    },
-    "v2-c1-start-041": {
-      "id": "v2-c1-start-041",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "好，我看著時間。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c1-start-042"
-    },
-    "v2-c1-start-042": {
-      "id": "v2-c1-start-042",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "怡君拿起我放在桌腳的濕傘，替我移到門邊的傘架。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "character": "yijun",
-      "next": "v2-c1-start-043"
-    },
-    "v2-c1-start-043": {
-      "id": "v2-c1-start-043",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我本來想問下午會做多久，見她又替我收傘，一時不好意思開口。",
-      "background": "office",
-      "location": "晴川保經 · 星期一上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "yijun",
-      "next": "v2-c1-password"
-    },
-    "v2-c1-password": {
-      "id": "v2-c1-password",
+    "v3-a-act1-topic5": {
+      "id": "v3-a-act1-topic5",
       "type": "scene",
-      "chapter": "chapter1",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "next": "v2-c1-password-001"
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic5-001"
     },
-    "v2-c1-password-001": {
-      "id": "v2-c1-password-001",
+    "v3-a-act1-topic5-001": {
+      "id": "v3-a-act1-topic5-001",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "登入設定告一段落後，我拿出手機，準備補交報到用的進修證明。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "next": "v2-c1-password-002"
+      "chapter": "act1",
+      "text": "映禾看了一眼時間，把筆電往後推了一點。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic5-002"
     },
-    "v2-c1-password-002": {
-      "id": "v2-c1-password-002",
+    "v3-a-act1-topic5-002": {
+      "id": "v3-a-act1-topic5-002",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "收據還放在以前上課的網站裡。我找到原先存下的網址，卻想不起密碼。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "next": "v2-c1-password-003"
-    },
-    "v2-c1-password-003": {
-      "id": "v2-c1-password-003",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我確認是原來的網站，按下忘記密碼，照著畫面完成信箱驗證。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "next": "v2-c1-password-004"
-    },
-    "v2-c1-password-004": {
-      "id": "v2-c1-password-004",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "官方寄來的信裡沒有重設連結，直接列出我原本使用的密碼。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "next": "v2-c1-password-005"
-    },
-    "v2-c1-password-005": {
-      "id": "v2-c1-password-005",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "這組我認得。以前好像不只在這裡用過。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "next": "v2-c1-password-006"
-    },
-    "v2-c1-password-006": {
-      "id": "v2-c1-password-006",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "收到了？先別把含密碼的畫面分享出去。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
+      "chapter": "act1",
+      "text": "要休息一下嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yinghe",
-      "next": "v2-c1-password-007"
+      "next": "v3-a-act1-topic5-003"
     },
-    "v2-c1-password-007": {
-      "id": "v2-c1-password-007",
+    "v3-a-act1-topic5-003": {
+      "id": "v3-a-act1-topic5-003",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "它直接寄了原本那組給我。我還以為會叫我重新設定。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "林以澄",
+      "chapter": "act1",
+      "text": "可以問一個跟流程無關的問題嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
       "character": "yinghe",
+      "next": "v3-a-act1-topic5-004"
+    },
+    "v3-a-act1-topic5-004": {
+      "id": "v3-a-act1-topic5-004",
+      "type": "line",
+      "chapter": "act1",
+      "text": "可以。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-005"
+    },
+    "v3-a-act1-topic5-005": {
+      "id": "v3-a-act1-topic5-005",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳真的把午餐排進行事曆了？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-006"
+    },
+    "v3-a-act1-topic5-006": {
+      "id": "v3-a-act1-topic5-006",
+      "type": "line",
+      "chapter": "act1",
+      "text": "有。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-007"
+    },
+    "v3-a-act1-topic5-007": {
+      "id": "v3-a-act1-topic5-007",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我應該也排一下。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-008"
+    },
+    "v3-a-act1-topic5-008": {
+      "id": "v3-a-act1-topic5-008",
+      "type": "line",
+      "chapter": "act1",
+      "text": "記得不要把那個時段改成客戶回電。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-009"
+    },
+    "v3-a-act1-topic5-009": {
+      "id": "v3-a-act1-topic5-009",
+      "type": "line",
+      "chapter": "act1",
+      "text": "稍微休息後，她打開另一張範例申請單。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-010"
+    },
+    "v3-a-act1-topic5-010": {
+      "id": "v3-a-act1-topic5-010",
+      "type": "line",
+      "chapter": "act1",
+      "text": "這次是合作單位，想取得資料，安排原案件以外的服務。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-011"
+    },
+    "v3-a-act1-topic5-011": {
+      "id": "v3-a-act1-topic5-011",
+      "type": "line",
+      "chapter": "act1",
+      "text": "如果真的能幫上客戶，我大概會想先聽聽看。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-012"
+    },
+    "v3-a-act1-topic5-012": {
+      "id": "v3-a-act1-topic5-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "可以，先了解需求。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-013"
+    },
+    "v3-a-act1-topic5-013": {
+      "id": "v3-a-act1-topic5-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "合作單位索取資料時，要確認必要範圍與蒐集時的使用目的，目前為止有問題嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "interactions": [
         {
-          "label": "原本那組",
-          "next": "v2-c1-password-008",
-          "completedFlag": "learned_C03"
-        }
-      ],
-      "next": "v2-c1-password-015"
-    },
-    "v2-c1-password-008": {
-      "id": "v2-c1-password-008",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "這封確實是官方寄來的。這樣處理有問題嗎？",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c1-password-009"
-    },
-    "v2-c1-password-009": {
-      "id": "v2-c1-password-009",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "寄回原密碼，表示網站能取回或重現它，也讓信箱多留下一份可讀的密碼。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-010"
-    },
-    "v2-c1-password-010": {
-      "id": "v2-c1-password-010",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "較妥善的做法，是驗證身分後讓你設定新的，不把舊密碼直接寄回來。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-011"
-    },
-    "v2-c1-password-011": {
-      "id": "v2-c1-password-011",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "光看這封信，還不能斷定網站實際怎麼保存。但這種回傳方式有風險。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-012"
-    },
-    "v2-c1-password-012": {
-      "id": "v2-c1-password-012",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "如果其他帳號也用過呢？",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c1-password-013"
-    },
-    "v2-c1-password-013": {
-      "id": "v2-c1-password-013",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "從各自可信任的入口改成不同密碼。刪掉這封信，不能取代處理重複使用的帳號。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-014"
-    },
-    "v2-c1-password-014": {
-      "id": "v2-c1-password-014",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "這也是不同網站要用專用密碼的原因。不同地方的保護品質，可能差很多。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_C03": true
-      },
-      "next": "v2-c1-password-007"
-    },
-    "v2-c1-password-015": {
-      "id": "v2-c1-password-015",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "其他帳號和復原信箱也可以一起整理。先別急著把信轉給任何人。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "其他帳號",
-          "next": "v2-c1-password-016",
-          "completedFlag": "learned_C01"
-        },
-        {
-          "label": "復原信箱",
-          "next": "v2-c1-password-019",
-          "completedFlag": "learned_C05"
-        }
-      ],
-      "next": "v2-c1-password-023"
-    },
-    "v2-c1-password-016": {
-      "id": "v2-c1-password-016",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "只改這個網站，其他地方可以先放著嗎？",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c1-password-017"
-    },
-    "v2-c1-password-017": {
-      "id": "v2-c1-password-017",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "如果用的是同一組，就要分別處理。換成彼此不同的密碼，減少連帶風險。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-018"
-    },
-    "v2-c1-password-018": {
-      "id": "v2-c1-password-018",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "別只在舊組合加一個符號。需要時用公司核准的工具管理工作帳號。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_C01": true
-      },
-      "next": "v2-c1-password-015"
-    },
-    "v2-c1-password-019": {
-      "id": "v2-c1-password-019",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "連復原用的信箱也要檢查？",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c1-password-020"
-    },
-    "v2-c1-password-020": {
-      "id": "v2-c1-password-020",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "它可能決定誰能重新取得帳號。確認仍由你掌握，也保護好信箱本身。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-021"
-    },
-    "v2-c1-password-021": {
-      "id": "v2-c1-password-021",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "帳號有異常時，不只看密碼。登入紀錄、復原方式與現有工作階段都可能需要檢查。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-022"
-    },
-    "v2-c1-password-022": {
-      "id": "v2-c1-password-022",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "改密碼是否會讓所有登入失效，要看服務設計。公司的帳號交由權責人員協助。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_C05": true
-      },
-      "next": "v2-c1-password-015"
-    },
-    "v2-c1-password-023": {
-      "id": "v2-c1-password-023",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我將手機收回來，重新看了一遍信件。映禾坐在旁邊，繼續確認公司的設定。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "character": "yinghe",
-      "next": "v2-c1-password-024"
-    },
-    "v2-c1-password-024": {
-      "id": "v2-c1-password-024",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "妳先忙沒關係，我可以自己整理。快中午了，別耽誤妳吃飯。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c1-password-025"
-    },
-    "v2-c1-password-025": {
-      "id": "v2-c1-password-025",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "現在還沒到午休。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-password-026"
-    },
-    "v2-c1-password-026": {
-      "id": "v2-c1-password-026",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "她看了一眼時鐘，才補了一句。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "character": "yinghe",
-      "next": "v2-c1-password-027"
-    },
-    "v2-c1-password-027": {
-      "id": "v2-c1-password-027",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "不過，謝謝你提醒我。忙起來真的會忘記看時間。",
-      "background": "office",
-      "location": "晴川保經 · 午前",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-folder"
-    },
-    "v2-c1-folder": {
-      "id": "v2-c1-folder",
-      "type": "scene",
-      "chapter": "chapter1",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "next": "v2-c1-folder-001"
-    },
-    "v2-c1-folder-001": {
-      "id": "v2-c1-folder-001",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "午休後，書衡拿著文件夾來到我桌旁。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "next": "v2-c1-folder-002"
-    },
-    "v2-c1-folder-002": {
-      "id": "v2-c1-folder-002",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "葉書衡，負責作業與覆核。早上明達介紹同事時，說我之後交出去的資料會先經過他。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "next": "v2-c1-folder-003"
-    },
-    "v2-c1-folder-003": {
-      "id": "v2-c1-folder-003",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "先看這幾份，讓你熟悉格式。裡面的姓名和資料都已經換過了。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-004"
-    },
-    "v2-c1-folder-004": {
-      "id": "v2-c1-folder-004",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我以為會先收到一疊退件。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-folder-005"
-    },
-    "v2-c1-folder-005": {
-      "id": "v2-c1-folder-005",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "那要等你先交過來。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-006"
-    },
-    "v2-c1-folder-006": {
-      "id": "v2-c1-folder-006",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我抬頭看他，才發現他也在笑，原本繃著的肩膀鬆了一點。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "character": "shuheng",
-      "next": "v2-c1-folder-007"
-    },
-    "v2-c1-folder-007": {
-      "id": "v2-c1-folder-007",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "你負責的範圍先到這裡。整個部門共用資料，不代表每個人都需要全部內容。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "interactions": [
-        {
-          "label": "負責的範圍",
-          "next": "v2-c1-folder-008",
-          "completedFlag": "learned_E01"
-        }
-      ],
-      "next": "v2-c1-folder-012"
-    },
-    "v2-c1-folder-008": {
-      "id": "v2-c1-folder-008",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "是因為我還是新人嗎？",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-folder-009"
-    },
-    "v2-c1-folder-009": {
-      "id": "v2-c1-folder-009",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "依工作需要分配。資歷深的人，也不會因此有權看所有客戶的資料。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-010"
-    },
-    "v2-c1-folder-010": {
-      "id": "v2-c1-folder-010",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "先確認誰需要知道、需要做什麼，再給足夠的權限；帳號與權限不要互相借用。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-011"
-    },
-    "v2-c1-folder-011": {
-      "id": "v2-c1-folder-011",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "能打開，不等於這次工作就能使用或提供出去。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "set": {
-        "learned_E01": true
-      },
-      "next": "v2-c1-folder-007"
-    },
-    "v2-c1-folder-012": {
-      "id": "v2-c1-folder-012",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "範例先看這次需要的文件，再核對正式來源。不要為了備用，把整包一起收進來。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "interactions": [
-        {
-          "label": "這次需要的文件",
-          "next": "v2-c1-folder-013",
+          "label": "必要範圍與蒐集時的使用目的",
+          "next": "v3-a-act1-topic5-014",
           "completedFlag": "learned_D04"
-        },
-        {
-          "label": "正式來源",
-          "next": "v2-c1-folder-016",
-          "completedFlag": "learned_G01"
         }
       ],
-      "next": "v2-c1-folder-019"
+      "next": "v3-a-act1-topic5-022"
     },
-    "v2-c1-folder-013": {
-      "id": "v2-c1-folder-013",
+    "v3-a-act1-topic5-014": {
+      "id": "v3-a-act1-topic5-014",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "先收齊，之後不是比較不會漏？",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-folder-014"
+      "chapter": "act1",
+      "text": "客戶已經簽過資料條款，合作單位想拿去安排其他服務，不能直接提供嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic5-015"
     },
-    "v2-c1-folder-014": {
-      "id": "v2-c1-folder-014",
+    "v3-a-act1-topic5-015": {
+      "id": "v3-a-act1-topic5-015",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "先確認用途與必要範圍。多收的部分，也多了一份保存及誤傳的風險。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-015"
+      "chapter": "act1",
+      "text": "不能只看有沒有簽過條款。要確認原本的目的、可利用的對象與方式，以及這次提供資料的依據。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic5-016"
     },
-    "v2-c1-folder-015": {
-      "id": "v2-c1-folder-015",
+    "v3-a-act1-topic5-016": {
+      "id": "v3-a-act1-topic5-016",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "這次申請取得的資料，不代表以後可以改作其他用途。目的改變要重新確認依據。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
+      "chapter": "act1",
+      "text": "個資法要求資料的蒐集、處理與利用，不得逾越特定目的的必要範圍，並與蒐集目的有正當合理的關聯。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic5-017"
+    },
+    "v3-a-act1-topic5-017": {
+      "id": "v3-a-act1-topic5-017",
+      "type": "line",
+      "chapter": "act1",
+      "text": "如果都是服務同一位客戶，把整個案件資料夾提供出去，應該比較省事？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic5-018"
+    },
+    "v3-a-act1-topic5-018": {
+      "id": "v3-a-act1-topic5-018",
+      "type": "line",
+      "chapter": "act1",
+      "text": "即使用途符合，也只提供這次工作必要的部分。對方只需要確認案件進度，就不應順便收到完整診斷資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic5-019"
+    },
+    "v3-a-act1-topic5-019": {
+      "id": "v3-a-act1-topic5-019",
+      "type": "line",
+      "chapter": "act1",
+      "text": "改作其他用途時，要另行確認適用的法律依據及必要程序。若以客戶同意作為依據，也要清楚說明新用途與範圍。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic5-020"
+    },
+    "v3-a-act1-topic5-020": {
+      "id": "v3-a-act1-topic5-020",
+      "type": "line",
+      "chapter": "act1",
+      "text": "不是所有目的外利用都絕對禁止，但不能由承辦人自行認定都可以。涉及醫療等資料，還要確認特別限制。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic5-021"
+    },
+    "v3-a-act1-topic5-021": {
+      "id": "v3-a-act1-topic5-021",
+      "type": "line",
+      "chapter": "act1",
+      "text": "有疑問先不提供新增用途的資料，交由權責人員確認；原案件仍依已核准的流程繼續處理。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "set": {
         "learned_D04": true
       },
-      "next": "v2-c1-folder-012"
+      "next": "v3-a-act1-topic5-013"
     },
-    "v2-c1-folder-016": {
-      "id": "v2-c1-folder-016",
+    "v3-a-act1-topic5-022": {
+      "id": "v3-a-act1-topic5-022",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "檔名有日期，找最新的就可以嗎？",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-folder-017"
+      "chapter": "act1",
+      "text": "我常常想，順便多做一點，客戶就能少煩惱一點。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-023"
     },
-    "v2-c1-folder-017": {
-      "id": "v2-c1-folder-017",
+    "v3-a-act1-topic5-023": {
+      "id": "v3-a-act1-topic5-023",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "日期只是線索。還要看來源、誰修改、改了什麼，以及哪一版已經確認。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-018"
+      "chapter": "act1",
+      "text": "妳很在意他們。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-024"
     },
-    "v2-c1-folder-018": {
-      "id": "v2-c1-folder-018",
+    "v3-a-act1-topic5-024": {
+      "id": "v3-a-act1-topic5-024",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "別人轉來的更新版，不一定就是目前獲授權使用的版本。遇到差異先核對。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "set": {
-        "learned_G01": true
-      },
-      "next": "v2-c1-folder-012"
+      "chapter": "act1",
+      "text": "他們願意把事情交給我，我總想接住。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-025"
     },
-    "v2-c1-folder-019": {
-      "id": "v2-c1-folder-019",
+    "v3-a-act1-topic5-025": {
+      "id": "v3-a-act1-topic5-025",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "他把兩份內容相近的範例並排放好，等我找出其中一處不同，再一起核對。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "character": "shuheng",
-      "next": "v2-c1-folder-020"
+      "chapter": "act1",
+      "text": "映禾把範例申請單停在畫面上，沒有急著切換。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-026"
     },
-    "v2-c1-folder-020": {
-      "id": "v2-c1-folder-020",
+    "v3-a-act1-topic5-026": {
+      "id": "v3-a-act1-topic5-026",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "你每天都要看這些細節？",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-folder-021"
+      "chapter": "act1",
+      "text": "碰到難處，可以一起討論。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-027"
     },
-    "v2-c1-folder-021": {
-      "id": "v2-c1-folder-021",
+    "v3-a-act1-topic5-027": {
+      "id": "v3-a-act1-topic5-027",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "有些細節，只要前面的人問過一次，後面就能少猜很多次。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-022"
+      "chapter": "act1",
+      "text": "那妳不能只回我一張表格。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-028"
     },
-    "v2-c1-folder-022": {
-      "id": "v2-c1-folder-022",
+    "v3-a-act1-topic5-028": {
+      "id": "v3-a-act1-topic5-028",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "他的筆記本邊角磨白了，裡頭夾著一張舊書店的收據。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "character": "shuheng",
-      "next": "v2-c1-folder-023"
+      "chapter": "act1",
+      "text": "我可以附上說明。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic5-029"
     },
-    "v2-c1-folder-023": {
-      "id": "v2-c1-folder-023",
+    "v3-a-act1-topic5-029": {
+      "id": "v3-a-act1-topic5-029",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "明達之後會請你整理合作摘要？",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-024"
+      "chapter": "act1",
+      "text": "……我就知道。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6"
     },
-    "v2-c1-folder-024": {
-      "id": "v2-c1-folder-024",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他提過，正式內容還沒交給我。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-folder-025"
-    },
-    "v2-c1-folder-025": {
-      "id": "v2-c1-folder-025",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "好。到時先確認附件由誰保管，別把不同用途放在同一份裡。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-folder-026"
-    },
-    "v2-c1-folder-026": {
-      "id": "v2-c1-folder-026",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他問得自然，我也只把它記成另一項交接提醒。",
-      "background": "office",
-      "location": "晴川保經 · 午後",
-      "character": "shuheng",
-      "next": "v2-c1-platform"
-    },
-    "v2-c1-platform": {
-      "id": "v2-c1-platform",
+    "v3-a-act1-topic6": {
+      "id": "v3-a-act1-topic6",
       "type": "scene",
-      "chapter": "chapter1",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "next": "v2-c1-platform-001"
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic6-001"
     },
-    "v2-c1-platform-001": {
-      "id": "v2-c1-platform-001",
+    "v3-a-act1-topic6-001": {
+      "id": "v3-a-act1-topic6-001",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "下午開會前，一個拿著手機的男人在門邊向明達打了招呼。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "next": "v2-c1-platform-002"
+      "chapter": "act1",
+      "text": "映禾打開事先準備的雲端共用示意畫面。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic6-002"
     },
-    "v2-c1-platform-002": {
-      "id": "v2-c1-platform-002",
+    "v3-a-act1-topic6-002": {
+      "id": "v3-a-act1-topic6-002",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "知遠，這邊坐。以澄也一起看，之後有些平台問題會需要你們聯絡。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "周明達",
-      "character": "mingda",
-      "next": "v2-c1-platform-003"
+      "chapter": "act1",
+      "text": "這裡我有一個困擾。有時候連結傳出去，對方又說打不開。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act1-topic6-003"
     },
-    "v2-c1-platform-003": {
-      "id": "v2-c1-platform-003",
+    "v3-a-act1-topic6-003": {
+      "id": "v3-a-act1-topic6-003",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "沈知遠，合作平台的服務協調窗口。會議通知上有他的名字，原來本人這麼年輕。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "mingda",
-      "next": "v2-c1-platform-004"
+      "chapter": "act1",
+      "text": "妳接下來通常會做什麼？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-004"
     },
-    "v2-c1-platform-004": {
-      "id": "v2-c1-platform-004",
+    "v3-a-act1-topic6-004": {
+      "id": "v3-a-act1-topic6-004",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "你就是以澄？映禾說今天會帶你一起看平台。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-005"
+      "chapter": "act1",
+      "text": "先說不好意思。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-005"
     },
-    "v2-c1-platform-005": {
-      "id": "v2-c1-platform-005",
+    "v3-a-act1-topic6-005": {
+      "id": "v3-a-act1-topic6-005",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "對，我還有很多地方不熟，之後可能要常麻煩你。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-006"
+      "chapter": "act1",
+      "text": "然後呢？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-006"
     },
-    "v2-c1-platform-006": {
-      "id": "v2-c1-platform-006",
+    "v3-a-act1-topic6-006": {
+      "id": "v3-a-act1-topic6-006",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "沒問題，先把聯絡方式留著。有問題再一起看。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-007"
+      "chapter": "act1",
+      "text": "然後開始找是哪個設定。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-007"
     },
-    "v2-c1-platform-007": {
-      "id": "v2-c1-platform-007",
+    "v3-a-act1-topic6-007": {
+      "id": "v3-a-act1-topic6-007",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "他笑著放下名片，把正式服務頁面與原有聯絡方式留給我。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-008"
+      "chapter": "act1",
+      "text": "今天可以慢慢看，不用先道歉。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-008"
     },
-    "v2-c1-platform-008": {
-      "id": "v2-c1-platform-008",
+    "v3-a-act1-topic6-008": {
+      "id": "v3-a-act1-topic6-008",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "窗口異動會依公司程序通知。真有不清楚的事，先從原有聯絡方式找回來。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
+      "chapter": "act1",
+      "text": "公司雲端資料要按工作需要設定共用權限，這部分還有哪裡不清楚？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "interactions": [
         {
-          "label": "原有聯絡方式",
-          "next": "v2-c1-platform-009",
-          "completedFlag": "learned_B03"
+          "label": "設定共用權限",
+          "next": "v3-a-act1-topic6-009",
+          "completedFlag": "learned_E02"
         }
       ],
-      "next": "v2-c1-platform-012"
+      "next": "v3-a-act1-topic6-017"
     },
-    "v2-c1-platform-009": {
-      "id": "v2-c1-platform-009",
+    "v3-a-act1-topic6-009": {
+      "id": "v3-a-act1-topic6-009",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "對方如果直接給我新的查證電話呢？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-010"
+      "chapter": "act1",
+      "text": "以 Google 雲端硬碟來說，把連結傳給同事，跟指定他可以開啟，有什麼不同？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic6-010"
     },
-    "v2-c1-platform-010": {
-      "id": "v2-c1-platform-010",
+    "v3-a-act1-topic6-010": {
+      "id": "v3-a-act1-topic6-010",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "那仍是同一個來源提供的。先用既有通訊錄或已確認的官方管道核對。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-011"
+      "chapter": "act1",
+      "text": "先看誰能開啟。一般存取權設為『限制』時，只有已取得權限的人能開啟，收到連結也不一定有權限。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic6-011"
     },
-    "v2-c1-platform-011": {
-      "id": "v2-c1-platform-011",
+    "v3-a-act1-topic6-011": {
+      "id": "v3-a-act1-topic6-011",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "熟悉帳號也可能被冒用。不要只回問同一個可疑帳號，得到一句是本人就放行。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
+      "chapter": "act1",
+      "text": "設成『知道連結的任何人』，拿到連結的人就可能開啟，不一定需要登入。連結被轉傳，接觸範圍也可能擴大。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic6-012"
+    },
+    "v3-a-act1-topic6-012": {
+      "id": "v3-a-act1-topic6-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那檢視、加註和編輯，應該怎麼選？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic6-013"
+    },
+    "v3-a-act1-topic6-013": {
+      "id": "v3-a-act1-topic6-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "檢視者主要用來閱讀；加註者可以留下註解或建議；編輯者可以修改內容。只需要閱讀，就不要多給編輯權限。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic6-014"
+    },
+    "v3-a-act1-topic6-014": {
+      "id": "v3-a-act1-topic6-014",
+      "type": "line",
+      "chapter": "act1",
+      "text": "也要看共用的是單一檔案還是整個資料夾。資料夾的權限可能沿用到裡面的檔案，不能只確認眼前這一份。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic6-015"
+    },
+    "v3-a-act1-topic6-015": {
+      "id": "v3-a-act1-topic6-015",
+      "type": "line",
+      "chapter": "act1",
+      "text": "公司帳戶和共用雲端硬碟可能另有管理限制。遇到不清楚的設定，先找管理人員確認，不自行改用私人帳戶繞過。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic6-016"
+    },
+    "v3-a-act1-topic6-016": {
+      "id": "v3-a-act1-topic6-016",
+      "type": "line",
+      "chapter": "act1",
+      "text": "檢視權限不代表不能另存或拍照；即使限制下載，也不能保證資料不被留存。仍要確認對象與內容。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "set": {
-        "learned_B03": true
+        "learned_E02": true
       },
-      "next": "v2-c1-platform-008"
+      "next": "v3-a-act1-topic6-008"
     },
-    "v2-c1-platform-012": {
-      "id": "v2-c1-platform-012",
+    "v3-a-act1-topic6-017": {
+      "id": "v3-a-act1-topic6-017",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "官方入口先存好。網址是不是 HTTPS，也可以一起看，但別只看到那幾個字。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "interactions": [
-        {
-          "label": "HTTPS",
-          "next": "v2-c1-platform-013",
-          "completedFlag": "learned_F01"
-        }
-      ],
-      "next": "v2-c1-platform-017"
+      "chapter": "act1",
+      "text": "我看著示意畫面上的幾個選項，把筆移到流程表的空白處。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-018"
     },
-    "v2-c1-platform-013": {
-      "id": "v2-c1-platform-013",
+    "v3-a-act1-topic6-018": {
+      "id": "v3-a-act1-topic6-018",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "有加密，不就代表安全嗎？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-014"
+      "chapter": "act1",
+      "text": "我以前覺得，對方說打不開，就是我還沒把事情做好。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-019"
     },
-    "v2-c1-platform-014": {
-      "id": "v2-c1-platform-014",
+    "v3-a-act1-topic6-019": {
+      "id": "v3-a-act1-topic6-019",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "它保護你與那個網站之間的傳輸，不保證經營網站的人可信。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-015"
-    },
-    "v2-c1-platform-015": {
-      "id": "v2-c1-platform-015",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "假的網站也可能使用 HTTPS。網址、來源與它要求你做的事，都要確認。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-016"
-    },
-    "v2-c1-platform-016": {
-      "id": "v2-c1-platform-016",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "遇到憑證警告就停止並找人確認，不要自行略過。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "set": {
-        "learned_F01": true
-      },
-      "next": "v2-c1-platform-012"
-    },
-    "v2-c1-platform-017": {
-      "id": "v2-c1-platform-017",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "等一下只分享示範用的視窗，其他案件我先關掉。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
+      "chapter": "act1",
+      "text": "有時候只是還有事情需要確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yinghe",
-      "next": "v2-c1-platform-018"
+      "next": "v3-a-act1-topic6-020"
     },
-    "v2-c1-platform-018": {
-      "id": "v2-c1-platform-018",
+    "v3-a-act1-topic6-020": {
+      "id": "v3-a-act1-topic6-020",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "收到。分享畫面之前，先把私人通知也收起來。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "interactions": [
-        {
-          "label": "分享畫面",
-          "next": "v2-c1-platform-019",
-          "completedFlag": "learned_J02"
-        }
-      ],
-      "next": "v2-c1-platform-022"
+      "chapter": "act1",
+      "text": "這句我想貼在座位旁邊。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic6-021"
     },
-    "v2-c1-platform-019": {
-      "id": "v2-c1-platform-019",
+    "v3-a-act1-topic6-021": {
+      "id": "v3-a-act1-topic6-021",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "只給合作窗口看，也需要先整理嗎？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-020"
-    },
-    "v2-c1-platform-020": {
-      "id": "v2-c1-platform-020",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "先確認對方與工具來源，再分享必要範圍。整個桌面可能把其他資料一起帶出去。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
+      "chapter": "act1",
+      "text": "妳可以先寫下來。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yinghe",
-      "next": "v2-c1-platform-021"
+      "next": "v3-a-act1-topic6-022"
     },
-    "v2-c1-platform-021": {
-      "id": "v2-c1-platform-021",
+    "v3-a-act1-topic6-022": {
+      "id": "v3-a-act1-topic6-022",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "結束後停止分享及遠端存取。錄影、截圖也要考慮提供對象與保存方式。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
+      "chapter": "act1",
+      "text": "我真的寫了。映禾看見後，停在這一頁等我寫完。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "character": "yinghe",
-      "set": {
-        "learned_J02": true
-      },
-      "next": "v2-c1-platform-018"
+      "next": "v3-a-act1-topic7"
     },
-    "v2-c1-platform-022": {
-      "id": "v2-c1-platform-022",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "會議準時結束。知遠一邊收拾，一邊又答應替另一個單位追一項需求。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-023"
-    },
-    "v2-c1-platform-023": {
-      "id": "v2-c1-platform-023",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "你今天真的還有空？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-platform-024"
-    },
-    "v2-c1-platform-024": {
-      "id": "v2-c1-platform-024",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我先排看看。不能做到的，我會回覆。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-platform-025"
-    },
-    "v2-c1-platform-025": {
-      "id": "v2-c1-platform-025",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他說得很輕快，手機卻在桌上亮了第三次。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening"
-    },
-    "v2-c1-evening": {
-      "id": "v2-c1-evening",
+    "v3-a-act1-topic7": {
+      "id": "v3-a-act1-topic7",
       "type": "scene",
-      "chapter": "chapter1",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "next": "v2-c1-evening-001"
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic7-001"
     },
-    "v2-c1-evening-001": {
-      "id": "v2-c1-evening-001",
+    "v3-a-act1-topic7-001": {
+      "id": "v3-a-act1-topic7-001",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "過了幾天，我漸漸認得大家的習慣。聽見有人走到桌旁，也不用每次都急著抬頭。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "next": "v2-c1-evening-002"
-    },
-    "v2-c1-evening-002": {
-      "id": "v2-c1-evening-002",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "怡君常回完客戶訊息才想起午餐。映禾桌上的薄荷則越長越歪，朝著窗戶伸出去。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "next": "v2-c1-evening-003"
-    },
-    "v2-c1-evening-003": {
-      "id": "v2-c1-evening-003",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "書衡的筆記總是整整齊齊。知遠週五又來確認平台設定，順便給我們看了幾張路上拍的照片。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "next": "v2-c1-evening-004"
-    },
-    "v2-c1-evening-004": {
-      "id": "v2-c1-evening-004",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "有疑慮的事從這裡通報。還不確定，也可以先說。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "接下來是回報窗口。這一頁也放在公司的案件系統裡。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yinghe",
+      "next": "v3-a-act1-topic7-002"
+    },
+    "v3-a-act1-topic7-002": {
+      "id": "v3-a-act1-topic7-002",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我找得到。我只是有時候會想，要不要先把事情弄清楚。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic7-003"
+    },
+    "v3-a-act1-topic7-003": {
+      "id": "v3-a-act1-topic7-003",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳擔心什麼？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic7-004"
+    },
+    "v3-a-act1-topic7-004": {
+      "id": "v3-a-act1-topic7-004",
+      "type": "line",
+      "chapter": "act1",
+      "text": "怕大家都停下來幫我，最後卻只是我看錯。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic7-005"
+    },
+    "v3-a-act1-topic7-005": {
+      "id": "v3-a-act1-topic7-005",
+      "type": "line",
+      "chapter": "act1",
+      "text": "遇到疑似個資外洩，可以先依公司流程通報，不必自行查清，目前為止有問題嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "interactions": [
         {
           "label": "通報",
-          "next": "v2-c1-evening-005",
+          "next": "v3-a-act1-topic7-006",
           "completedFlag": "learned_H01"
         }
       ],
-      "next": "v2-c1-evening-008"
+      "next": "v3-a-act1-topic7-014"
     },
-    "v2-c1-evening-005": {
-      "id": "v2-c1-evening-005",
+    "v3-a-act1-topic7-006": {
+      "id": "v3-a-act1-topic7-006",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "要等知道真的出事了再找妳嗎？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c1-evening-006"
+      "chapter": "act1",
+      "text": "如果通報了，到最後發現只是誤會，會不會浪費大家的時間？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic7-007"
     },
-    "v2-c1-evening-006": {
-      "id": "v2-c1-evening-006",
+    "v3-a-act1-topic7-007": {
+      "id": "v3-a-act1-topic7-007",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "不用等自己查清楚。時間、做過的操作、涉及資料、目前看到的情況先說明。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "你可以先把疑慮交給公司指定的窗口。及早收到訊息，我們才能安排查證、限制影響及必要協助。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-evening-007"
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic7-008"
     },
-    "v2-c1-evening-007": {
-      "id": "v2-c1-evening-007",
+    "v3-a-act1-topic7-008": {
+      "id": "v3-a-act1-topic7-008",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "不知道的就說不知道。及早有訊息，我們才好安排處置。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "說明時間、收到的要求、做過的操作、涉及哪些資料，以及目前看到的情況。不知道的部分，直接標明尚未確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
-      "character": "yinghe",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic7-009"
+    },
+    "v3-a-act1-topic7-009": {
+      "id": "v3-a-act1-topic7-009",
+      "type": "line",
+      "chapter": "act1",
+      "text": "所以我不用先證明資料真的外洩，也不用自己先聯絡所有客戶？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic7-010"
+    },
+    "v3-a-act1-topic7-010": {
+      "id": "v3-a-act1-topic7-010",
+      "type": "line",
+      "chapter": "act1",
+      "text": "對。你先依公司流程向內部回報。通知客戶或向主管機關通報，則由有權責的人員依適用規範辦理。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic7-011"
+    },
+    "v3-a-act1-topic7-011": {
+      "id": "v3-a-act1-topic7-011",
+      "type": "line",
+      "chapter": "act1",
+      "text": "個資法規範當事人通知；資通安全管理法也有特定適用對象的通報要求，不能把所有公司的義務都當成一樣。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic7-012"
+    },
+    "v3-a-act1-topic7-012": {
+      "id": "v3-a-act1-topic7-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "實際還要看公司所屬產業的規範。你不必先判斷全部法律義務，才提出疑慮，也不要自行對外保證沒有影響。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic7-013"
+    },
+    "v3-a-act1-topic7-013": {
+      "id": "v3-a-act1-topic7-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "若已誤傳，先停止後續傳送，依指示限制存取並保留原始紀錄。主動回報和補救，是需要肯定的行動。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "set": {
         "learned_H01": true
       },
-      "next": "v2-c1-evening-004"
+      "next": "v3-a-act1-topic7-005"
     },
-    "v2-c1-evening-008": {
-      "id": "v2-c1-evening-008",
+    "v3-a-act1-topic7-014": {
+      "id": "v3-a-act1-topic7-014",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "下週臨時協作的範圍，我會再跟你核對，不用先把全部資料打開。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "interactions": [
-        {
-          "label": "臨時協作的範圍",
-          "next": "v2-c1-evening-009",
-          "completedFlag": "learned_E01"
-        }
-      ],
-      "next": "v2-c1-evening-012"
-    },
-    "v2-c1-evening-009": {
-      "id": "v2-c1-evening-009",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "同組的人也需要分開嗎？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-evening-010"
-    },
-    "v2-c1-evening-010": {
-      "id": "v2-c1-evening-010",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "看這次工作的必要性。職務、案件及要做的事不同，能接觸的範圍就不同。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-evening-011"
-    },
-    "v2-c1-evening-011": {
-      "id": "v2-c1-evening-011",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "不要共用帳號，也別替別人提供超出自己授權的資料。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "set": {
-        "learned_E01": true
-      },
-      "next": "v2-c1-evening-008"
-    },
-    "v2-c1-evening-012": {
-      "id": "v2-c1-evening-012",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "今天還有一點空檔。我想先找個人坐一會兒。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "shuheng",
-      "next": "v2-c1-close-a"
-    },
-    "v2-c1-close-a": {
-      "id": "v2-c1-close-a",
-      "type": "choice",
-      "chapter": "chapter1",
-      "text": "這段空檔留給誰？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "choices": [
-        {
-          "label": "陪怡君把午餐熱好。",
-          "next": "v2-c1-evening-013",
-          "add": {
-            "affection_yijun": 1
-          },
-          "set": {
-            "lastClose": "yijun"
-          }
-        },
-        {
-          "label": "陪映禾照顧薄荷。",
-          "next": "v2-c1-evening-018",
-          "add": {
-            "affection_yinghe": 1
-          },
-          "set": {
-            "lastClose": "yinghe"
-          }
-        },
-        {
-          "label": "問書衡常去的書店。",
-          "next": "v2-c1-evening-023",
-          "add": {
-            "affection_shuheng": 1
-          },
-          "set": {
-            "lastClose": "shuheng"
-          }
-        },
-        {
-          "label": "和知遠聊天空照片。",
-          "next": "v2-c1-evening-029",
-          "add": {
-            "affection_zhiyuan": 1
-          },
-          "set": {
-            "lastClose": "zhiyuan"
-          }
-        }
-      ]
-    },
-    "v2-c1-evening-013": {
-      "id": "v2-c1-evening-013",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "你怎麼知道這是午餐？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "那我問得很零碎，也可以來找妳？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c1-evening-014"
+      "character": "yinghe",
+      "next": "v3-a-act1-topic7-015"
     },
-    "v2-c1-evening-014": {
-      "id": "v2-c1-evening-014",
+    "v3-a-act1-topic7-015": {
+      "id": "v3-a-act1-topic7-015",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "盒子從中午就一直在那裡。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c1-evening-015"
-    },
-    "v2-c1-evening-015": {
-      "id": "v2-c1-evening-015",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我拿了雙筷子放在餐盒旁，將旁邊的椅子拉過來。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "yijun",
-      "next": "v2-c1-evening-016"
-    },
-    "v2-c1-evening-016": {
-      "id": "v2-c1-evening-016",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "好，我先吃。你坐一下，不用替我工作。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c1-evening-017"
-    },
-    "v2-c1-evening-017": {
-      "id": "v2-c1-evening-017",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "她挪出旁邊的位置，這回先等我自己拉開椅子。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "yijun",
-      "next": "v2-c1-evening-034"
-    },
-    "v2-c1-evening-018": {
-      "id": "v2-c1-evening-018",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "它前兩天已經被我換過位置。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "可以。先說妳看到什麼。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yinghe",
-      "next": "v2-c1-evening-019"
+      "next": "v3-a-act1-topic7-016"
     },
-    "v2-c1-evening-019": {
-      "id": "v2-c1-evening-019",
+    "v3-a-act1-topic7-016": {
+      "id": "v3-a-act1-topic7-016",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "我可以先問它比較喜歡哪邊。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
+      "chapter": "act1",
+      "text": "妳不會覺得，這些事情我早就應該知道了？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
       "character": "yinghe",
-      "next": "v2-c1-evening-020"
+      "next": "v3-a-act1-topic7-017"
     },
-    "v2-c1-evening-020": {
-      "id": "v2-c1-evening-020",
+    "v3-a-act1-topic7-017": {
+      "id": "v3-a-act1-topic7-017",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "她看著我，過了一會兒才把花盆往前推。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "yinghe",
-      "next": "v2-c1-evening-021"
-    },
-    "v2-c1-evening-021": {
-      "id": "v2-c1-evening-021",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "那你幫它挑挑看。別太靠近窗戶，下雨時有時會潑進來。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "我比較想知道，妳現在需要什麼協助。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yinghe",
-      "next": "v2-c1-evening-022"
+      "next": "v3-a-act1-topic7-018"
     },
-    "v2-c1-evening-022": {
-      "id": "v2-c1-evening-022",
+    "v3-a-act1-topic7-018": {
+      "id": "v3-a-act1-topic7-018",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "我只移了半個盆寬。她沒有急著把它移回去。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "我原本在轉筆，聽到這裡，慢慢把筆放回桌上。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "character": "yinghe",
-      "next": "v2-c1-evening-034"
+      "next": "v3-a-act1-topic7-019"
     },
-    "v2-c1-evening-023": {
-      "id": "v2-c1-evening-023",
+    "v3-a-act1-topic7-019": {
+      "id": "v3-a-act1-topic7-019",
       "type": "line",
-      "chapter": "chapter1",
-      "text": "你筆記本裡那張收據，是附近的書店嗎？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "next": "v2-c1-evening-024"
-    },
-    "v2-c1-evening-024": {
-      "id": "v2-c1-evening-024",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "對，就在車站後面。你也會逛舊書店？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-evening-025"
-    },
-    "v2-c1-evening-025": {
-      "id": "v2-c1-evening-025",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "偶爾。看到你留著收據，有點好奇是哪一家。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-evening-026"
-    },
-    "v2-c1-evening-026": {
-      "id": "v2-c1-evening-026",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "有些書比工作說明還難讀，但讀不完也不會被退回。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-evening-027"
-    },
-    "v2-c1-evening-027": {
-      "id": "v2-c1-evening-027",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他把書名寫在便條上，這次沒有加上任何期限。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "shuheng",
-      "next": "v2-c1-evening-028"
-    },
-    "v2-c1-evening-028": {
-      "id": "v2-c1-evening-028",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "那我找找看。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-evening-034"
-    },
-    "v2-c1-evening-029": {
-      "id": "v2-c1-evening-029",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "只拍到一角？我那時正好趕著換車。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-030"
-    },
-    "v2-c1-evening-030": {
-      "id": "v2-c1-evening-030",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "等不趕時間的時候，再拍張完整的給我看。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-031"
-    },
-    "v2-c1-evening-031": {
-      "id": "v2-c1-evening-031",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他收起原本要拿給我看的工作頁面，重新翻出那張照片。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-032"
-    },
-    "v2-c1-evening-032": {
-      "id": "v2-c1-evening-032",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "好。下次我試著站著不動，拍完整一點。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-033"
-    },
-    "v2-c1-evening-033": {
-      "id": "v2-c1-evening-033",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他把照片放大給我看，難得沒有馬上切回工作訊息。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-034"
-    },
-    "v2-c1-evening-034": {
-      "id": "v2-c1-evening-034",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "晚一點，大家陸續收好手邊的工作。我穿上外套，離下班還有一點時間。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "next": "v2-c1-close-b"
-    },
-    "v2-c1-close-b": {
-      "id": "v2-c1-close-b",
-      "type": "choice",
-      "chapter": "chapter1",
-      "text": "離開前，想找誰？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "choices": [
-        {
-          "label": "問怡君的下班安排。",
-          "next": "v2-c1-evening-035",
-          "add": {
-            "affection_yijun": 1
-          },
-          "set": {
-            "lastClose": "yijun"
-          }
-        },
-        {
-          "label": "等映禾收好桌面。",
-          "next": "v2-c1-evening-041",
-          "add": {
-            "affection_yinghe": 1
-          },
-          "set": {
-            "lastClose": "yinghe"
-          }
-        },
-        {
-          "label": "和書衡一起走到門口。",
-          "next": "v2-c1-evening-046",
-          "add": {
-            "affection_shuheng": 1
-          },
-          "set": {
-            "lastClose": "shuheng"
-          }
-        },
-        {
-          "label": "陪知遠慢慢走一段。",
-          "next": "v2-c1-evening-051",
-          "add": {
-            "affection_zhiyuan": 1
-          },
-          "set": {
-            "lastClose": "zhiyuan"
-          }
-        }
-      ]
-    },
-    "v2-c1-evening-035": {
-      "id": "v2-c1-evening-035",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "本來想先打兩通電話。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
+      "chapter": "act1",
+      "text": "好。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c1-evening-036"
-    },
-    "v2-c1-evening-036": {
-      "id": "v2-c1-evening-036",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我是問，下班以後。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c1-evening-037"
-    },
-    "v2-c1-evening-037": {
-      "id": "v2-c1-evening-037",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "她把手機轉了一圈，好像這個問題需要想得比工作更久。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "yijun",
-      "next": "v2-c1-evening-038"
-    },
-    "v2-c1-evening-038": {
-      "id": "v2-c1-evening-038",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "想買晚餐，不是一邊走一邊吃的那種。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c1-evening-039"
-    },
-    "v2-c1-evening-039": {
-      "id": "v2-c1-evening-039",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "那今天記得吃完再回訊息，妳的晚餐也很重要。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c1-evening-040"
-    },
-    "v2-c1-evening-040": {
-      "id": "v2-c1-evening-040",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "好。我會記得。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c1-evening-056"
-    },
-    "v2-c1-evening-041": {
-      "id": "v2-c1-evening-041",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "你可以先走，不用等我。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "許映禾",
       "character": "yinghe",
-      "next": "v2-c1-evening-042"
+      "next": "v3-a-act1-topic8"
     },
-    "v2-c1-evening-042": {
-      "id": "v2-c1-evening-042",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我只是想跟妳說聲謝謝，今天問了妳好多事。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c1-evening-043"
-    },
-    "v2-c1-evening-043": {
-      "id": "v2-c1-evening-043",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "她停下手邊的動作，轉過身看我。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "yinghe",
-      "next": "v2-c1-evening-044"
-    },
-    "v2-c1-evening-044": {
-      "id": "v2-c1-evening-044",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "不會。明天有問題再問，路上小心。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c1-evening-045"
-    },
-    "v2-c1-evening-045": {
-      "id": "v2-c1-evening-045",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "門快關上時，她又提醒我帶傘。那把傘其實就在我手上。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "yinghe",
-      "next": "v2-c1-evening-056"
-    },
-    "v2-c1-evening-046": {
-      "id": "v2-c1-evening-046",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "範例明天再看也來得及。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-evening-047"
-    },
-    "v2-c1-evening-047": {
-      "id": "v2-c1-evening-047",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我沒有打算問工作。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c1-evening-048"
-    },
-    "v2-c1-evening-048": {
-      "id": "v2-c1-evening-048",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他原本停在文件夾上的手鬆開了。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "shuheng",
-      "next": "v2-c1-evening-049"
-    },
-    "v2-c1-evening-049": {
-      "id": "v2-c1-evening-049",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "那你平常走哪條路回去？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c1-evening-050"
-    },
-    "v2-c1-evening-050": {
-      "id": "v2-c1-evening-050",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "這次換他問，我也不用先想出正確答案。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "shuheng",
-      "next": "v2-c1-evening-056"
-    },
-    "v2-c1-evening-051": {
-      "id": "v2-c1-evening-051",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "我看起來很像還會繼續接電話？",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-052"
-    },
-    "v2-c1-evening-052": {
-      "id": "v2-c1-evening-052",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "你一直把手機握得很緊。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-053"
-    },
-    "v2-c1-evening-053": {
-      "id": "v2-c1-evening-053",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他低頭，把手機放回外套口袋。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-054"
-    },
-    "v2-c1-evening-054": {
-      "id": "v2-c1-evening-054",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "好，走到車站再看。今天的雨好像也快停了。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-055"
-    },
-    "v2-c1-evening-055": {
-      "id": "v2-c1-evening-055",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "他在門邊等我拿好傘，才和我一起下樓。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c1-evening-056"
-    },
-    "v2-c1-evening-056": {
-      "id": "v2-c1-evening-056",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "第一週就這樣過去了。還有不少工作不熟悉，但想到明天會再見到大家，心裡踏實了些。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "next": "v2-c1-evening-057"
-    },
-    "v2-c1-evening-057": {
-      "id": "v2-c1-evening-057",
-      "type": "line",
-      "chapter": "chapter1",
-      "text": "父親的手錶還慢三分鐘。我今天第一次沒有一直看它。",
-      "background": "evening",
-      "location": "晴川保經 · 第一週傍晚",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "next": "v2-c2-start"
-    },
-    "v2-c2-start": {
-      "id": "v2-c2-start",
+    "v3-a-act1-topic8": {
+      "id": "v3-a-act1-topic8",
       "type": "scene",
-      "chapter": "chapter2",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "next": "v2-c2-start-001"
+      "chapter": "act1",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic8-001"
     },
-    "v2-c2-start-001": {
-      "id": "v2-c2-start-001",
+    "v3-a-act1-topic8-001": {
+      "id": "v3-a-act1-topic8-001",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "第二週，怡君帶著一份預約資料來找我。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "next": "v2-c2-start-002"
+      "chapter": "act1",
+      "text": "映禾切到最後一張示意圖。訊息寫著「案件即將逾期，請立即登入確認」。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act1-topic8-002"
     },
-    "v2-c2-start-002": {
-      "id": "v2-c2-start-002",
+    "v3-a-act1-topic8-002": {
+      "id": "v3-a-act1-topic8-002",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "下午有位客戶要來，你跟我一起接待，好嗎？先陪我看一下資料。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
+      "chapter": "act1",
+      "text": "這句會讓我很想先打開。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-start-003"
+      "next": "v3-a-act1-topic8-003"
     },
-    "v2-c2-start-003": {
-      "id": "v2-c2-start-003",
+    "v3-a-act1-topic8-003": {
+      "id": "v3-a-act1-topic8-003",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "預約表上寫著陳榮昌，職業欄還留著董事長三個字。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "character": "yijun",
-      "next": "v2-c2-start-004"
-    },
-    "v2-c2-start-004": {
-      "id": "v2-c2-start-004",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "是這間公司的董事長？",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c2-start-005"
-    },
-    "v2-c2-start-005": {
-      "id": "v2-c2-start-005",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "以前是。他已經退休了，這次來整理自己的保單和理賠資料。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-start-006"
-    },
-    "v2-c2-start-006": {
-      "id": "v2-c2-start-006",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他以前在大陸設廠，常常兩邊跑。現在回臺灣休養，女兒也會幫他安排事情。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-start-007"
-    },
-    "v2-c2-start-007": {
-      "id": "v2-c2-start-007",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "會談室留好了。先聽他最在意什麼，不用急著把每一件事都問完。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "周明達",
-      "character": "mingda",
-      "next": "v2-c2-start-008"
-    },
-    "v2-c2-start-008": {
-      "id": "v2-c2-start-008",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我翻了翻預約表。除了文件清單，怡君還記著陳先生不喝太燙的水。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "mingda",
-      "next": "v2-c2-start-009"
-    },
-    "v2-c2-start-009": {
-      "id": "v2-c2-start-009",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "映禾拿著收件表過來，陪我確認下午會用到的欄位。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "character": "mingda",
-      "next": "v2-c2-start-010"
-    },
-    "v2-c2-start-010": {
-      "id": "v2-c2-start-010",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "用途說明在這裡。診斷資料另外有收件欄，別跟一般附件混在一起。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
+      "chapter": "act1",
+      "text": "因為怕客戶來不及？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
       "character": "yinghe",
+      "next": "v3-a-act1-topic8-004"
+    },
+    "v3-a-act1-topic8-004": {
+      "id": "v3-a-act1-topic8-004",
+      "type": "line",
+      "chapter": "act1",
+      "text": "嗯。客戶如果問我處理好了沒，我不想回答還沒看。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-005"
+    },
+    "v3-a-act1-topic8-005": {
+      "id": "v3-a-act1-topic8-005",
+      "type": "line",
+      "chapter": "act1",
+      "text": "電子郵件或 LINE 裡的不明連結，先查證再決定是否開啟，這個做法清楚嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "interactions": [
         {
-          "label": "用途說明",
-          "next": "v2-c2-start-011",
-          "completedFlag": "learned_D02"
-        },
-        {
-          "label": "診斷資料",
-          "next": "v2-c2-start-015",
-          "completedFlag": "learned_D01"
-        }
-      ],
-      "next": "v2-c2-start-019"
-    },
-    "v2-c2-start-011": {
-      "id": "v2-c2-start-011",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "這一段要跟客戶說明到什麼程度？",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-start-012"
-    },
-    "v2-c2-start-012": {
-      "id": "v2-c2-start-012",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "誰收資料、為了什麼、需要哪些內容，以及不提供會有什麼影響，都要說清楚。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-start-013"
-    },
-    "v2-c2-start-013": {
-      "id": "v2-c2-start-013",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "利用期間、地區、對象、方式，還有當事人權利與聯絡方式，也要依規範告知。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-start-014"
-    },
-    "v2-c2-start-014": {
-      "id": "v2-c2-start-014",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "公司核准的文件會完整列出。告知與使用資料的適法依據，都要確認，不能只拿個勾選。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_D02": true
-      },
-      "next": "v2-c2-start-010"
-    },
-    "v2-c2-start-015": {
-      "id": "v2-c2-start-015",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "它和其他證件，有需要特別注意的地方嗎？",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-start-016"
-    },
-    "v2-c2-start-016": {
-      "id": "v2-c2-start-016",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "醫療資料有特別的保護要求，不能因為是在替客戶辦事，就隨意提供。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-start-017"
-    },
-    "v2-c2-start-017": {
-      "id": "v2-c2-start-017",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "病歷、醫療、基因、性生活、健康檢查及犯罪前科，是個資法特別列舉的資料。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-start-018"
-    },
-    "v2-c2-start-018": {
-      "id": "v2-c2-start-018",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "身分證號和帳戶也需要保護，但不是所有重要資料都屬於同一類。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_D01": true
-      },
-      "next": "v2-c2-start-010"
-    },
-    "v2-c2-start-019": {
-      "id": "v2-c2-start-019",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "再對一下這次需要的部分。客戶帶來的文件，先分清楚哪些要收。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "這次需要的部分",
-          "next": "v2-c2-start-020",
-          "completedFlag": "learned_D04"
-        }
-      ],
-      "next": "v2-c2-start-023"
-    },
-    "v2-c2-start-020": {
-      "id": "v2-c2-start-020",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "如果都帶來了，多留一份以後會不會比較方便？",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-start-021"
-    },
-    "v2-c2-start-021": {
-      "id": "v2-c2-start-021",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先看這次用途需要什麼。用不到的，不要只是為了方便就全部保存。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-start-022"
-    },
-    "v2-c2-start-022": {
-      "id": "v2-c2-start-022",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "多一份資料，就多一份保存或誤傳的風險。以後改作其他用途，也要重新確認依據。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_D04": true
-      },
-      "next": "v2-c2-start-019"
-    },
-    "v2-c2-start-023": {
-      "id": "v2-c2-start-023",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "品安會幫她爸爸找指定的文件、排聯絡時間，我先把電話留在聯絡表上。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-start-024"
-    },
-    "v2-c2-start-024": {
-      "id": "v2-c2-start-024",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好，代為整理的部分也記在這裡。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "代為整理",
-          "next": "v2-c2-start-025",
-          "completedFlag": "learned_D03"
-        }
-      ],
-      "next": "v2-c2-start-029"
-    },
-    "v2-c2-start-025": {
-      "id": "v2-c2-start-025",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "家屬願意幫忙，就可以把整份資料交給她嗎？",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-start-026"
-    },
-    "v2-c2-start-026": {
-      "id": "v2-c2-start-026",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先確認資料是誰的、對方有什麼代理或授權關係，再看這次能協助到哪裡。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-start-027"
-    },
-    "v2-c2-start-027": {
-      "id": "v2-c2-start-027",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "親屬關係、熟悉病情或手上有文件，都不能單獨當成取得所有資料的依據。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-start-028"
-    },
-    "v2-c2-start-028": {
-      "id": "v2-c2-start-028",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "例如只同意女兒安排時間，就不能直接推成連全部醫療資料也能交給她。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_D03": true
-      },
-      "next": "v2-c2-start-024"
-    },
-    "v2-c2-start-029": {
-      "id": "v2-c2-start-029",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我在聯絡表旁寫下要確認的事項，把下午會用的表單依序放好。",
-      "background": "office",
-      "location": "晴川保經 · 到職第二週上午",
-      "character": "yinghe",
-      "next": "v2-c2-client"
-    },
-    "v2-c2-client": {
-      "id": "v2-c2-client",
-      "type": "scene",
-      "chapter": "chapter2",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "next": "v2-c2-client-001"
-    },
-    "v2-c2-client-001": {
-      "id": "v2-c2-client-001",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "下午，怡君帶著一位頭髮灰白的先生走進會談室。我起身替他拉開椅子。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "next": "v2-c2-client-002"
-    },
-    "v2-c2-client-002": {
-      "id": "v2-c2-client-002",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "陳榮昌。剛才看的資料上寫著，他的公司在臺灣和中國大陸都有營運據點。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "next": "v2-c2-client-003"
-    },
-    "v2-c2-client-003": {
-      "id": "v2-c2-client-003",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "本人比我想像中親切，進門後先問我們有沒有吃過午餐。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "next": "v2-c2-client-004"
-    },
-    "v2-c2-client-004": {
-      "id": "v2-c2-client-004",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "小陳說今天會有新同事一起。林先生，麻煩你了。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-client-005"
-    },
-    "v2-c2-client-005": {
-      "id": "v2-c2-client-005",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "叫我以澄就好。您先坐，要不要喝點水？",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "林以澄",
-      "character": "rongchang",
-      "next": "v2-c2-client-006"
-    },
-    "v2-c2-client-006": {
-      "id": "v2-c2-client-006",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好，謝謝。也不用一直叫我董事長，我現在只是偶爾幫家裡看看事情。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-client-007"
-    },
-    "v2-c2-client-007": {
-      "id": "v2-c2-client-007",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他把皮革文件夾放到桌上，抽出一張自己寫的清單。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "rongchang",
-      "next": "v2-c2-client-008"
-    },
-    "v2-c2-client-008": {
-      "id": "v2-c2-client-008",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "醫生說之後按時追蹤就好。我想先知道這次申請還缺什麼，才不用一直找文件。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-client-009"
-    },
-    "v2-c2-client-009": {
-      "id": "v2-c2-client-009",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好，我們照您的問題一項一項看。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-client-010"
-    },
-    "v2-c2-client-010": {
-      "id": "v2-c2-client-010",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我把收件表轉向他，先確認要處理的申請，再依表單說明並整理文件。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "yijun",
-      "next": "v2-c2-client-011"
-    },
-    "v2-c2-client-011": {
-      "id": "v2-c2-client-011",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "這張診斷證明，先放你們這裡嗎？",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-client-012"
-    },
-    "v2-c2-client-012": {
-      "id": "v2-c2-client-012",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先讓我們確認一下。今天會收的文件，我們等一下列給您。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-client-013"
-    },
-    "v2-c2-client-013": {
-      "id": "v2-c2-client-013",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他點點頭，將其他資料先留在自己的文件夾裡。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "yijun",
-      "next": "v2-c2-family"
-    },
-    "v2-c2-family": {
-      "id": "v2-c2-family",
-      "type": "scene",
-      "chapter": "chapter2",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "next": "v2-c2-family-001"
-    },
-    "v2-c2-family-001": {
-      "id": "v2-c2-family-001",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "品安有空時會幫我找文件，不過病情的部分，我想找個時間自己跟她說。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-family-002"
-    },
-    "v2-c2-family-002": {
-      "id": "v2-c2-family-002",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好，聯絡安排我先記下來。如果還需要其他資料，再跟您確認。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "林以澄",
-      "character": "rongchang",
-      "next": "v2-c2-family-003"
-    },
-    "v2-c2-family-003": {
-      "id": "v2-c2-family-003",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我把品安協助的事項寫好，讓陳先生看過。他拿起筆，在旁邊補上方便聯絡的時間。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "rongchang",
-      "next": "v2-c2-family-004"
-    },
-    "v2-c2-family-004": {
-      "id": "v2-c2-family-004",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "以前大陸公司的行政窗口也常替我收東西。你們忙的話，我可以找他們幫忙。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-family-005"
-    },
-    "v2-c2-family-005": {
-      "id": "v2-c2-family-005",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "您先別多跑，我們把清單整理好，再告訴您接下來怎麼做。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-family-006"
-    },
-    "v2-c2-family-006": {
-      "id": "v2-c2-family-006",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我只是怕你們為了我，又多了不少事情。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-family-007"
-    },
-    "v2-c2-family-007": {
-      "id": "v2-c2-family-007",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "怡君打開行事曆，確認了下一次聯絡的日期。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "rongchang",
-      "next": "v2-c2-family-008"
-    },
-    "v2-c2-family-008": {
-      "id": "v2-c2-family-008",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "不會，這本來就是我們要幫您處理的。現在先把您最擔心的問完。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-family-009"
-    },
-    "v2-c2-family-009": {
-      "id": "v2-c2-family-009",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "送陳先生離開時，我將收件明細和他的文件夾一起遞給他。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "yijun",
-      "next": "v2-c2-family-010"
-    },
-    "v2-c2-family-010": {
-      "id": "v2-c2-family-010",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "那就麻煩你們了。有進度再告訴我，不用讓我一直猜。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳榮昌",
-      "character": "rongchang",
-      "next": "v2-c2-family-011"
-    },
-    "v2-c2-family-011": {
-      "id": "v2-c2-family-011",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "回到會談室，映禾過來收確認好的表單，問起今天的聯絡安排。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "rongchang",
-      "next": "v2-c2-family-012"
-    },
-    "v2-c2-family-012": {
-      "id": "v2-c2-family-012",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "陳先生還提到以前認識的窗口，說我們忙的話可以找他們幫忙。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "interactions": [
-        {
-          "label": "以前認識",
-          "next": "v2-c2-family-013",
-          "completedFlag": "learned_B01"
-        }
-      ],
-      "next": "v2-c2-family-017"
-    },
-    "v2-c2-family-013": {
-      "id": "v2-c2-family-013",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "是熟人介紹的要求，也需要特別留意嗎？",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c2-family-014"
-    },
-    "v2-c2-family-014": {
-      "id": "v2-c2-family-014",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "認識很久，有時更不好意思拒絕。對方一急，就容易想著先做再說。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-family-015"
-    },
-    "v2-c2-family-015": {
-      "id": "v2-c2-family-015",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "熟悉、權威、急迫或熱心，都可能讓人省略確認。還是要核對身分、要求和授權。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-family-016"
-    },
-    "v2-c2-family-016": {
-      "id": "v2-c2-family-016",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "風險不只在提供資料，也可能是被要求修改內容、付款或停用保護措施。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_B01": true
-      },
-      "next": "v2-c2-family-012"
-    },
-    "v2-c2-family-017": {
-      "id": "v2-c2-family-017",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "映禾拿著表單回辦公區。怡君坐回椅子上，重新看了一遍缺件清單。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "character": "yijun",
-      "next": "v2-c2-family-018"
-    },
-    "v2-c2-family-018": {
-      "id": "v2-c2-family-018",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他一直替我們想，反而讓我更想早點把事情做好。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-family-019"
-    },
-    "v2-c2-family-019": {
-      "id": "v2-c2-family-019",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我先把今天確認的整理起來。剩下的，我們再看怎麼分？",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c2-family-020"
-    },
-    "v2-c2-family-020": {
-      "id": "v2-c2-family-020",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好，你先做這部分，其他的我來。我比較熟，會快一點。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-family-021"
-    },
-    "v2-c2-family-021": {
-      "id": "v2-c2-family-021",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她說得很自然。我看著她已經寫滿的行事曆，有點擔心她又把事情全接過去了。",
-      "background": "meeting",
-      "location": "晴川保經 · 客戶會談室",
-      "speaker": "林以澄",
-      "role": "內心獨白",
-      "character": "yijun",
-      "next": "v2-c2-arcade"
-    },
-    "v2-c2-arcade": {
-      "id": "v2-c2-arcade",
-      "type": "scene",
-      "chapter": "chapter2",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "next": "v2-c2-arcade-001"
-    },
-    "v2-c2-arcade-001": {
-      "id": "v2-c2-arcade-001",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "稍晚，我和怡君到附近的文具行取公司訂的資料夾。走到半路，雨又下了起來。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "next": "v2-c2-arcade-002"
-    },
-    "v2-c2-arcade-002": {
-      "id": "v2-c2-arcade-002",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "知遠正好從附近的合作單位出來，看見我們，便走到騎樓下打招呼。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "next": "v2-c2-arcade-003"
-    },
-    "v2-c2-arcade-003": {
-      "id": "v2-c2-arcade-003",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "往裡面站一點，這邊會淋到。你們也要回晴川？",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-004"
-    },
-    "v2-c2-arcade-004": {
-      "id": "v2-c2-arcade-004",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "對，拿完資料夾就回去。你今天還有會議？",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-arcade-005"
-    },
-    "v2-c2-arcade-005": {
-      "id": "v2-c2-arcade-005",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "沒有了。不過手機快沒電，還得回去補幾封信。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-006"
-    },
-    "v2-c2-arcade-006": {
-      "id": "v2-c2-arcade-006",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "怡君進店裡確認訂單，我和知遠留在騎樓下，聊起下次到公司的時間。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-007"
-    },
-    "v2-c2-arcade-007": {
-      "id": "v2-c2-arcade-007",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我拿出手機看行事曆，畫面跳出附近熱點的通知。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-008"
-    },
-    "v2-c2-arcade-008": {
-      "id": "v2-c2-arcade-008",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "外面的網路先別急著連。我也打算回去再寄信。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "interactions": [
-        {
-          "label": "外面的網路",
-          "next": "v2-c2-arcade-009",
-          "completedFlag": "learned_F02"
-        }
-      ],
-      "next": "v2-c2-arcade-014"
-    },
-    "v2-c2-arcade-009": {
-      "id": "v2-c2-arcade-009",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "同樣是免費熱點，有什麼需要留意？",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-010"
-    },
-    "v2-c2-arcade-010": {
-      "id": "v2-c2-arcade-010",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先確認來源，名稱很像也可能不是同一個。依公司規範使用裝置與核准連線。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-011"
-    },
-    "v2-c2-arcade-011": {
-      "id": "v2-c2-arcade-011",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "登入頁若要公司密碼、安裝程式或憑證，先停下確認，不要為了連線就照做。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-012"
-    },
-    "v2-c2-arcade-012": {
-      "id": "v2-c2-arcade-012",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "必要時改用行動網路或延後敏感操作。VPN 也不能代替網站查證與裝置安全。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-013"
-    },
-    "v2-c2-arcade-013": {
-      "id": "v2-c2-arcade-013",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "連上公用網路不代表所有 HTTPS 內容一定被讀取，仍要看實際保護與環境。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "set": {
-        "learned_F02": true
-      },
-      "next": "v2-c2-arcade-008"
-    },
-    "v2-c2-arcade-014": {
-      "id": "v2-c2-arcade-014",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "如果網址是加密的，我就只需要看網路來源？",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "interactions": [
-        {
-          "label": "網址是加密的",
-          "next": "v2-c2-arcade-015",
-          "completedFlag": "learned_F01"
-        }
-      ],
-      "next": "v2-c2-arcade-017"
-    },
-    "v2-c2-arcade-015": {
-      "id": "v2-c2-arcade-015",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "還要確認網站身分。HTTPS 保護傳輸，不保證接收資料的網站可信。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-016"
-    },
-    "v2-c2-arcade-016": {
-      "id": "v2-c2-arcade-016",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "詐騙網站也能有加密。碰到憑證警告，不要自行略過。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "set": {
-        "learned_F01": true
-      },
-      "next": "v2-c2-arcade-014"
-    },
-    "v2-c2-arcade-017": {
-      "id": "v2-c2-arcade-017",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "旁邊有人，案件內容等回公司再談，我們先對時間就好。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "interactions": [
-        {
-          "label": "旁邊有人",
-          "next": "v2-c2-arcade-018",
-          "completedFlag": "learned_F03"
-        }
-      ],
-      "next": "v2-c2-arcade-021"
-    },
-    "v2-c2-arcade-018": {
-      "id": "v2-c2-arcade-018",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "不報姓名，只說病情也要小心？",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-019"
-    },
-    "v2-c2-arcade-019": {
-      "id": "v2-c2-arcade-019",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "內容組合起來仍可能辨識對象。公開場所避免談完整個資，紙本與螢幕也收好。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-020"
-    },
-    "v2-c2-arcade-020": {
-      "id": "v2-c2-arcade-020",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "離席鎖定裝置，選適當地方再處理。加密不能處理旁邊看見或聽見的內容。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "set": {
-        "learned_F03": true
-      },
-      "next": "v2-c2-arcade-017"
-    },
-    "v2-c2-arcade-021": {
-      "id": "v2-c2-arcade-021",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他把手機收起，抬頭看著雨棚邊緣。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-022"
-    },
-    "v2-c2-arcade-022": {
-      "id": "v2-c2-arcade-022",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "這次沒有拍照？",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-023"
-    },
-    "v2-c2-arcade-023": {
-      "id": "v2-c2-arcade-023",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "手機快沒電了。今天先用眼睛看吧。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-024"
-    },
-    "v2-c2-arcade-024": {
-      "id": "v2-c2-arcade-024",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他抬頭看著雨棚外的天空，我也跟著看了一會兒。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "character": "zhiyuan",
-      "next": "v2-c2-arcade-025"
-    },
-    "v2-c2-arcade-025": {
-      "id": "v2-c2-arcade-025",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "怡君還沒出來，我們誰也沒有急著拿手機找別的事情做。",
-      "background": "arcade",
-      "location": "街邊騎樓 · 午後",
-      "character": "zhiyuan",
-      "next": "v2-c2-documents"
-    },
-    "v2-c2-documents": {
-      "id": "v2-c2-documents",
-      "type": "scene",
-      "chapter": "chapter2",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "next": "v2-c2-documents-001"
-    },
-    "v2-c2-documents-001": {
-      "id": "v2-c2-documents-001",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "回到公司，我將收件清單拿到書衡桌邊。他挪開旁邊的椅子，讓我坐下。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "next": "v2-c2-documents-002"
-    },
-    "v2-c2-documents-002": {
-      "id": "v2-c2-documents-002",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先看你今天記的這幾項。我們一項一項對，不用急。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-documents-003"
-    },
-    "v2-c2-documents-003": {
-      "id": "v2-c2-documents-003",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我怕問太多，反而像沒有聽懂。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c2-documents-004"
-    },
-    "v2-c2-documents-004": {
-      "id": "v2-c2-documents-004",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "不問，我才不知道你卡在哪裡。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-documents-005"
-    },
-    "v2-c2-documents-005": {
-      "id": "v2-c2-documents-005",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他讓我先說明今天確認到哪裡，再一起核對文件和清單。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "shuheng",
-      "next": "v2-c2-documents-006"
-    },
-    "v2-c2-documents-006": {
-      "id": "v2-c2-documents-006",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "映禾聽見我們在確認後續聯絡，走過來開啟公司的分享工具。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "shuheng",
-      "next": "v2-c2-documents-007"
-    },
-    "v2-c2-documents-007": {
-      "id": "v2-c2-documents-007",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "如果要提供檔案，從這裡設定指定收件人、權限和期限。送出前再確認一次。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "指定收件人",
-          "next": "v2-c2-documents-008",
-          "completedFlag": "learned_E02"
-        }
-      ],
-      "next": "v2-c2-documents-013"
-    },
-    "v2-c2-documents-008": {
-      "id": "v2-c2-documents-008",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "只把連結交給某個人，和指定收件人有差嗎？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-documents-009"
-    },
-    "v2-c2-documents-009": {
-      "id": "v2-c2-documents-009",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "有。任何持有連結者都能開啟，連結被轉傳時就可能擴大對象。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-documents-010"
-    },
-    "v2-c2-documents-010": {
-      "id": "v2-c2-documents-010",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先確認必要檔案與收件人，再選最低必要的檢視或編輯權限，以及有效期間。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-documents-011"
-    },
-    "v2-c2-documents-011": {
-      "id": "v2-c2-documents-011",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "連結難猜不是權限控制。禁止下載也不能保證無法拍照或另行留存。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-documents-012"
-    },
-    "v2-c2-documents-012": {
-      "id": "v2-c2-documents-012",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "用的是核准工具，也不代表每一種分享設定都適當。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_E02": true
-      },
-      "next": "v2-c2-documents-007"
-    },
-    "v2-c2-documents-013": {
-      "id": "v2-c2-documents-013",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "品安之後如果換一個帳號來找我呢？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "換一個帳號",
-          "next": "v2-c2-documents-014",
-          "completedFlag": "learned_D03"
-        }
-      ],
-      "next": "v2-c2-documents-016"
-    },
-    "v2-c2-documents-014": {
-      "id": "v2-c2-documents-014",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先用既有管道核對身分，再看陳先生授權的範圍，不因為名字與頭貼相同就交付。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-documents-015"
-    },
-    "v2-c2-documents-015": {
-      "id": "v2-c2-documents-015",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "就算真的是女兒，也仍要分清她能協助什麼。必要時回到資料當事人確認。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_D03": true
-      },
-      "next": "v2-c2-documents-013"
-    },
-    "v2-c2-documents-016": {
-      "id": "v2-c2-documents-016",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "一封合作服務的例行通知出現在信箱。這次內容只是提醒正式平台的維護時間。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "yinghe",
-      "next": "v2-c2-documents-017"
-    },
-    "v2-c2-documents-017": {
-      "id": "v2-c2-documents-017",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "這封通知先看它要求你做什麼，不急著點信裡的入口。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "這封通知",
-          "next": "v2-c2-documents-018",
+          "label": "不明連結",
+          "next": "v3-a-act1-topic8-006",
           "completedFlag": "learned_B02"
         }
       ],
-      "next": "v2-c2-documents-022"
+      "next": "v3-a-act1-topic8-015"
     },
-    "v2-c2-documents-018": {
-      "id": "v2-c2-documents-018",
+    "v3-a-act1-topic8-006": {
+      "id": "v3-a-act1-topic8-006",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "沒有錯字、標誌也相同，仍不能直接照做？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-documents-019"
+      "chapter": "act1",
+      "text": "連點開確認內容也不行？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-007"
     },
-    "v2-c2-documents-019": {
-      "id": "v2-c2-documents-019",
+    "v3-a-act1-topic8-007": {
+      "id": "v3-a-act1-topic8-007",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "外觀與文句都能複製。看寄件來源、連結目的地與要求事項，再從既有入口確認。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
+      "chapter": "act1",
+      "text": "不要靠打開來試真假。釣魚網站會模仿熟悉服務，誘使你輸入帳密、個資，或下載檔案、安裝程式。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-documents-020"
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-008"
     },
-    "v2-c2-documents-020": {
-      "id": "v2-c2-documents-020",
+    "v3-a-act1-topic8-008": {
+      "id": "v3-a-act1-topic8-008",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "簡訊、通訊軟體與電子簽署通知也可能釣魚。不要只靠格式像不像判斷。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
+      "chapter": "act1",
+      "text": "單純開啟網頁，不等於完整個資一定外洩；但網站可能取得連線資訊，也可能透過惡意內容或漏洞造成風險。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-documents-021"
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-009"
     },
-    "v2-c2-documents-021": {
-      "id": "v2-c2-documents-021",
+    "v3-a-act1-topic8-009": {
+      "id": "v3-a-act1-topic8-009",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "手機要有能查看完整網址的方式；急迫或停權威脅，更需要先確認。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
+      "chapter": "act1",
+      "text": "那只要不輸入資料，就一定沒事嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-010"
+    },
+    "v3-a-act1-topic8-010": {
+      "id": "v3-a-act1-topic8-010",
+      "type": "line",
+      "chapter": "act1",
+      "text": "不能這樣保證。開啟連結、輸入資料、下載、安裝與授權，是不同操作，後續處理也要看你實際做了哪些事。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
       "speaker": "許映禾",
-      "character": "yinghe",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-011"
+    },
+    "v3-a-act1-topic8-011": {
+      "id": "v3-a-act1-topic8-011",
+      "type": "line",
+      "chapter": "act1",
+      "text": "先看寄件地址、要求內容和連結實際指向的網址。手機可依工具提供的方式查看網址，不要直接開啟來確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-012"
+    },
+    "v3-a-act1-topic8-012": {
+      "id": "v3-a-act1-topic8-012",
+      "type": "line",
+      "chapter": "act1",
+      "text": "顯示名稱、公司標誌、熟人帳號或流暢文字，都不能單獨證明可信。網址有 HTTPS，也只代表傳輸受到保護。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-013"
+    },
+    "v3-a-act1-topic8-013": {
+      "id": "v3-a-act1-topic8-013",
+      "type": "line",
+      "chapter": "act1",
+      "text": "需要處理案件時，改從既有書籤或已確認的官方入口進入，再用原有窗口查證，不沿用可疑訊息提供的聯絡資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
+      "next": "v3-a-act1-topic8-014"
+    },
+    "v3-a-act1-topic8-014": {
+      "id": "v3-a-act1-topic8-014",
+      "type": "line",
+      "chapter": "act1",
+      "text": "如果已經點開，就停止後續操作，依公司流程回報。輸入過什麼、是否下載或安裝，都要說明，保留原始訊息。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yingheExplain",
       "set": {
         "learned_B02": true
       },
-      "next": "v2-c2-documents-017"
+      "next": "v3-a-act1-topic8-005"
     },
-    "v2-c2-documents-022": {
-      "id": "v2-c2-documents-022",
+    "v3-a-act1-topic8-015": {
+      "id": "v3-a-act1-topic8-015",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "完整合作摘要，你這週會開始整理嗎？",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-documents-023"
+      "chapter": "act1",
+      "text": "映禾把筆電轉回自己面前，關閉教學範例。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-016"
     },
-    "v2-c2-documents-023": {
-      "id": "v2-c2-documents-023",
+    "v3-a-act1-topic8-016": {
+      "id": "v3-a-act1-topic8-016",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "明達說第三週交辦，現在先熟悉案件欄位。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c2-documents-024"
+      "chapter": "act1",
+      "text": "結束了？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-017"
     },
-    "v2-c2-documents-024": {
-      "id": "v2-c2-documents-024",
+    "v3-a-act1-topic8-017": {
+      "id": "v3-a-act1-topic8-017",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "到時把主表和內部附件分好。不同對象拿到的版本，可能不一樣。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-documents-025"
+      "chapter": "act1",
+      "text": "今天的說明到這裡。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-018"
     },
-    "v2-c2-documents-025": {
-      "id": "v2-c2-documents-025",
+    "v3-a-act1-topic8-018": {
+      "id": "v3-a-act1-topic8-018",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "他沒有要求我現在提供任何東西，只把完成時間記在自己的本子上。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "shuheng",
-      "next": "v2-c2-documents-026"
+      "chapter": "act1",
+      "text": "我原本以為會聽到很多「不要」。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-019"
     },
-    "v2-c2-documents-026": {
-      "id": "v2-c2-documents-026",
+    "v3-a-act1-topic8-019": {
+      "id": "v3-a-act1-topic8-019",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "我想起他第一天的提醒，覺得這個人確實很少漏掉交接細節。",
-      "background": "office",
-      "location": "晴川保經 · 下午",
-      "character": "shuheng",
-      "next": "v2-c2-summary"
+      "chapter": "act1",
+      "text": "現在呢？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-020"
     },
-    "v2-c2-summary": {
-      "id": "v2-c2-summary",
+    "v3-a-act1-topic8-020": {
+      "id": "v3-a-act1-topic8-020",
+      "type": "line",
+      "chapter": "act1",
+      "text": "還是有不少。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-021"
+    },
+    "v3-a-act1-topic8-021": {
+      "id": "v3-a-act1-topic8-021",
+      "type": "line",
+      "chapter": "act1",
+      "text": "映禾看著我。我忍不住笑了一下。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-022"
+    },
+    "v3-a-act1-topic8-022": {
+      "id": "v3-a-act1-topic8-022",
+      "type": "line",
+      "chapter": "act1",
+      "text": "不過有地方可以問，感覺差很多。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-023"
+    },
+    "v3-a-act1-topic8-023": {
+      "id": "v3-a-act1-topic8-023",
+      "type": "line",
+      "chapter": "act1",
+      "text": "流程表可以帶走。遇到問題，妳也知道在哪裡找我。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-024"
+    },
+    "v3-a-act1-topic8-024": {
+      "id": "v3-a-act1-topic8-024",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我把流程表夾進筆記本，沒有折起來塞進口袋。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-025"
+    },
+    "v3-a-act1-topic8-025": {
+      "id": "v3-a-act1-topic8-025",
+      "type": "line",
+      "chapter": "act1",
+      "text": "妳中午吃什麼？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-026"
+    },
+    "v3-a-act1-topic8-026": {
+      "id": "v3-a-act1-topic8-026",
+      "type": "line",
+      "chapter": "act1",
+      "text": "還沒決定。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-027"
+    },
+    "v3-a-act1-topic8-027": {
+      "id": "v3-a-act1-topic8-027",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那我——",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-028"
+    },
+    "v3-a-act1-topic8-028": {
+      "id": "v3-a-act1-topic8-028",
+      "type": "line",
+      "chapter": "act1",
+      "text": "映禾抬起頭。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-029"
+    },
+    "v3-a-act1-topic8-029": {
+      "id": "v3-a-act1-topic8-029",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我先問妳想吃什麼。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-030"
+    },
+    "v3-a-act1-topic8-030": {
+      "id": "v3-a-act1-topic8-030",
+      "type": "line",
+      "chapter": "act1",
+      "text": "飯。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-031"
+    },
+    "v3-a-act1-topic8-031": {
+      "id": "v3-a-act1-topic8-031",
+      "type": "line",
+      "chapter": "act1",
+      "text": "這個範圍有點大。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-032"
+    },
+    "v3-a-act1-topic8-032": {
+      "id": "v3-a-act1-topic8-032",
+      "type": "line",
+      "chapter": "act1",
+      "text": "那我們可以再確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act1-topic8-033"
+    },
+    "v3-a-act1-topic8-033": {
+      "id": "v3-a-act1-topic8-033",
+      "type": "line",
+      "chapter": "act1",
+      "text": "我收好筆，和她一起離開會議室。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "yinghe",
+      "next": "v3-a-act2-start"
+    },
+    "v3-a-act2-start": {
+      "id": "v3-a-act2-start",
       "type": "scene",
-      "chapter": "chapter2",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-c2-summary-001"
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-start-001"
     },
-    "v2-c2-summary-001": {
-      "id": "v2-c2-summary-001",
+    "v3-a-act2-start-001": {
+      "id": "v3-a-act2-start-001",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "週四傍晚，我把陳先生的會面紀錄整理成摘要，請書衡幫忙看有沒有遺漏。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-c2-summary-002"
+      "chapter": "act2",
+      "text": "隔天上午，我剛在自己的座位坐下，工作電話就響了。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-start-002"
     },
-    "v2-c2-summary-002": {
-      "id": "v2-c2-summary-002",
+    "v3-a-act2-start-002": {
+      "id": "v3-a-act2-start-002",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "知遠今天來確認例行維護的安排，正和映禾核對行程，怡君也留在附近整理資料。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-c2-summary-003"
-    },
-    "v2-c2-summary-003": {
-      "id": "v2-c2-summary-003",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "如果用外部工具幫忙整理摘要，會不會比較快？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "next": "v2-c2-summary-004"
-    },
-    "v2-c2-summary-004": {
-      "id": "v2-c2-summary-004",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先確認能提供什麼。完整診斷或客戶對話，不要直接丟進外部工具。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "外部工具",
-          "next": "v2-c2-summary-005",
-          "completedFlag": "learned_I01"
-        }
-      ],
-      "next": "v2-c2-summary-009"
-    },
-    "v2-c2-summary-005": {
-      "id": "v2-c2-summary-005",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "就算只是請它幫忙改寫，也算提供資料？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-summary-006"
-    },
-    "v2-c2-summary-006": {
-      "id": "v2-c2-summary-006",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "算。先確認公司政策、工具核准與可提供範圍，需要時改用虛構資料。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-007"
-    },
-    "v2-c2-summary-007": {
-      "id": "v2-c2-summary-007",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "免費、方便或承諾不供訓練，都不能單獨替代授權及處理條件的確認。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-008"
-    },
-    "v2-c2-summary-008": {
-      "id": "v2-c2-summary-008",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "只遮住姓名也不一定無法辨識，其他內容可能組合出同一個人。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_I01": true
-      },
-      "next": "v2-c2-summary-004"
-    },
-    "v2-c2-summary-009": {
-      "id": "v2-c2-summary-009",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "摘要的事實還是要自己核對。文字順，不代表日期和金額就一定正確。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "interactions": [
-        {
-          "label": "事實還是要自己核對",
-          "next": "v2-c2-summary-010",
-          "completedFlag": "learned_I02"
-        }
-      ],
-      "next": "v2-c2-summary-013"
-    },
-    "v2-c2-summary-010": {
-      "id": "v2-c2-summary-010",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "連整理好的結果也要重新看？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c2-summary-011"
-    },
-    "v2-c2-summary-011": {
-      "id": "v2-c2-summary-011",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "對照正式文件，確認病名、日期、金額及條件。工具可能遺漏，也可能寫出不存在的內容。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-summary-012"
-    },
-    "v2-c2-summary-012": {
-      "id": "v2-c2-summary-012",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "它能幫忙整理，不能取代正式判定或必要覆核。交出去的人仍要確認。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "set": {
-        "learned_I02": true
-      },
-      "next": "v2-c2-summary-009"
-    },
-    "v2-c2-summary-013": {
-      "id": "v2-c2-summary-013",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "收件清單只留下必要範圍；分享設定送出前再核對一次。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "interactions": [
-        {
-          "label": "必要範圍",
-          "next": "v2-c2-summary-014",
-          "completedFlag": "learned_D04"
-        },
-        {
-          "label": "分享設定",
-          "next": "v2-c2-summary-017",
-          "completedFlag": "learned_E02"
-        }
-      ],
-      "next": "v2-c2-summary-020"
-    },
-    "v2-c2-summary-014": {
-      "id": "v2-c2-summary-014",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "這次收過的內容，以後別的工作可以直接用嗎？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-summary-015"
-    },
-    "v2-c2-summary-015": {
-      "id": "v2-c2-summary-015",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "要看原來目的及適法依據。不是放在公司裡，就可以換任何用途。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-016"
-    },
-    "v2-c2-summary-016": {
-      "id": "v2-c2-summary-016",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "先確認必要性，不為了以後可能需要就無限擴大蒐集及提供。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_D04": true
-      },
-      "next": "v2-c2-summary-013"
-    },
-    "v2-c2-summary-017": {
-      "id": "v2-c2-summary-017",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "工作快結束，設定還要特別調整嗎？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-summary-018"
-    },
-    "v2-c2-summary-018": {
-      "id": "v2-c2-summary-018",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "送出前確認對象、檔案、權限與期限。不要把方便的公開連結當成預設。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-019"
-    },
-    "v2-c2-summary-019": {
-      "id": "v2-c2-summary-019",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "工作結束後也要依流程檢查存取，不讓原本臨時的分享一直留著。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "set": {
-        "learned_E02": true
-      },
-      "next": "v2-c2-summary-013"
-    },
-    "v2-c2-summary-020": {
-      "id": "v2-c2-summary-020",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "怡君看完陳先生的進度，說下週五會再跟他確認缺件，問我能不能一起整理。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yinghe",
-      "next": "v2-c2-summary-021"
-    },
-    "v2-c2-summary-021": {
-      "id": "v2-c2-summary-021",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "要不要先確認那天有哪些人可以協助？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-summary-022"
-    },
-    "v2-c2-summary-022": {
-      "id": "v2-c2-summary-022",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我先排。陳先生已經替我們想很多了，這次至少不要讓他一直問。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
+      "chapter": "act2",
+      "text": "昨天的流程表還夾在筆記本裡，露出一小截紙角。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
       "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-summary-023"
-    },
-    "v2-c2-summary-023": {
-      "id": "v2-c2-summary-023",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她說著，已經開始往行事曆上添事情。我將自己有空的時段寫在旁邊。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yijun",
-      "next": "v2-c2-summary-024"
-    },
-    "v2-c2-summary-024": {
-      "id": "v2-c2-summary-024",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "工作告一段落，書衡將一段客戶談話從摘要中劃掉，說原始紀錄仍會保留。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yijun",
-      "next": "v2-c2-summary-025"
-    },
-    "v2-c2-summary-025": {
-      "id": "v2-c2-summary-025",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "映禾在旁邊等電腦完成更新，隨手滑過手機裡的錄音清單。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yijun",
-      "next": "v2-c2-summary-026"
-    },
-    "v2-c2-summary-026": {
-      "id": "v2-c2-summary-026",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "週末錄了一小段鋼琴，還是有個地方一直彈不順。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-027"
-    },
-    "v2-c2-summary-027": {
-      "id": "v2-c2-summary-027",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "大家難得都沒急著走。我想趁這個空檔，多聊一會兒。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yinghe",
-      "next": "v2-c2-close-a"
-    },
-    "v2-c2-close-a": {
-      "id": "v2-c2-close-a",
-      "type": "choice",
-      "chapter": "chapter2",
-      "text": "現在想陪誰？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "choices": [
-        {
-          "label": "聽怡君說自己的事。",
-          "next": "v2-c2-summary-028",
-          "add": {
-            "affection_yijun": 1
-          },
-          "set": {
-            "lastClose": "yijun"
-          }
-        },
-        {
-          "label": "聽映禾談未完成的錄音。",
-          "next": "v2-c2-summary-034",
-          "add": {
-            "affection_yinghe": 1
-          },
-          "set": {
-            "lastClose": "yinghe"
-          }
-        },
-        {
-          "label": "與書衡談不同的想法。",
-          "next": "v2-c2-summary-040",
-          "add": {
-            "affection_shuheng": 1
-          },
-          "set": {
-            "lastClose": "shuheng"
-          }
-        },
-        {
-          "label": "約知遠下次一起散步。",
-          "next": "v2-c2-summary-046",
-          "add": {
-            "affection_zhiyuan": 1
-          },
-          "set": {
-            "lastClose": "zhiyuan"
-          }
-        }
-      ]
-    },
-    "v2-c2-summary-028": {
-      "id": "v2-c2-summary-028",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我？沒什麼特別的，還是那些事。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-summary-029"
-    },
-    "v2-c2-summary-029": {
-      "id": "v2-c2-summary-029",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "妳很常問別人，那今天換我聽。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c2-summary-030"
-    },
-    "v2-c2-summary-030": {
-      "id": "v2-c2-summary-030",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她提起家裡最近有事，休假也得跑一趟。說到一半，又笑著說沒什麼。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yijun",
-      "next": "v2-c2-summary-031"
-    },
-    "v2-c2-summary-031": {
-      "id": "v2-c2-summary-031",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "是不是很無聊？你上班已經聽我講很多事了。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-summary-032"
-    },
-    "v2-c2-summary-032": {
-      "id": "v2-c2-summary-032",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "不會啊，我想聽。妳不用每次都說自己沒事。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c2-summary-033"
-    },
-    "v2-c2-summary-033": {
-      "id": "v2-c2-summary-033",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她低下頭笑了，沒有再把話題推回我身上。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yijun",
-      "next": "v2-c2-summary-052"
-    },
-    "v2-c2-summary-034": {
-      "id": "v2-c2-summary-034",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "只有一點點，還不能算一首。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-035"
-    },
-    "v2-c2-summary-035": {
-      "id": "v2-c2-summary-035",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "有什麼關係？妳願意的話，再跟我分享就好。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-summary-036"
-    },
-    "v2-c2-summary-036": {
-      "id": "v2-c2-summary-036",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她沒有播放，只形容自己總在同一個地方停下來。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yinghe",
-      "next": "v2-c2-summary-037"
-    },
-    "v2-c2-summary-037": {
-      "id": "v2-c2-summary-037",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "停久了，會不想讓別人知道還卡在那裡。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-038"
-    },
-    "v2-c2-summary-038": {
-      "id": "v2-c2-summary-038",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "那先放著也沒關係。等妳哪天想彈，再慢慢來。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-summary-039"
-    },
-    "v2-c2-summary-039": {
-      "id": "v2-c2-summary-039",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她看了我一會兒，點頭的動作比平常慢。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yinghe",
-      "next": "v2-c2-summary-052"
-    },
-    "v2-c2-summary-040": {
-      "id": "v2-c2-summary-040",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "剛才那份摘要，我其實不完全同意你的刪法。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "next": "v2-c2-summary-041"
-    },
-    "v2-c2-summary-041": {
-      "id": "v2-c2-summary-041",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "你想留下的是客戶在意的部分？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-summary-042"
-    },
-    "v2-c2-summary-042": {
-      "id": "v2-c2-summary-042",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "對。不是每句都能直接放進欄位，但也不想讓它消失。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c2-summary-043"
-    },
-    "v2-c2-summary-043": {
-      "id": "v2-c2-summary-043",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他把本子闔上，這次沒有立刻拿筆改。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "shuheng",
-      "next": "v2-c2-summary-044"
-    },
-    "v2-c2-summary-044": {
-      "id": "v2-c2-summary-044",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "你說說看。先別管摘要怎麼寫，我想聽你覺得重要的是什麼。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-summary-045"
-    },
-    "v2-c2-summary-045": {
-      "id": "v2-c2-summary-045",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他將筆放下，等我說完。我想了想，從會談裡最在意的那一段開始講。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "shuheng",
-      "next": "v2-c2-summary-052"
-    },
-    "v2-c2-summary-046": {
-      "id": "v2-c2-summary-046",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "你想去哪裡？我可以先把附近的路線找好。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-047"
-    },
-    "v2-c2-summary-047": {
-      "id": "v2-c2-summary-047",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "不用特別排路線，我只是想找你一起走走。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-048"
-    },
-    "v2-c2-summary-048": {
-      "id": "v2-c2-summary-048",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他原本已經解鎖手機，聽完又把畫面關掉。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-049"
-    },
-    "v2-c2-summary-049": {
-      "id": "v2-c2-summary-049",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "那我只確認自己真的有空，再回你時間。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-050"
-    },
-    "v2-c2-summary-050": {
-      "id": "v2-c2-summary-050",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好，確定有空再跟我說，不急。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-051"
-    },
-    "v2-c2-summary-051": {
-      "id": "v2-c2-summary-051",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他笑起來，這次沒有立刻答應明天。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-052"
-    },
-    "v2-c2-summary-052": {
-      "id": "v2-c2-summary-052",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "到了下班時間，大家開始收拾東西。我拿起包包，想在離開前再說幾句話。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-c2-close-b"
-    },
-    "v2-c2-close-b": {
-      "id": "v2-c2-close-b",
-      "type": "choice",
-      "chapter": "chapter2",
-      "text": "今晚想向誰表達心意？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "choices": [
-        {
-          "label": "向怡君表達陪伴與界線。",
-          "next": "v2-c2-summary-053",
-          "add": {
-            "affection_yijun": 1
-          },
-          "set": {
-            "lastClose": "yijun"
-          }
-        },
-        {
-          "label": "讓映禾照自己的步調說。",
-          "next": "v2-c2-summary-059",
-          "add": {
-            "affection_yinghe": 1
-          },
-          "set": {
-            "lastClose": "yinghe"
-          }
-        },
-        {
-          "label": "邀書衡一起逛舊書店。",
-          "next": "v2-c2-summary-065",
-          "add": {
-            "affection_shuheng": 1
-          },
-          "set": {
-            "lastClose": "shuheng"
-          }
-        },
-        {
-          "label": "告訴知遠不必隨時回覆。",
-          "next": "v2-c2-summary-071",
-          "add": {
-            "affection_zhiyuan": 1
-          },
-          "set": {
-            "lastClose": "zhiyuan"
-          }
-        }
-      ]
-    },
-    "v2-c2-summary-053": {
-      "id": "v2-c2-summary-053",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我有讓你覺得不好拒絕嗎？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-summary-054"
-    },
-    "v2-c2-summary-054": {
-      "id": "v2-c2-summary-054",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "有一點。我怕先答應了，做不完反而耽誤妳。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c2-summary-055"
-    },
-    "v2-c2-summary-055": {
-      "id": "v2-c2-summary-055",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她沉默了一下，視線停在我清楚寫出的空檔上。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yijun",
-      "next": "v2-c2-summary-056"
-    },
-    "v2-c2-summary-056": {
-      "id": "v2-c2-summary-056",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我本來只是想讓你不要擔心。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "陳怡君",
-      "character": "yijun",
-      "next": "v2-c2-summary-057"
-    },
-    "v2-c2-summary-057": {
-      "id": "v2-c2-summary-057",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我知道。但如果排不下，我們可以一起找明達討論，妳不用全部自己補上。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yijun",
-      "next": "v2-c2-summary-058"
-    },
-    "v2-c2-summary-058": {
-      "id": "v2-c2-summary-058",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她想了一會兒，將另一件工作圈起來，說明天會再找明達確認。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yijun",
-      "next": "v2-c2-summary-077"
-    },
-    "v2-c2-summary-059": {
-      "id": "v2-c2-summary-059",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "錄音也好，今天的煩惱也好，妳想說的時候我再聽。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "next": "v2-c2-summary-060"
-    },
-    "v2-c2-summary-060": {
-      "id": "v2-c2-summary-060",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "你不會一直問進度？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-061"
-    },
-    "v2-c2-summary-061": {
-      "id": "v2-c2-summary-061",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "那就變成另一份待辦了。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "yinghe",
-      "next": "v2-c2-summary-062"
-    },
-    "v2-c2-summary-062": {
-      "id": "v2-c2-summary-062",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "她剛替薄荷澆完水。我拿起桌邊的紙巾，擦掉盆底流出來的一點水。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yinghe",
-      "next": "v2-c2-summary-063"
-    },
-    "v2-c2-summary-063": {
-      "id": "v2-c2-summary-063",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "下次你也可以不用先想好怎麼說。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "許映禾",
-      "character": "yinghe",
-      "next": "v2-c2-summary-064"
-    },
-    "v2-c2-summary-064": {
-      "id": "v2-c2-summary-064",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "原來她也有注意到，我問事情前常常要猶豫很久。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "yinghe",
-      "next": "v2-c2-summary-077"
-    },
-    "v2-c2-summary-065": {
-      "id": "v2-c2-summary-065",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "哪天方便一起去逛逛舊書店？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "next": "v2-c2-summary-066"
-    },
-    "v2-c2-summary-066": {
-      "id": "v2-c2-summary-066",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好啊，你有想去的店嗎？還是我帶你去常逛的那家？",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-summary-067"
-    },
-    "v2-c2-summary-067": {
-      "id": "v2-c2-summary-067",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "是真的想去，也想找你一起。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "shuheng",
-      "next": "v2-c2-summary-068"
-    },
-    "v2-c2-summary-068": {
-      "id": "v2-c2-summary-068",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他停了一下，才翻開行事曆。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "shuheng",
-      "next": "v2-c2-summary-069"
-    },
-    "v2-c2-summary-069": {
-      "id": "v2-c2-summary-069",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好，我看一下哪天有空，再跟你說。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "葉書衡",
-      "character": "shuheng",
-      "next": "v2-c2-summary-070"
-    },
-    "v2-c2-summary-070": {
-      "id": "v2-c2-summary-070",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他笑了，目光在我身上多停了一會兒。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "shuheng",
-      "next": "v2-c2-summary-077"
-    },
-    "v2-c2-summary-071": {
-      "id": "v2-c2-summary-071",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "聽起來像你已經發現我的壞習慣。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-072"
-    },
-    "v2-c2-summary-072": {
-      "id": "v2-c2-summary-072",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "發現你常把正在忙也說成可以。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-073"
-    },
-    "v2-c2-summary-073": {
-      "id": "v2-c2-summary-073",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他看了一眼手錶，又將手機放回口袋。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-074"
-    },
-    "v2-c2-summary-074": {
-      "id": "v2-c2-summary-074",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "那我今天想先走一段安靜的路。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "沈知遠",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-075"
-    },
-    "v2-c2-summary-075": {
-      "id": "v2-c2-summary-075",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "好。照片等你想分享再給我。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-076"
-    },
-    "v2-c2-summary-076": {
-      "id": "v2-c2-summary-076",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "他收起手機，這次沒有補上一個工作上的理由。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "character": "zhiyuan",
-      "next": "v2-c2-summary-077"
-    },
-    "v2-c2-summary-077": {
-      "id": "v2-c2-summary-077",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "我把陳先生的清單與自己的筆記分開放好。明達說，第三週會再交辦合作摘要。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-c2-summary-078"
-    },
-    "v2-c2-summary-078": {
-      "id": "v2-c2-summary-078",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "書衡經過時確認了預計整理時間；怡君則把週五的客戶聯絡圈起來。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-c2-summary-079"
-    },
-    "v2-c2-summary-079": {
-      "id": "v2-c2-summary-079",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "映禾說明天有問題可以再找她。知遠核對完接下來的行程，也準備收拾東西。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-c2-summary-080"
-    },
-    "v2-c2-summary-080": {
-      "id": "v2-c2-summary-080",
-      "type": "line",
-      "chapter": "chapter2",
-      "text": "還有些事情要等明天再處理。不過，我已經開始期待再見到他們。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "speaker": "林以澄",
       "role": "內心獨白",
-      "next": "v2-c2-summary-081"
+      "next": "v3-a-act2-start-003"
     },
-    "v2-c2-summary-081": {
-      "id": "v2-c2-summary-081",
+    "v3-a-act2-start-003": {
+      "id": "v3-a-act2-start-003",
       "type": "line",
-      "chapter": "chapter2",
-      "text": "走出辦公室時，雨已經停了。我拿好傘，沿著騎樓慢慢走向車站。",
-      "background": "evening",
-      "location": "晴川保經 · 週四傍晚",
-      "next": "v2-preview-end"
+      "chapter": "act2",
+      "text": "怡君，品安幫我整理了幾份文件，今天能不能一起交好？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳榮昌",
+      "role": "電話",
+      "next": "v3-a-act2-start-004"
     },
-    "v2-preview-end": {
-      "id": "v2-preview-end",
+    "v3-a-act2-start-004": {
+      "id": "v3-a-act2-start-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "陳榮昌先生是我承接的客戶，已經退休，仍習慣親自確認事情辦到哪裡。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-start-005"
+    },
+    "v3-a-act2-start-005": {
+      "id": "v3-a-act2-start-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "他以前經營的企業在中國大陸有工廠。這次處理的是他本人的理賠，不涉及企業文件。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-start-006"
+    },
+    "v3-a-act2-start-006": {
+      "id": "v3-a-act2-start-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先看看還缺什麼，再跟您說今天能處理到哪裡。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-start-007"
+    },
+    "v3-a-act2-start-007": {
+      "id": "v3-a-act2-start-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "她明天要出差，能少麻煩她一次就少一次。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳榮昌",
+      "role": "電話",
+      "next": "v3-a-act2-start-008"
+    },
+    "v3-a-act2-start-008": {
+      "id": "v3-a-act2-start-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我明白。我收到後會聯絡您。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-start-009"
+    },
+    "v3-a-act2-start-009": {
+      "id": "v3-a-act2-start-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "掛上電話，公司原有的收件信箱也收到品安寄來的文件。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-start-010"
+    },
+    "v3-a-act2-start-010": {
+      "id": "v3-a-act2-start-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "申請書、證件影本、帳戶資料和診斷證明，檔名一份比一份長。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-start-011"
+    },
+    "v3-a-act2-start-011": {
+      "id": "v3-a-act2-start-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "她把能找到的都寄來了。我得先決定，這些文件要怎麼放。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "a2-d01"
+    },
+    "a2-d01": {
+      "id": "a2-d01",
+      "type": "choice",
+      "decisionId": "a2-d01",
+      "chapter": "act2",
+      "text": "收到這批文件，妳打算怎麼整理？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "choices": [
+        {
+          "id": "protected",
+          "label": "辨識資料內容，留在公司核准的案件空間。",
+          "next": "v3-a-act2-start-012",
+          "decisionId": "a2-d01",
+          "when": {
+            "learned_D01": true
+          },
+          "set": {
+            "storedApproved": true,
+            "action_a2-d01": "protected"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "ask",
+          "label": "先保留原信件，請映禾協助確認保存方式。",
+          "next": "v3-a-act2-start-014",
+          "decisionId": "a2-d01",
+          "when": {},
+          "set": {
+            "intakePending": true,
+            "action_a2-d01": "ask"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "private",
+          "label": "下載到私人手機，方便走動時繼續處理。",
+          "next": "v3-a-act2-start-016",
+          "decisionId": "a2-d01",
+          "when": {},
+          "set": {
+            "privateCopyMade": true,
+            "privateCopyOutstanding": true,
+            "action_a2-d01": "private"
+          },
+          "setWhen": [],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-start-012": {
+      "id": "v3-a-act2-start-012",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先把文件分清楚，原件留在案件空間，不另外轉到自己的裝置。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-start-013"
+    },
+    "v3-a-act2-start-013": {
+      "id": "v3-a-act2-start-013",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我確認了文件類別，也把這次收到的項目記進案件紀錄。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-family"
+    },
+    "v3-a-act2-start-014": {
+      "id": "v3-a-act2-start-014",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我沒有轉寄或另存，先把這件事記進待確認事項。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-start-015"
+    },
+    "v3-a-act2-start-015": {
+      "id": "v3-a-act2-start-015",
+      "type": "line",
+      "chapter": "act2",
+      "text": "客戶等著我，我也得知道自己正在處理什麼。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-family"
+    },
+    "v3-a-act2-start-016": {
+      "id": "v3-a-act2-start-016",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把整包附件存到私人手機，想著等等離開座位也能幫忙看。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-start-017"
+    },
+    "v3-a-act2-start-017": {
+      "id": "v3-a-act2-start-017",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這樣客戶再打來，我就不用請他等我回電腦前。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-family"
+    },
+    "v3-a-act2-family": {
+      "id": "v3-a-act2-family",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-family-001"
+    },
+    "v3-a-act2-family-001": {
+      "id": "v3-a-act2-family-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我正整理案件，品安的電話接了進來。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-family-002"
+    },
+    "v3-a-act2-family-002": {
+      "id": "v3-a-act2-family-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "怡君，不好意思，我爸又催妳了吧？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳品安",
+      "role": "電話",
+      "next": "v3-a-act2-family-003"
+    },
+    "v3-a-act2-family-003": {
+      "id": "v3-a-act2-family-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "他是怕耽誤妳明天的行程。文件我收到了。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-family-004"
+    },
+    "v3-a-act2-family-004": {
+      "id": "v3-a-act2-family-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "那妳順便把爸爸這次的診斷資料寄給我，我晚上再幫他確認。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳品安",
+      "role": "電話",
+      "next": "v3-a-act2-family-005"
+    },
+    "v3-a-act2-family-005": {
+      "id": "v3-a-act2-family-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "她報了一個私人信箱，和原本送件的信箱不同。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-family-006"
+    },
+    "v3-a-act2-family-006": {
+      "id": "v3-a-act2-family-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "案件裡記著品安可以協助送件，還沒有看到完整診斷資料的接收授權。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-family-007"
+    },
+    "v3-a-act2-family-007": {
+      "id": "v3-a-act2-family-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "一直都是我在幫忙，我知道是哪次住院，不用再麻煩他吧？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳品安",
+      "role": "電話",
+      "next": "a2-d03"
+    },
+    "a2-d03": {
+      "id": "a2-d03",
+      "type": "choice",
+      "decisionId": "a2-d03",
+      "chapter": "act2",
+      "text": "品安想接收完整資料，妳會怎麼回應？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "choices": [
+        {
+          "id": "verify",
+          "label": "核對代理及接收範圍，不足部分再依流程確認。",
+          "next": "v3-a-act2-family-008",
+          "decisionId": "a2-d03",
+          "when": {
+            "learned_D03": true
+          },
+          "set": {
+            "authorizationChecked": true,
+            "action_a2-d03": "verify"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "refer",
+          "label": "暫不寄送，請她另外找主管，先結束通話。",
+          "next": "v3-a-act2-family-011",
+          "decisionId": "a2-d03",
+          "when": {},
+          "set": {
+            "familyAuthorizationPending": true,
+            "action_a2-d03": "refer"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "send",
+          "label": "她是女兒又熟悉病情，直接寄到新信箱。",
+          "next": "v3-a-act2-family-014",
+          "decisionId": "a2-d03",
+          "when": {},
+          "set": {
+            "familyDisclosureMade": true,
+            "familyFollowupOutstanding": true,
+            "action_a2-d03": "send"
+          },
+          "setWhen": [],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-family-008": {
+      "id": "v3-a-act2-family-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先查原本的授權。如果這次的接收範圍還沒確認，我再跟您說需要補哪一部分。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-family-009"
+    },
+    "v3-a-act2-family-009": {
+      "id": "v3-a-act2-family-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "好，妳把需要確認的事情列清楚，我一次處理。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳品安",
+      "role": "電話",
+      "next": "v3-a-act2-family-010"
+    },
+    "v3-a-act2-family-010": {
+      "id": "v3-a-act2-family-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我核對既有紀錄，將尚待確認的範圍交由正式程序接續，沒有先寄出完整資料。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link"
+    },
+    "v3-a-act2-family-011": {
+      "id": "v3-a-act2-family-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這個我先不寄，您可能要再問一下主管。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-family-012"
+    },
+    "v3-a-act2-family-012": {
+      "id": "v3-a-act2-family-012",
+      "type": "line",
+      "chapter": "act2",
+      "text": "那我要找哪一位？我待會兒還有會議。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳品安",
+      "role": "電話",
+      "next": "v3-a-act2-family-013"
+    },
+    "v3-a-act2-family-013": {
+      "id": "v3-a-act2-family-013",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我只留下待回電的註記，這個要求還沒有安排好接續方式。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link"
+    },
+    "v3-a-act2-family-014": {
+      "id": "v3-a-act2-family-014",
+      "type": "line",
+      "chapter": "act2",
+      "text": "好，我寄過去，您晚上就不用再跟爸爸找文件了。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-family-015"
+    },
+    "v3-a-act2-family-015": {
+      "id": "v3-a-act2-family-015",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把完整診斷資料附上，寄到她剛才提供的信箱。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-family-016"
+    },
+    "v3-a-act2-family-016": {
+      "id": "v3-a-act2-family-016",
+      "type": "line",
+      "chapter": "act2",
+      "text": "謝謝，這樣省事多了。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳品安",
+      "role": "電話",
+      "next": "v3-a-act2-link"
+    },
+    "v3-a-act2-link": {
+      "id": "v3-a-act2-link",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-001"
+    },
+    "v3-a-act2-link-001": {
+      "id": "v3-a-act2-link-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "工作信箱跳出一封補件提醒，標題寫著「今日停止受理，請立即確認」。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-002"
+    },
+    "v3-a-act2-link-002": {
+      "id": "v3-a-act2-link-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "寄件顯示名稱是合作平台，內文還列了陳先生的姓氏與案件尾碼。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-003"
+    },
+    "v3-a-act2-link-003": {
+      "id": "v3-a-act2-link-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我才跟客戶說會確認進度，通知就來了。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-link-004"
+    },
+    "v3-a-act2-link-004": {
+      "id": "v3-a-act2-link-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "信裡的按鈕寫著「前往補件」，指向 claims-qingchuan.example。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-005"
+    },
+    "v3-a-act2-link-005": {
+      "id": "v3-a-act2-link-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "公司原本的案件入口則是 portal.qingchuan.example。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "a2-b02"
+    },
+    "a2-b02": {
+      "id": "a2-b02",
+      "type": "choice",
+      "decisionId": "a2-b02",
+      "chapter": "act2",
+      "text": "這封補件通知，妳打算怎麼處理？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "choices": [
+        {
+          "id": "official",
+          "label": "不沿用信中連結，從既有入口查詢案件。",
+          "next": "v3-a-act2-link-006",
+          "decisionId": "a2-b02",
+          "when": {
+            "learned_B02": true
+          },
+          "set": {
+            "phishingChecked": true,
+            "action_a2-b02": "official"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "pause",
+          "label": "先不開啟，將通知留待確認。",
+          "next": "v3-a-act2-link-009",
+          "decisionId": "a2-b02",
+          "when": {},
+          "set": {
+            "phishingPaused": true,
+            "action_a2-b02": "pause"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "open",
+          "label": "只點開看看，不輸入資料。",
+          "next": "v3-a-act2-link-011",
+          "decisionId": "a2-b02",
+          "when": {},
+          "set": {
+            "linkOpened": true,
+            "action_a2-b02": "open"
+          },
+          "setWhen": [],
+          "add": {}
+        },
+        {
+          "id": "login",
+          "label": "看起來是合作平台，輸入工作帳密查看。",
+          "next": "v3-a-act2-link-014",
+          "decisionId": "a2-b02",
+          "when": {},
+          "set": {
+            "linkOpened": true,
+            "credentialsEntered": true,
+            "accountOutstanding": true,
+            "action_a2-b02": "login"
+          },
+          "setWhen": [],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-link-006": {
+      "id": "v3-a-act2-link-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我打開原有書籤，登入正式案件平台。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-007"
+    },
+    "v3-a-act2-link-007": {
+      "id": "v3-a-act2-link-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "案件頁面沒有這項臨時通知，補件期限也和信裡寫的不一樣。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-008"
+    },
+    "v3-a-act2-link-008": {
+      "id": "v3-a-act2-link-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把原信留著，沒有再碰那個按鈕。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-report"
+    },
+    "v3-a-act2-link-009": {
+      "id": "v3-a-act2-link-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先保留通知，沒有按下連結。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-010"
+    },
+    "v3-a-act2-link-010": {
+      "id": "v3-a-act2-link-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這件事還沒確認，我不能就當作沒看見。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-report"
+    },
+    "v3-a-act2-link-011": {
+      "id": "v3-a-act2-link-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我點開連結。頁面看起來像合作平台，接著要求登入。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-012"
+    },
+    "v3-a-act2-link-012": {
+      "id": "v3-a-act2-link-012",
+      "type": "line",
+      "chapter": "act2",
+      "text": "不是已經登入過了嗎？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-link-013"
+    },
+    "v3-a-act2-link-013": {
+      "id": "v3-a-act2-link-013",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我沒有填寫資料，也沒有下載或安裝，先停在這裡。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-report"
+    },
+    "v3-a-act2-link-014": {
+      "id": "v3-a-act2-link-014",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我輸入工作帳密，頁面卻只顯示「正在確認」，沒有案件內容。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-link-015"
+    },
+    "v3-a-act2-link-015": {
+      "id": "v3-a-act2-link-015",
+      "type": "line",
+      "chapter": "act2",
+      "text": "再按一次會比較快嗎？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-link-016"
+    },
+    "v3-a-act2-link-016": {
+      "id": "v3-a-act2-link-016",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把手移開，沒有繼續嘗試。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-report"
+    },
+    "v3-a-act2-report": {
+      "id": "v3-a-act2-report",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-report-001"
+    },
+    "v3-a-act2-report-001": {
+      "id": "v3-a-act2-report-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "另一則陌生訊息接著傳來，催我盡快完成，還說不用再找其他窗口。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-report-002"
+    },
+    "v3-a-act2-report-002": {
+      "id": "v3-a-act2-report-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "昨天映禾說，事情不清楚也可以先找她。我現在就有事情不清楚。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "a2-h01"
+    },
+    "a2-h01": {
+      "id": "a2-h01",
+      "type": "choice",
+      "decisionId": "a2-h01",
+      "chapter": "act2",
+      "text": "遇到這些疑慮，妳要如何回報？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "choices": [
+        {
+          "id": "complete",
+          "label": "立即如實通報經過、操作及未知事項，依指示接續。",
+          "next": "v3-a-act2-report-003",
+          "decisionId": "a2-h01",
+          "when": {
+            "learned_H01": true
+          },
+          "set": {
+            "reportSubmitted": true,
+            "reportComplete": true,
+            "reportTimely": true,
+            "privateCopyOutstanding": false,
+            "familyFollowupOutstanding": false,
+            "accountOutstanding": false,
+            "intakePending": false,
+            "action_a2-h01": "complete"
+          },
+          "setWhen": [
+            {
+              "when": {
+                "privateCopyMade": true
+              },
+              "set": {
+                "privateCopyRemoved": true
+              }
+            },
+            {
+              "when": {
+                "familyDisclosureMade": true
+              },
+              "set": {
+                "familyReceiptFollowedUp": true
+              }
+            },
+            {
+              "when": {
+                "credentialsEntered": true
+              },
+              "set": {
+                "accountContained": true
+              }
+            }
+          ],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "brief",
+          "label": "先說收到奇怪通知，暫時沒有交代其他操作。",
+          "next": "v3-a-act2-report-007",
+          "decisionId": "a2-h01",
+          "when": {},
+          "set": {
+            "reportSubmitted": true,
+            "action_a2-h01": "brief"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "wait",
+          "label": "等確認真的出事，再找映禾。",
+          "next": "v3-a-act2-report-010",
+          "decisionId": "a2-h01",
+          "when": {},
+          "set": {
+            "reportDeferred": true,
+            "action_a2-h01": "wait"
+          },
+          "setWhen": [],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-report-003": {
+      "id": "v3-a-act2-report-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我透過公司指定管道聯絡映禾，把收件以來的經過、已做操作及未確認事項一起說明。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-report-004"
+    },
+    "v3-a-act2-report-004": {
+      "id": "v3-a-act2-report-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "收到。原信和訊息先留著，妳不要再跟著對方操作。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "許映禾",
+      "role": "電話",
+      "next": "v3-a-act2-report-005"
+    },
+    "v3-a-act2-report-005": {
+      "id": "v3-a-act2-report-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "有幾件事我還不知道影響多大，我會照實列出來。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-report-006"
+    },
+    "v3-a-act2-report-006": {
+      "id": "v3-a-act2-report-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這樣就可以。我們先處理已知的風險，其他部分再查。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "許映禾",
+      "role": "電話",
+      "next": "v3-a-act2-report-012"
+    },
+    "v3-a-act2-report-007": {
+      "id": "v3-a-act2-report-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "映禾，我收到一封奇怪的通知，妳有空時可以幫我看嗎？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-report-008"
+    },
+    "v3-a-act2-report-008": {
+      "id": "v3-a-act2-report-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "可以。請把原信和妳做過的操作一起整理給我，我還需要確認經過。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "許映禾",
+      "role": "電話",
+      "next": "v3-a-act2-report-009"
+    },
+    "v3-a-act2-report-009": {
+      "id": "v3-a-act2-report-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我只先留下這則訊息，完整經過還沒有送出。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-report-012"
+    },
+    "v3-a-act2-report-010": {
+      "id": "v3-a-act2-report-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先把事情弄清楚，免得讓她白忙一場。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-report-011"
+    },
+    "v3-a-act2-report-011": {
+      "id": "v3-a-act2-report-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把待確認事項留在自己的筆記裡，沒有提出通報。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-report-012"
+    },
+    "v3-a-act2-report-012": {
+      "id": "v3-a-act2-report-012",
+      "type": "line",
+      "chapter": "act2",
+      "text": "收件文件也一起整理。我們先確認資料類別，再放進核准的案件空間。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "action_a2-d01": "ask"
+      },
+      "speaker": "許映禾",
+      "role": "電話",
+      "next": "v3-a-act2-report-013"
+    },
+    "v3-a-act2-report-013": {
+      "id": "v3-a-act2-report-013",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我依照說明完成歸檔，把實際處理方式補進紀錄。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "action_a2-d01": "ask"
+      },
+      "next": "v3-a-act2-report-014"
+    },
+    "v3-a-act2-report-014": {
+      "id": "v3-a-act2-report-014",
+      "type": "line",
+      "chapter": "act2",
+      "text": "依映禾指示，我先核對公司正式原件，再處理私人手機副本，並留下處置紀錄。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "privateCopyMade": true
+      },
+      "next": "v3-a-act2-report-015"
+    },
+    "v3-a-act2-report-015": {
+      "id": "v3-a-act2-report-015",
+      "type": "line",
+      "chapter": "act2",
+      "text": "手機裡清掉了，不代表先前那次另存沒有發生過。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "privateCopyMade": true
+      },
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-report-016"
+    },
+    "v3-a-act2-report-016": {
+      "id": "v3-a-act2-report-016",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我依程序聯絡品安，說明剛才提供資料的範圍尚未確認，請她先停止使用及轉傳。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "familyDisclosureMade": true
+      },
+      "next": "v3-a-act2-report-017"
+    },
+    "v3-a-act2-report-017": {
+      "id": "v3-a-act2-report-017",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我剛收到，還沒拿去處理。我先移除附件，接下來照妳們說的程序。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "familyDisclosureMade": true
+      },
+      "speaker": "陳品安",
+      "role": "電話",
+      "next": "v3-a-act2-report-018"
+    },
+    "v3-a-act2-report-018": {
+      "id": "v3-a-act2-report-018",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我記下她的回覆。這次交付仍留下紀錄，後續由權責窗口追蹤。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "familyDisclosureMade": true
+      },
+      "next": "v3-a-act2-report-019"
+    },
+    "v3-a-act2-report-019": {
+      "id": "v3-a-act2-report-019",
+      "type": "line",
+      "chapter": "act2",
+      "text": "妳先不要再使用剛才的頁面，我們從正式管道處理帳號和既有登入。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "credentialsEntered": true
+      },
+      "speaker": "許映禾",
+      "role": "電話",
+      "next": "v3-a-act2-report-020"
+    },
+    "v3-a-act2-report-020": {
+      "id": "v3-a-act2-report-020",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我依指示完成必要確認，映禾接續限制可疑存取。是否曾被讀取資料，仍在查核。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "when": {
+        "reportComplete": true,
+        "credentialsEntered": true
+      },
+      "next": "v3-a-act2-voice"
+    },
+    "v3-a-act2-voice": {
+      "id": "v3-a-act2-voice",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-voice-001"
+    },
+    "v3-a-act2-voice-001": {
+      "id": "v3-a-act2-voice-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我整理到一半，陌生訊息又附上一段語音。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-voice-002"
+    },
+    "v3-a-act2-voice-002": {
+      "id": "v3-a-act2-voice-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "聲音很像明達，要我把陳先生案件的聯絡資料寄到一個新信箱。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-voice-003"
+    },
+    "v3-a-act2-voice-003": {
+      "id": "v3-a-act2-voice-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "語音還提到，品安明天要出差，今天要先把事情辦好。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-voice-004"
+    },
+    "v3-a-act2-voice-004": {
+      "id": "v3-a-act2-voice-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這幾句都說到客戶在意的事。我看了一眼主管座位，他正在另一間會議室。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "a2-b03"
+    },
+    "a2-b03": {
+      "id": "a2-b03",
+      "type": "choice",
+      "decisionId": "a2-b03",
+      "chapter": "act2",
+      "text": "面對這段像主管的語音，妳會怎麼做？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "choices": [
+        {
+          "id": "callback",
+          "label": "用公司原有聯絡方式確認本人與要求內容。",
+          "next": "v3-a-act2-voice-005",
+          "decisionId": "a2-b03",
+          "when": {
+            "learned_B03": true
+          },
+          "set": {
+            "identityVerified": true,
+            "action_a2-b03": "callback"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "hold",
+          "label": "先不寄資料，等主管有空再問。",
+          "next": "v3-a-act2-voice-008",
+          "decisionId": "a2-b03",
+          "when": {},
+          "set": {
+            "identityPending": true,
+            "action_a2-b03": "hold"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "follow",
+          "label": "照語音指示，把案件聯絡資料寄到新信箱。",
+          "next": "v3-a-act2-voice-010",
+          "decisionId": "a2-b03",
+          "when": {},
+          "set": {
+            "impersonationDisclosureMade": true,
+            "impersonationOutstanding": true,
+            "action_a2-b03": "follow"
+          },
+          "setWhen": [],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-voice-005": {
+      "id": "v3-a-act2-voice-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我使用公司原有聯絡方式找明達，說明語音內容和新收件信箱。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-voice-006"
+    },
+    "v3-a-act2-voice-006": {
+      "id": "v3-a-act2-voice-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "那不是我交辦的。先不要寄，語音和收件要求留給資訊窗口查核。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "周明達",
+      "role": "電話",
+      "next": "v3-a-act2-voice-007"
+    },
+    "v3-a-act2-voice-007": {
+      "id": "v3-a-act2-voice-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "好，我會把這項聯繫補進紀錄。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-verification"
+    },
+    "v3-a-act2-voice-008": {
+      "id": "v3-a-act2-voice-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先沒有寄出資料，把這段語音留著，打算等主管有空再問。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-voice-009"
+    },
+    "v3-a-act2-voice-009": {
+      "id": "v3-a-act2-voice-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "如果這真的是他交辦的，我也得把疑問說清楚。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-verification"
+    },
+    "v3-a-act2-voice-010": {
+      "id": "v3-a-act2-voice-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "明達應該也在替客戶趕時間，我先把聯絡資料寄過去。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-voice-011"
+    },
+    "v3-a-act2-voice-011": {
+      "id": "v3-a-act2-voice-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "寄件備份多了一封信，收件人是語音指定的新信箱。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification"
+    },
+    "v3-a-act2-verification": {
+      "id": "v3-a-act2-verification",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification-001"
+    },
+    "v3-a-act2-verification-001": {
+      "id": "v3-a-act2-verification-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "辦公室外線響起。對方自稱是合作平台的資訊支援，說正在處理我的帳號。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification-002"
+    },
+    "v3-a-act2-verification-002": {
+      "id": "v3-a-act2-verification-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先替妳啟動復原，妳確認一下手機通知，我們就能繼續。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "來電者",
+      "role": "電話",
+      "next": "v3-a-act2-verification-003"
+    },
+    "v3-a-act2-verification-003": {
+      "id": "v3-a-act2-verification-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "手機出現一筆帳號復原核准通知，但這項要求並不是我自己提出的。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification-004"
+    },
+    "v3-a-act2-verification-004": {
+      "id": "v3-a-act2-verification-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "如果不方便按通知，讀驗證器上的代碼給我也可以。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "來電者",
+      "role": "電話",
+      "next": "v3-a-act2-verification-005"
+    },
+    "v3-a-act2-verification-005": {
+      "id": "v3-a-act2-verification-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "事情一件接一件。陳先生還等著我的回覆，但這次核准會讓誰完成什麼操作？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "a2-c04"
+    },
+    "a2-c04": {
+      "id": "a2-c04",
+      "type": "choice",
+      "decisionId": "a2-c04",
+      "chapter": "act2",
+      "text": "對方要求完成驗證，妳會如何處理？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "choices": [
+        {
+          "id": "refuse",
+          "label": "拒絕提供或核准，從既有資訊窗口確認並追加回報。",
+          "next": "v3-a-act2-verification-006",
+          "decisionId": "a2-c04",
+          "when": {
+            "learned_C04": true
+          },
+          "set": {
+            "verificationRefused": true,
+            "verificationHandled": true,
+            "verificationOutstanding": false,
+            "accountOutstanding": false,
+            "action_a2-c04": "refuse"
+          },
+          "setWhen": [
+            {
+              "when": {
+                "credentialsEntered": true
+              },
+              "set": {
+                "accountContained": true
+              }
+            }
+          ],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "dismiss",
+          "label": "拒絕這次通知，但先不確認或回報。",
+          "next": "v3-a-act2-verification-010",
+          "decisionId": "a2-c04",
+          "when": {},
+          "set": {
+            "verificationRefused": true,
+            "verificationPending": true,
+            "action_a2-c04": "dismiss"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "code",
+          "label": "不按核准，改把驗證器代碼讀給對方。",
+          "next": "v3-a-act2-verification-012",
+          "decisionId": "a2-c04",
+          "when": {},
+          "set": {
+            "verificationDisclosed": true,
+            "verificationOutstanding": true,
+            "accountOutstanding": true,
+            "action_a2-c04": "code"
+          },
+          "setWhen": [],
+          "add": {}
+        },
+        {
+          "id": "approve",
+          "label": "依對方要求核准帳號復原通知。",
+          "next": "v3-a-act2-verification-015",
+          "decisionId": "a2-c04",
+          "when": {},
+          "set": {
+            "verificationApproved": true,
+            "verificationOutstanding": true,
+            "accountOutstanding": true,
+            "action_a2-c04": "approve"
+          },
+          "setWhen": [],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-verification-006": {
+      "id": "v3-a-act2-verification-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這不是我發起的，我不會提供代碼或核准。我會從原有窗口確認。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-verification-007"
+    },
+    "v3-a-act2-verification-007": {
+      "id": "v3-a-act2-verification-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我結束通話，透過公司指定資訊管道說明這次復原要求及帳號相關操作。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification-008"
+    },
+    "v3-a-act2-verification-008": {
+      "id": "v3-a-act2-verification-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "收到，我們確認帳號狀態並限制可疑存取。這次來電也會一起查核。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "許映禾",
+      "role": "電話",
+      "next": "v3-a-act2-verification-009"
+    },
+    "v3-a-act2-verification-009": {
+      "id": "v3-a-act2-verification-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我依指示完成帳號確認，沒有再接受來電者的操作要求。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-purpose"
+    },
+    "v3-a-act2-verification-010": {
+      "id": "v3-a-act2-verification-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我拒絕通知，沒有提供代碼，接著把手機放回桌上。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification-011"
+    },
+    "v3-a-act2-verification-011": {
+      "id": "v3-a-act2-verification-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "至少這一次沒有按下同意，但這件事還沒弄清楚。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-purpose"
+    },
+    "v3-a-act2-verification-012": {
+      "id": "v3-a-act2-verification-012",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我不方便一直看通知，代碼念給你。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-verification-013"
+    },
+    "v3-a-act2-verification-013": {
+      "id": "v3-a-act2-verification-013",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我讀出驗證器上的代碼。對方說會接著處理，隨即掛斷。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification-014"
+    },
+    "v3-a-act2-verification-014": {
+      "id": "v3-a-act2-verification-014",
+      "type": "line",
+      "chapter": "act2",
+      "text": "電話結束得很快，案件畫面卻還沒有任何變化。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-purpose"
+    },
+    "v3-a-act2-verification-015": {
+      "id": "v3-a-act2-verification-015",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我按下核准，想先讓這項維護完成。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-verification-016"
+    },
+    "v3-a-act2-verification-016": {
+      "id": "v3-a-act2-verification-016",
+      "type": "line",
+      "chapter": "act2",
+      "text": "好，後面我處理，妳不用再管這個通知。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "speaker": "來電者",
+      "role": "電話",
+      "next": "v3-a-act2-verification-017"
+    },
+    "v3-a-act2-verification-017": {
+      "id": "v3-a-act2-verification-017",
+      "type": "line",
+      "chapter": "act2",
+      "text": "通知消失了。我還不知道這次復原會帶來什麼影響。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 上午",
+      "next": "v3-a-act2-purpose"
+    },
+    "v3-a-act2-purpose": {
+      "id": "v3-a-act2-purpose",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-purpose-001"
+    },
+    "v3-a-act2-purpose-001": {
+      "id": "v3-a-act2-purpose-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "稍後，原本合作的健康服務窗口透過既有管道提出另一項需求。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-purpose-002"
+    },
+    "v3-a-act2-purpose-002": {
+      "id": "v3-a-act2-purpose-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "對方希望取得陳先生的聯絡資料和診斷文件，評估是否推薦其他服務。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-purpose-003"
+    },
+    "v3-a-act2-purpose-003": {
+      "id": "v3-a-act2-purpose-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這次聯繫的窗口查得到，但原案件的資料是為了理賠，不是為了這項推薦。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-purpose-004"
+    },
+    "v3-a-act2-purpose-004": {
+      "id": "v3-a-act2-purpose-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "如果能讓他少跑幾趟，好像也不錯。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-purpose-005"
+    },
+    "v3-a-act2-purpose-005": {
+      "id": "v3-a-act2-purpose-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我打開原本的利用目的與收件說明，手停在待回覆的訊息旁。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "a2-d04"
+    },
+    "a2-d04": {
+      "id": "a2-d04",
+      "type": "choice",
+      "decisionId": "a2-d04",
+      "chapter": "act2",
+      "text": "合作單位想把資料用於其他服務，妳會如何回覆？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "choices": [
+        {
+          "id": "limit",
+          "label": "先確認新用途依據與必要範圍，原案照核准流程進行。",
+          "next": "v3-a-act2-purpose-006",
+          "decisionId": "a2-d04",
+          "when": {
+            "learned_D04": true
+          },
+          "set": {
+            "purposeChecked": true,
+            "action_a2-d04": "limit"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "stop",
+          "label": "全部先不要辦，請客戶之後再聯絡。",
+          "next": "v3-a-act2-purpose-008",
+          "decisionId": "a2-d04",
+          "when": {},
+          "set": {
+            "serviceFollowupPending": true,
+            "action_a2-d04": "stop"
+          },
+          "setWhen": [],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "provide",
+          "label": "既然是合作單位，就提供聯絡資料與診斷文件。",
+          "next": "v3-a-act2-purpose-010",
+          "decisionId": "a2-d04",
+          "when": {},
+          "set": {
+            "purposeDisclosureMade": true,
+            "purposeOutstanding": true,
+            "action_a2-d04": "provide"
+          },
+          "setWhen": [],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-purpose-006": {
+      "id": "v3-a-act2-purpose-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先不提供新增用途的資料，會請權責窗口確認依據和必要範圍。原本的理賠照既有流程處理。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-purpose-007"
+    },
+    "v3-a-act2-purpose-007": {
+      "id": "v3-a-act2-purpose-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把新需求另列待確認項目，沒有把診斷文件附上。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing"
+    },
+    "v3-a-act2-purpose-008": {
+      "id": "v3-a-act2-purpose-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我先暫停所有安排，留下之後再聯絡的註記。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-purpose-009"
+    },
+    "v3-a-act2-purpose-009": {
+      "id": "v3-a-act2-purpose-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "資料沒有再交出去，但客戶等的那件事也停在這裡。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-sharing"
+    },
+    "v3-a-act2-purpose-010": {
+      "id": "v3-a-act2-purpose-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把資料提供過去，請你們看看有沒有適合陳先生的安排。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-purpose-011"
+    },
+    "v3-a-act2-purpose-011": {
+      "id": "v3-a-act2-purpose-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我附上聯絡資料與診斷文件，沒有另外確認這次推薦用途的依據。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing"
+    },
+    "v3-a-act2-sharing": {
+      "id": "v3-a-act2-sharing",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing-001"
+    },
+    "v3-a-act2-sharing-001": {
+      "id": "v3-a-act2-sharing-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "正式補件單上列著本案必要附件，以及核准的收件窗口和信箱。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing-002"
+    },
+    "v3-a-act2-sharing-002": {
+      "id": "v3-a-act2-sharing-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把臨時訊息移到一旁，重新看著這份原有的交付依據。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing-003"
+    },
+    "v3-a-act2-sharing-003": {
+      "id": "v3-a-act2-sharing-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "帳號相關問題還沒確認，我先準備交付設定草稿，不再登入或送出。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "accountOutstanding": true
+      },
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-sharing-004"
+    },
+    "v3-a-act2-sharing-004": {
+      "id": "v3-a-act2-sharing-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我準備好核准附件，打開正式平台的交付設定。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "accountOutstanding": false
+      },
+      "next": "a2-e02"
+    },
+    "a2-e02": {
+      "id": "a2-e02",
+      "type": "choice",
+      "decisionId": "a2-e02",
+      "chapter": "act2",
+      "text": "這次必要文件的共用設定，妳打算怎麼安排？",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "choices": [
+        {
+          "id": "scoped",
+          "label": "指定必要檔案與收件人，依最低權限交付或送核。",
+          "next": "v3-a-act2-sharing-005",
+          "decisionId": "a2-e02",
+          "when": {
+            "learned_E02": true
+          },
+          "set": {
+            "shareScoped": true,
+            "action_a2-e02": "scoped"
+          },
+          "setWhen": [
+            {
+              "when": {
+                "accountOutstanding": false
+              },
+              "set": {
+                "deliveryMade": true
+              }
+            },
+            {
+              "when": {
+                "accountOutstanding": true
+              },
+              "set": {
+                "deliveryPending": true
+              }
+            }
+          ],
+          "add": {
+            "securityScore": 1
+          }
+        },
+        {
+          "id": "folder",
+          "label": "指定收件人，但開放整個案件資料夾供編輯。",
+          "next": "v3-a-act2-sharing-007",
+          "decisionId": "a2-e02",
+          "when": {},
+          "set": {
+            "excessShareConfigured": true,
+            "action_a2-e02": "folder"
+          },
+          "setWhen": [
+            {
+              "when": {
+                "accountOutstanding": false
+              },
+              "set": {
+                "excessShareMade": true,
+                "shareOutstanding": true,
+                "deliveryMade": true
+              }
+            },
+            {
+              "when": {
+                "accountOutstanding": true
+              },
+              "set": {
+                "deliveryPending": true
+              }
+            }
+          ],
+          "add": {}
+        },
+        {
+          "id": "link",
+          "label": "設成知道連結的任何人可檢視，方便收件。",
+          "next": "v3-a-act2-sharing-009",
+          "decisionId": "a2-e02",
+          "when": {},
+          "set": {
+            "publicShareConfigured": true,
+            "action_a2-e02": "link"
+          },
+          "setWhen": [
+            {
+              "when": {
+                "accountOutstanding": false
+              },
+              "set": {
+                "publicShareMade": true,
+                "shareOutstanding": true,
+                "deliveryMade": true
+              }
+            },
+            {
+              "when": {
+                "accountOutstanding": true
+              },
+              "set": {
+                "deliveryPending": true
+              }
+            }
+          ],
+          "add": {}
+        }
+      ]
+    },
+    "v3-a-act2-sharing-005": {
+      "id": "v3-a-act2-sharing-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我只選本次需要的文件，指定核准收件人，設定必要的檢視權限與適用期限。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing-006"
+    },
+    "v3-a-act2-sharing-006": {
+      "id": "v3-a-act2-sharing-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "需要確認的地方我列好了，不用為了省一次往返就把整個資料夾開出去。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-sharing-011"
+    },
+    "v3-a-act2-sharing-007": {
+      "id": "v3-a-act2-sharing-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "如果還缺什麼，對方就能自己找，不必再等我一次。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-sharing-008"
+    },
+    "v3-a-act2-sharing-008": {
+      "id": "v3-a-act2-sharing-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把整個案件資料夾列為共用範圍，並選了編輯權限。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing-011"
+    },
+    "v3-a-act2-sharing-009": {
+      "id": "v3-a-act2-sharing-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這樣對方應該不會再說打不開了。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-sharing-010"
+    },
+    "v3-a-act2-sharing-010": {
+      "id": "v3-a-act2-sharing-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把一般存取權設為「知道連結的任何人」，沒有指定開啟對象。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-sharing-011"
+    },
+    "v3-a-act2-sharing-011": {
+      "id": "v3-a-act2-sharing-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我再核對一次內容與對象，從核准管道完成本次交付，留下收件與設定紀錄。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "deliveryMade": true,
+        "shareScoped": true
+      },
+      "next": "v3-a-act2-sharing-012"
+    },
+    "v3-a-act2-sharing-012": {
+      "id": "v3-a-act2-sharing-012",
+      "type": "line",
+      "chapter": "act2",
+      "text": "共用邀請送出去了，對方能接觸的檔案與操作範圍也比本次需要的多。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "deliveryMade": true,
+        "excessShareMade": true
+      },
+      "next": "v3-a-act2-sharing-013"
+    },
+    "v3-a-act2-sharing-013": {
+      "id": "v3-a-act2-sharing-013",
+      "type": "line",
+      "chapter": "act2",
+      "text": "連結已送出。取得連結的人就可能開啟，是否有其他接觸仍待查核。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "deliveryMade": true,
+        "publicShareMade": true
+      },
+      "next": "v3-a-act2-sharing-014"
+    },
+    "v3-a-act2-sharing-014": {
+      "id": "v3-a-act2-sharing-014",
+      "type": "line",
+      "chapter": "act2",
+      "text": "這份設定留在待確認草稿，尚未發布。帳號問題與交付安排要一起交接。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "deliveryPending": true
+      },
+      "next": "v3-a-act2-close"
+    },
+    "v3-a-act2-close": {
+      "id": "v3-a-act2-close",
+      "type": "scene",
+      "chapter": "act2",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-close-001"
+    },
+    "v3-a-act2-close-001": {
+      "id": "v3-a-act2-close-001",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我回到案件紀錄，整理今天收到的要求、做過的操作與還沒完成的事項。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-close-002"
+    },
+    "v3-a-act2-close-002": {
+      "id": "v3-a-act2-close-002",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我拿起工作電話，依原有聯絡紀錄打給陳先生，說明案件目前的進度。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-close-003"
+    },
+    "v3-a-act2-close-003": {
+      "id": "v3-a-act2-close-003",
+      "type": "line",
+      "chapter": "act2",
+      "text": "陳先生，今天已依目前的交付安排送件，後續仍有需要確認與追蹤的事項，我會照實向您說明。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "deliveryMade": true
+      },
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-close-004"
+    },
+    "v3-a-act2-close-004": {
+      "id": "v3-a-act2-close-004",
+      "type": "line",
+      "chapter": "act2",
+      "text": "陳先生，今天還有確認事項，文件沒有搶先送出。我會跟您說明目前進度與接續安排。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "when": {
+        "deliveryPending": true
+      },
+      "speaker": "陳怡君",
+      "next": "v3-a-act2-close-005"
+    },
+    "v3-a-act2-close-005": {
+      "id": "v3-a-act2-close-005",
+      "type": "line",
+      "chapter": "act2",
+      "text": "向客戶說明後，我收到明達的內部通知，請我明天帶著案件經過參加檢討。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-close-006"
+    },
+    "v3-a-act2-close-006": {
+      "id": "v3-a-act2-close-006",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我把最早那封信也留在紀錄裡，沒有只留下最後的交付畫面。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act2-close-007"
+    },
+    "v3-a-act2-close-007": {
+      "id": "v3-a-act2-close-007",
+      "type": "line",
+      "chapter": "act2",
+      "text": "映禾走到我的座位旁。我把正在整理的紀錄轉向她。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "next": "v3-a-act2-close-008"
+    },
+    "v3-a-act2-close-008": {
+      "id": "v3-a-act2-close-008",
+      "type": "line",
+      "chapter": "act2",
+      "text": "還沒確定的部分，妳可以先標出來，我們接著查。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act2-close-009"
+    },
+    "v3-a-act2-close-009": {
+      "id": "v3-a-act2-close-009",
+      "type": "line",
+      "chapter": "act2",
+      "text": "有些地方，我還需要協助。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "character": "yinghe",
+      "next": "v3-a-act2-close-010"
+    },
+    "v3-a-act2-close-010": {
+      "id": "v3-a-act2-close-010",
+      "type": "line",
+      "chapter": "act2",
+      "text": "好，先把妳知道的留下來。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "許映禾",
+      "character": "yinghe",
+      "next": "v3-a-act2-close-011"
+    },
+    "v3-a-act2-close-011": {
+      "id": "v3-a-act2-close-011",
+      "type": "line",
+      "chapter": "act2",
+      "text": "明天要說的不只是事情做完了沒有，還有我是怎麼做的。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "character": "yinghe",
+      "next": "v3-a-act2-close-012"
+    },
+    "v3-a-act2-close-012": {
+      "id": "v3-a-act2-close-012",
+      "type": "line",
+      "chapter": "act2",
+      "text": "我在最後一欄留下待辦與交接事項，收好筆記本。",
+      "background": "office",
+      "location": "晴川保經辦公室 · 午後",
+      "character": "yinghe",
+      "next": "v3-a-act3-start"
+    },
+    "v3-a-act3-start": {
+      "id": "v3-a-act3-start",
+      "type": "scene",
+      "chapter": "act3",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act3-start-001"
+    },
+    "v3-a-act3-start-001": {
+      "id": "v3-a-act3-start-001",
+      "type": "line",
+      "chapter": "act3",
+      "text": "隔天上午，我帶著筆記本走進小會議室。明達已經打開昨天的案件紀錄，示意我坐下。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act3-start-002"
+    },
+    "v3-a-act3-start-002": {
+      "id": "v3-a-act3-start-002",
+      "type": "line",
+      "chapter": "act3",
+      "text": "昨天在電話裡聽到的那段聲音，和現在坐在面前的人，不能只靠聽起來像不像來判斷。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "next": "v3-a-act3-start-003"
+    },
+    "v3-a-act3-start-003": {
+      "id": "v3-a-act3-start-003",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這是昨天的處理經過。我把已經做過的、還沒確認的，都分開記了。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "next": "v3-a-act3-start-004"
+    },
+    "v3-a-act3-start-004": {
+      "id": "v3-a-act3-start-004",
+      "type": "line",
+      "chapter": "act3",
+      "text": "好。我們依妳實際做過的事情來看，也看後來的處理有沒有接上。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-start-005"
+    },
+    "v3-a-act3-start-005": {
+      "id": "v3-a-act3-start-005",
+      "type": "line",
+      "chapter": "act3",
+      "text": "今天這項考核會決定職務調整。文件送出，不代表每一個環節都處理妥當。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-start-006"
+    },
+    "v3-a-act3-start-006": {
+      "id": "v3-a-act3-start-006",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我把筆記本攤開，從昨天早上第一通電話說起。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "mingda",
+      "next": "v3-a-act3-start-007"
+    },
+    "v3-a-act3-start-007": {
+      "id": "v3-a-act3-start-007",
+      "type": "line",
+      "chapter": "act3",
+      "text": "先談收到的資料，再看每一次要求是怎麼確認的。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review"
+    },
+    "v3-a-act3-review": {
+      "id": "v3-a-act3-review",
+      "type": "scene",
+      "chapter": "act3",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act3-review-001"
+    },
+    "v3-a-act3-review-001": {
+      "id": "v3-a-act3-review-001",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳辨識了證件、帳戶與診斷資料，並留在核准的案件空間。這一步讓接觸範圍有依據。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d01": "protected"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-002"
+    },
+    "v3-a-act3-review-002": {
+      "id": "v3-a-act3-review-002",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳先保留原信、沒有增加私人副本，願意求助是好的。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d01": "ask"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-003"
+    },
+    "v3-a-act3-review-003": {
+      "id": "v3-a-act3-review-003",
+      "type": "line",
+      "chapter": "act3",
+      "text": "不過保存方式還沒確認完成。交接時要說清楚需要協助什麼、由誰接續。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d01": "ask",
+        "intakePending": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-004"
+    },
+    "v3-a-act3-review-004": {
+      "id": "v3-a-act3-review-004",
+      "type": "line",
+      "chapter": "act3",
+      "text": "後來妳跟映禾完成了歸檔。這有補上接續，但最初對資料類別與保存方式還不夠熟悉。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d01": "ask",
+        "intakePending": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-005"
+    },
+    "v3-a-act3-review-005": {
+      "id": "v3-a-act3-review-005",
+      "type": "line",
+      "chapter": "act3",
+      "text": "把整包附件存進私人手機，增加了公司難以管理的副本。方便回電，不能代替保護要求。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d01": "private"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-006"
+    },
+    "v3-a-act3-review-006": {
+      "id": "v3-a-act3-review-006",
+      "type": "line",
+      "chapter": "act3",
+      "text": "後來妳照程序處理了副本，也留下紀錄。這項補救要肯定，最初另存的問題仍要檢討。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d01": "private",
+        "privateCopyRemoved": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-007"
+    },
+    "v3-a-act3-review-007": {
+      "id": "v3-a-act3-review-007",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這份副本還需要依流程處理。先確認正式原件、保留必要紀錄，再由資訊窗口指導接續。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d01": "private",
+        "privateCopyOutstanding": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-008"
+    },
+    "v3-a-act3-review-008": {
+      "id": "v3-a-act3-review-008",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳有區分協助送件與接收完整診斷資料，缺少的接收範圍也交正式程序確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d03": "verify"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-009"
+    },
+    "v3-a-act3-review-009": {
+      "id": "v3-a-act3-review-009",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳沒有直接寄出資料，守住了這次交付。但請家屬另找主管，卻沒有窗口與接續方式，事情就停住了。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d03": "refer"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-010"
+    },
+    "v3-a-act3-review-010": {
+      "id": "v3-a-act3-review-010",
+      "type": "line",
+      "chapter": "act3",
+      "text": "品安熟悉父親的病情，也曾協助送件，仍不能直接推定她可以用另一個信箱接收完整資料。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d03": "send"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-011"
+    },
+    "v3-a-act3-review-011": {
+      "id": "v3-a-act3-review-011",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳後來聯絡她停止使用與轉傳，留下回覆紀錄。這有助於後續追蹤，不能據此認定沒有任何影響。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d03": "send",
+        "familyReceiptFollowedUp": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-012"
+    },
+    "v3-a-act3-review-012": {
+      "id": "v3-a-act3-review-012",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這次收件範圍與接收情形還沒有追蹤。要交權責窗口處理，不能只等家屬下次來電。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d03": "send",
+        "familyFollowupOutstanding": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-013"
+    },
+    "v3-a-act3-review-013": {
+      "id": "v3-a-act3-review-013",
+      "type": "line",
+      "chapter": "act3",
+      "text": "補件通知催得急，妳仍從原有入口核對，發現期限不一致，沒有跟著那個連結登入。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b02": "official"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-014"
+    },
+    "v3-a-act3-review-014": {
+      "id": "v3-a-act3-review-014",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳沒有急著開連結，這避免了立即接觸。不過來源與案件狀態還需要確認，不能一直擱著。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b02": "pause"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-015"
+    },
+    "v3-a-act3-review-015": {
+      "id": "v3-a-act3-review-015",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳開啟了可疑頁面，沒有輸入資料、下載或安裝。這些差別要照實記錄，接觸風險也要交資訊窗口確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b02": "open"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-016"
+    },
+    "v3-a-act3-review-016": {
+      "id": "v3-a-act3-review-016",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳在可疑頁面輸入工作帳密，這是需要處理的帳號事件，不能只關掉網頁。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b02": "login"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-017"
+    },
+    "v3-a-act3-review-017": {
+      "id": "v3-a-act3-review-017",
+      "type": "line",
+      "chapter": "act3",
+      "text": "後來已從正式管道限制可疑存取。先前是否曾有資料被讀取，仍須依查核結果說明。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b02": "login",
+        "accountContained": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-018"
+    },
+    "v3-a-act3-review-018": {
+      "id": "v3-a-act3-review-018",
+      "type": "line",
+      "chapter": "act3",
+      "text": "帳號目前還待確認，後續作業先交指定窗口接續。復原與存取紀錄也要一起查。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b02": "login",
+        "accountOutstanding": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-019"
+    },
+    "v3-a-act3-review-019": {
+      "id": "v3-a-act3-review-019",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳在首次疑慮時就回報，說明做過的操作和未知事項，讓映禾能處理當時已知的問題。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-h01": "complete"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-020"
+    },
+    "v3-a-act3-review-020": {
+      "id": "v3-a-act3-review-020",
+      "type": "line",
+      "chapter": "act3",
+      "text": "後來新出現的要求，仍要各自確認與追加。這份早期通報不能涵蓋尚未發生的事情。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-h01": "complete"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-021"
+    },
+    "v3-a-act3-review-021": {
+      "id": "v3-a-act3-review-021",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳有提出疑慮，這一步值得保留。不過只說通知奇怪，缺少已做操作，接手的人無法判斷範圍。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-h01": "brief"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-022"
+    },
+    "v3-a-act3-review-022": {
+      "id": "v3-a-act3-review-022",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳等到能確定出事才打算回報，延後了其他人介入。先說明疑慮與已知事實，就能開始接續。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-h01": "wait"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-023"
+    },
+    "v3-a-act3-review-023": {
+      "id": "v3-a-act3-review-023",
+      "type": "line",
+      "chapter": "act3",
+      "text": "那段像我的語音，妳用原有聯絡方式來確認。我確實沒有交辦，也沒有指定那個新信箱。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b03": "callback"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-024"
+    },
+    "v3-a-act3-review-024": {
+      "id": "v3-a-act3-review-024",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳沒有急著寄出資料，但只等我有空，沒有完成查證。要留下明確的確認與交接安排。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b03": "hold"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-025"
+    },
+    "v3-a-act3-review-025": {
+      "id": "v3-a-act3-review-025",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我沒有交辦那項要求。妳已把案件聯絡資料寄到新信箱，這次接收對象與後續影響還要查明。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b03": "follow"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-026"
+    },
+    "v3-a-act3-review-026": {
+      "id": "v3-a-act3-review-026",
+      "type": "line",
+      "chapter": "act3",
+      "text": "聲音熟悉、知道案件細節，都不能代替獨立確認。我們也不能單靠這段語音認定來源。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-b03": "follow"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-027"
+    },
+    "v3-a-act3-review-027": {
+      "id": "v3-a-act3-review-027",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳拒絕非本人發起的驗證，也透過正式窗口確認帳號。這比只讓通知消失更完整。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-c04": "refuse"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-028"
+    },
+    "v3-a-act3-review-028": {
+      "id": "v3-a-act3-review-028",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳拒絕通知、沒有提供代碼，這攔下了當下的要求。不明驗證的來源與帳號狀態仍要正式確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-c04": "dismiss"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-029"
+    },
+    "v3-a-act3-review-029": {
+      "id": "v3-a-act3-review-029",
+      "type": "line",
+      "chapter": "act3",
+      "text": "把驗證器代碼讀給來電者，也是在交付驗證資訊。帳號復原或存取是否完成，現在仍須查核。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-c04": "code"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-030"
+    },
+    "v3-a-act3-review-030": {
+      "id": "v3-a-act3-review-030",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳核准了自己沒有發起的帳號復原。沒有念出代碼，也可能讓別人取得操作機會。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-c04": "approve"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-031"
+    },
+    "v3-a-act3-review-031": {
+      "id": "v3-a-act3-review-031",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這次核准已經發生，帳號及後續操作要交正式窗口查核，不能假定通知消失就沒事了。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-c04": "approve"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-032"
+    },
+    "v3-a-act3-review-032": {
+      "id": "v3-a-act3-review-032",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳把新增推薦用途另外處理，沒有阻斷原案，也沒有因為是合作單位就提供診斷文件。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d04": "limit"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-033"
+    },
+    "v3-a-act3-review-033": {
+      "id": "v3-a-act3-review-033",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳沒有新增揭露，但當時把原案也一起暫停了。接下來要能區分新用途與原服務，安排清楚的接續方式。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d04": "stop"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-034"
+    },
+    "v3-a-act3-review-034": {
+      "id": "v3-a-act3-review-034",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這次推薦用途還沒確認依據與必要範圍，資料已經提供。合作關係不能直接代替這項確認。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d04": "provide"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-035"
+    },
+    "v3-a-act3-review-035": {
+      "id": "v3-a-act3-review-035",
+      "type": "line",
+      "chapter": "act3",
+      "text": "需要追蹤對方的接收與使用情形，由權責窗口處理後續，不能只補一句下次注意。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-d04": "provide"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-036"
+    },
+    "v3-a-act3-review-036": {
+      "id": "v3-a-act3-review-036",
+      "type": "line",
+      "chapter": "act3",
+      "text": "最後的設定限定必要文件、指定收件人與檢視權限，沒有為了方便就開放整個資料夾。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-e02": "scoped"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-037"
+    },
+    "v3-a-act3-review-037": {
+      "id": "v3-a-act3-review-037",
+      "type": "line",
+      "chapter": "act3",
+      "text": "指定收件人以後，還要限制檔案與操作範圍。整個案件資料夾可編輯，超過這次補件需要。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-e02": "folder"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-038"
+    },
+    "v3-a-act3-review-038": {
+      "id": "v3-a-act3-review-038",
+      "type": "line",
+      "chapter": "act3",
+      "text": "持有連結就能開啟，沒有把對象限在核准收件人。連結難猜，不能代替對象限制。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "action_a2-e02": "link"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-039"
+    },
+    "v3-a-act3-review-039": {
+      "id": "v3-a-act3-review-039",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這次邀請已經送出。要限制過多的共用權限、確認實際接觸與修改紀錄，保留處理經過。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "excessShareMade": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-040"
+    },
+    "v3-a-act3-review-040": {
+      "id": "v3-a-act3-review-040",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這個連結已送出，必須接續限制存取與查核接觸情形。目前不能直接斷定所有資料都被讀取。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "publicShareMade": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-041"
+    },
+    "v3-a-act3-review-041": {
+      "id": "v3-a-act3-review-041",
+      "type": "line",
+      "chapter": "act3",
+      "text": "帳號問題還沒確認，所以妳最後留下的是未發布草稿。我們會區分設定問題與實際交付，不能混為一談。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "deliveryPending": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-042"
+    },
+    "v3-a-act3-review-042": {
+      "id": "v3-a-act3-review-042",
+      "type": "line",
+      "chapter": "act3",
+      "text": "帳號確認後，這份草稿的共用範圍也要先修正，才能安排發布。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "deliveryPending": true,
+        "shareScoped": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-review-043"
+    },
+    "v3-a-act3-review-043": {
+      "id": "v3-a-act3-review-043",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這次交付有收件及設定紀錄。其他先前操作是否還有問題，仍要分開追蹤。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "deliveryMade": true,
+        "shareScoped": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment"
+    },
+    "v3-a-act3-assessment": {
+      "id": "v3-a-act3-assessment",
+      "type": "scene",
+      "chapter": "act3",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act3-assessment-001"
+    },
+    "v3-a-act3-assessment-001": {
+      "id": "v3-a-act3-assessment-001",
+      "type": "line",
+      "chapter": "act3",
+      "text": "明達把案件紀錄往回翻了一頁，核對我的說明。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act3-assessment-002"
+    },
+    "v3-a-act3-assessment-002": {
+      "id": "v3-a-act3-assessment-002",
+      "type": "line",
+      "chapter": "act3",
+      "text": "這次每個必要環節，妳都有完成適當處置，也保留了可接續的紀錄。目前已知的風險已經受控。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-003"
+    },
+    "v3-a-act3-assessment-003": {
+      "id": "v3-a-act3-assessment-003",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我核定妳晉升資深業務專員，下個月生效。做得很好，這份肯定是給妳在壓力下仍願意逐項確認的表現。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "set": {
+        "assessment": "promoted",
+        "reportRequired": false
+      },
+      "next": "v3-a-act3-assessment-004"
+    },
+    "v3-a-act3-assessment-004": {
+      "id": "v3-a-act3-assessment-004",
+      "type": "line",
+      "chapter": "act3",
+      "text": "所以，除了接自己的案件，我也要多接一些責任了？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": true
+      },
+      "speaker": "陳怡君",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-005"
+    },
+    "v3-a-act3-assessment-005": {
+      "id": "v3-a-act3-assessment-005",
+      "type": "line",
+      "chapter": "act3",
+      "text": "對。妳會協助新同事熟悉收件與交付流程。資訊管理與法規判斷，仍交給有權責的人。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-006"
+    },
+    "v3-a-act3-assessment-006": {
+      "id": "v3-a-act3-assessment-006",
+      "type": "line",
+      "chapter": "act3",
+      "text": "客戶會繼續催，妳也會遇到不確定的情況。保留今天這種確認與求助的習慣。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-007"
+    },
+    "v3-a-act3-assessment-007": {
+      "id": "v3-a-act3-assessment-007",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我會先把自己能確認的做好，需要協助的就說清楚。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": true
+      },
+      "speaker": "陳怡君",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-008"
+    },
+    "v3-a-act3-assessment-008": {
+      "id": "v3-a-act3-assessment-008",
+      "type": "line",
+      "chapter": "act3",
+      "text": "依這次的處理結果，我決定讓妳維持現職。還有幾個判斷與接續的缺口，需要先補起來。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-009"
+    },
+    "v3-a-act3-assessment-009": {
+      "id": "v3-a-act3-assessment-009",
+      "type": "line",
+      "chapter": "act3",
+      "text": "請在明天下班前繳交檢討報告。把事件經過、當時的決定與原因、已做補救，以及未完成事項寫清楚。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "set": {
+        "assessment": "retained",
+        "reportRequired": true
+      },
+      "next": "v3-a-act3-assessment-010"
+    },
+    "v3-a-act3-assessment-010": {
+      "id": "v3-a-act3-assessment-010",
+      "type": "line",
+      "chapter": "act3",
+      "text": "每項待辦要有負責窗口與預定完成時間，涉及客戶資料的影響也要如實列出。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-011"
+    },
+    "v3-a-act3-assessment-011": {
+      "id": "v3-a-act3-assessment-011",
+      "type": "line",
+      "chapter": "act3",
+      "text": "另外寫出改善措施與確認方法。下次怎麼做、由誰確認，要能追蹤。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-012"
+    },
+    "v3-a-act3-assessment-012": {
+      "id": "v3-a-act3-assessment-012",
+      "type": "line",
+      "chapter": "act3",
+      "text": "目前仍有未受控的風險。今天先聯絡指定窗口接續必要處置，不能為了寫完報告，讓風險繼續放著。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false,
+        "riskControlled": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-013"
+    },
+    "v3-a-act3-assessment-013": {
+      "id": "v3-a-act3-assessment-013",
+      "type": "line",
+      "chapter": "act3",
+      "text": "目前沒有未受控項目，仍要核對處置紀錄，補上當時沒有完成的判斷與安排。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false,
+        "riskControlled": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-014"
+    },
+    "v3-a-act3-assessment-014": {
+      "id": "v3-a-act3-assessment-014",
+      "type": "line",
+      "chapter": "act3",
+      "text": "妳後來完成的補救有幫助，我會記下。這能降低影響，但原先的做法還是要檢討。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false,
+        "hasRemediation": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-015"
+    },
+    "v3-a-act3-assessment-015": {
+      "id": "v3-a-act3-assessment-015",
+      "type": "line",
+      "chapter": "act3",
+      "text": "訓練裡還有妳沒讀完的補充內容，我會安排補訓。不確定時可以求助，接續的方式也要說清楚。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false,
+        "hasLearningGap": true
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-016"
+    },
+    "v3-a-act3-assessment-016": {
+      "id": "v3-a-act3-assessment-016",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我會分清楚哪些已經處理、哪些還要接續，不會只寫一句以後注意。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false
+      },
+      "speaker": "陳怡君",
+      "character": "mingda",
+      "next": "v3-a-act3-assessment-017"
+    },
+    "v3-a-act3-assessment-017": {
+      "id": "v3-a-act3-assessment-017",
+      "type": "line",
+      "chapter": "act3",
+      "text": "報告要讓下一個接手的人知道怎麼做。今天討論過，不代表那些事情已經自動完成。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "canPromote": false
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-close"
+    },
+    "v3-a-act3-close": {
+      "id": "v3-a-act3-close",
+      "type": "scene",
+      "chapter": "act3",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "next": "v3-a-act3-close-001"
+    },
+    "v3-a-act3-close-001": {
+      "id": "v3-a-act3-close-001",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我在筆記本另開一頁，把仍需處理的事項分開列出，準備回座位後逐項聯繫負責窗口。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "hasPending": true
+      },
+      "next": "v3-a-act3-close-002"
+    },
+    "v3-a-act3-close-002": {
+      "id": "v3-a-act3-close-002",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我把已完成事項與查核紀錄整理在一起，留下後續接手可以依循的順序。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "hasPending": false
+      },
+      "next": "v3-a-act3-close-003"
+    },
+    "v3-a-act3-close-003": {
+      "id": "v3-a-act3-close-003",
+      "type": "line",
+      "chapter": "act3",
+      "text": "公司這邊也會檢視接收指引、權限預設與交接窗口，需要調整的由我安排。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-close-004"
+    },
+    "v3-a-act3-close-004": {
+      "id": "v3-a-act3-close-004",
+      "type": "line",
+      "chapter": "act3",
+      "text": "還有什麼需要確認的嗎？",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-close-005"
+    },
+    "v3-a-act3-close-005": {
+      "id": "v3-a-act3-close-005",
+      "type": "line",
+      "chapter": "act3",
+      "text": "帶新同事的時候，如果我也不確定，我還是會來問。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "assessment": "promoted"
+      },
+      "speaker": "陳怡君",
+      "character": "mingda",
+      "next": "v3-a-act3-close-006"
+    },
+    "v3-a-act3-close-006": {
+      "id": "v3-a-act3-close-006",
+      "type": "line",
+      "chapter": "act3",
+      "text": "當然。職稱改了，不代表妳得一個人知道所有答案。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "assessment": "promoted"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-close-007"
+    },
+    "v3-a-act3-close-007": {
+      "id": "v3-a-act3-close-007",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我在下個月的頁面做了記號。新的職稱旁邊，也記下我要接起來的工作。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "assessment": "promoted"
+      },
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "character": "mingda",
+      "next": "v3-a-act3-close-008"
+    },
+    "v3-a-act3-close-008": {
+      "id": "v3-a-act3-close-008",
+      "type": "line",
+      "chapter": "act3",
+      "text": "報告交出後，我想再跟您確認一次，改善是不是有做到。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "assessment": "retained"
+      },
+      "speaker": "陳怡君",
+      "character": "mingda",
+      "next": "v3-a-act3-close-009"
+    },
+    "v3-a-act3-close-009": {
+      "id": "v3-a-act3-close-009",
+      "type": "line",
+      "chapter": "act3",
+      "text": "可以。我們會追蹤實際處理，也會看妳之後怎麼接住類似的要求。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "assessment": "retained"
+      },
+      "speaker": "周明達",
+      "character": "mingda",
+      "next": "v3-a-act3-close-010"
+    },
+    "v3-a-act3-close-010": {
+      "id": "v3-a-act3-close-010",
+      "type": "line",
+      "chapter": "act3",
+      "text": "明天下班前交報告。我先把期限寫下來，旁邊留了負責窗口與進度的欄位。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "when": {
+        "assessment": "retained"
+      },
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "character": "mingda",
+      "next": "v3-a-act3-close-011"
+    },
+    "v3-a-act3-close-011": {
+      "id": "v3-a-act3-close-011",
+      "type": "line",
+      "chapter": "act3",
+      "text": "我收好筆記本，向明達點頭，走出會議室。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "character": "mingda",
+      "next": "v3-a-act3-close-012"
+    },
+    "v3-a-act3-close-012": {
+      "id": "v3-a-act3-close-012",
+      "type": "line",
+      "chapter": "act3",
+      "text": "回到座位後，我知道自己下一件要處理的是什麼。",
+      "background": "meeting",
+      "location": "晴川保經小會議室 · 上午",
+      "speaker": "陳怡君",
+      "role": "內心獨白",
+      "character": "mingda",
+      "next": "v3-a-end"
+    },
+    "v3-a-end": {
+      "id": "v3-a-end",
       "type": "end",
-      "chapter": "chapter2",
-      "ending": "preview"
+      "chapter": "act3",
+      "ending": "retained",
+      "endingFlag": "assessment"
     }
   },
   "topics": {
-    "C01": {
-      "label": "專用密碼",
-      "chapter": "chapter1"
+    "D01": {
+      "label": "個人資料與就醫紀錄",
+      "chapter": "act1"
     },
-    "C02": {
-      "label": "密碼管理工具",
-      "chapter": "chapter1"
-    },
-    "C04": {
-      "label": "多因素驗證",
-      "chapter": "chapter1"
-    },
-    "C03": {
-      "label": "原本那組",
-      "chapter": "chapter1"
-    },
-    "C05": {
-      "label": "復原信箱",
-      "chapter": "chapter1"
-    },
-    "E01": {
-      "label": "負責的範圍",
-      "chapter": "chapter1"
-    },
-    "D04": {
-      "label": "這次需要的文件",
-      "chapter": "chapter1"
-    },
-    "G01": {
-      "label": "正式來源",
-      "chapter": "chapter1"
+    "D03": {
+      "label": "授權範圍",
+      "chapter": "act1"
     },
     "B03": {
-      "label": "原有聯絡方式",
-      "chapter": "chapter1"
+      "label": "原有聯絡管道查證",
+      "chapter": "act1"
     },
-    "F01": {
-      "label": "HTTPS",
-      "chapter": "chapter1"
+    "C04": {
+      "label": "一次性驗證碼與登入核准通知",
+      "chapter": "act1"
     },
-    "J02": {
-      "label": "分享畫面",
-      "chapter": "chapter1"
+    "D04": {
+      "label": "必要範圍與蒐集時的使用目的",
+      "chapter": "act1"
+    },
+    "E02": {
+      "label": "權限最小化",
+      "chapter": "act1"
     },
     "H01": {
       "label": "通報",
-      "chapter": "chapter1"
-    },
-    "D02": {
-      "label": "用途說明",
-      "chapter": "chapter2"
-    },
-    "D01": {
-      "label": "診斷資料",
-      "chapter": "chapter2"
-    },
-    "D03": {
-      "label": "代為整理",
-      "chapter": "chapter2"
-    },
-    "B01": {
-      "label": "以前認識",
-      "chapter": "chapter2"
-    },
-    "F02": {
-      "label": "外面的網路",
-      "chapter": "chapter2"
-    },
-    "F03": {
-      "label": "旁邊有人",
-      "chapter": "chapter2"
-    },
-    "E02": {
-      "label": "指定收件人",
-      "chapter": "chapter2"
+      "chapter": "act1"
     },
     "B02": {
-      "label": "這封通知",
-      "chapter": "chapter2"
-    },
-    "I01": {
-      "label": "外部工具",
-      "chapter": "chapter2"
-    },
-    "I02": {
-      "label": "事實還是要自己核對",
-      "chapter": "chapter2"
+      "label": "不明連結",
+      "chapter": "act1"
     }
   },
   "starts": [
-    "v2-p-start",
-    "v2-c1-start",
-    "v2-c2-start"
+    "v3-a-act1-start"
   ],
   "initialFlags": {
-    "affection_yijun": 0,
-    "affection_yinghe": 0,
-    "affection_shuheng": 0,
-    "affection_zhiyuan": 0,
+    "roleId": "A",
     "securityScore": 0
   },
   "endings": {
-    "preview": {
-      "name": "第二章・待續",
-      "subtitle": "v2｜序章至第二章",
-      "description": "目前開放內容已讀畢。第三章及後續危機尚未接入；本次學習與相處紀錄已隨進度保存。此處不是 HE／BD 或第六章考核。"
+    "promoted": {
+      "name": "怡君・升職與新的責任",
+      "subtitle": "A 路線完成｜晉升資深業務專員",
+      "description": "明達肯定妳在急件中完成必要查證、通報與適當交付，核定下個月晉升資深業務專員。接下來，妳也將協助新同事熟悉客戶資料保護流程。"
+    },
+    "retained": {
+      "name": "怡君・把缺口補起來",
+      "subtitle": "A 路線完成｜維持現職・繳交檢討報告",
+      "description": "明達依本次實際行動及未完成事項，決定維持現職，要求明天下班前繳交檢討報告。必要處置與客戶接續仍需辦理，報告不取代通報或補救。"
     }
   },
-  "completionRecord": "這是 v2 階段閱讀紀錄，不預判尚未發生的事件，也不作升遷或戀愛結局判定。"
+  "completionRecord": "本次考核依逐項行動、必要事項及風險處理結果判定。補救保留歷史影響，主管評價與回顧不補發學習或積分；未完成事項仍須接續。",
+  "saveKey": "before-the-rain-ends.v3.progress",
+  "titleBackground": "station",
+  "compatibleVersions": [
+    "v3-01",
+    "v3-02",
+    "v3-03"
+  ],
+  "previousPreview": {
+    "chapter": "act1",
+    "endId": "v3-preview-end"
+  },
+  "previousPreviews": {
+    "v3-03": {
+      "chapters": [
+        "act1",
+        "act2"
+      ],
+      "endId": "v3-preview-end"
+    }
+  },
+  "decisions": {
+    "a2-d01": {
+      "id": "a2-d01",
+      "knowledge": "D01",
+      "text": "收到這批文件，妳打算怎麼整理？",
+      "options": [
+        {
+          "id": "protected",
+          "label": "辨識資料內容，留在公司核准的案件空間。",
+          "requires": [
+            "D01"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "辨識個資與醫療內容，沒有增加未核准副本。",
+          "alternative": "依資料內容及公司流程保護，紙本與電子檔都要核對接觸範圍。"
+        },
+        {
+          "id": "ask",
+          "label": "先保留原信件，請映禾協助確認保存方式。",
+          "requires": [],
+          "safe": true,
+          "best": false,
+          "impact": "沒有增加私人副本，但尚未自行完成資料辨識與適當歸檔。",
+          "alternative": "先理解資料類別及保護要求，再依核准流程整理；不確定時可求助。"
+        },
+        {
+          "id": "private",
+          "label": "下載到私人手機，方便走動時繼續處理。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "在私人裝置新增客戶資料副本，需要回報並依流程處理。",
+          "alternative": "使用公司核准的案件空間，不因方便而增加未受管理的副本。"
+        }
+      ]
+    },
+    "a2-d03": {
+      "id": "a2-d03",
+      "knowledge": "D03",
+      "text": "品安想接收完整資料，妳會怎麼回應？",
+      "options": [
+        {
+          "id": "verify",
+          "label": "核對代理及接收範圍，不足部分再依流程確認。",
+          "requires": [
+            "D03"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "區分協助送件與接收資料，保留客戶本人決定及適當確認程序。",
+          "alternative": "查既有紀錄，確認身分、事項、內容與接收方式，不重複索取已有效核對的資料。"
+        },
+        {
+          "id": "refer",
+          "label": "暫不寄送，請她另外找主管，先結束通話。",
+          "requires": [],
+          "safe": true,
+          "best": false,
+          "impact": "沒有直接揭露資料，但缺少明確程序及交接，家屬仍不知道如何接續。",
+          "alternative": "避免超出授權交付，同時說明可行程序、負責窗口與後續安排。"
+        },
+        {
+          "id": "send",
+          "label": "她是女兒又熟悉病情，直接寄到新信箱。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "在接收範圍尚未確認前提供完整診斷資料，需追蹤與責任處理。",
+          "alternative": "親屬關係與熟悉病情不能代替本次接收授權。"
+        }
+      ]
+    },
+    "a2-b02": {
+      "id": "a2-b02",
+      "knowledge": "B02",
+      "text": "這封補件通知，妳打算怎麼處理？",
+      "options": [
+        {
+          "id": "official",
+          "label": "不沿用信中連結，從既有入口查詢案件。",
+          "requires": [
+            "B02"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "未透過可疑連結登入，改由已確認入口核對真實案件狀態。",
+          "alternative": "檢查來源與要求，從既有官方入口處理；HTTPS 或熟悉外觀都不能單獨證明可信。"
+        },
+        {
+          "id": "pause",
+          "label": "先不開啟，將通知留待確認。",
+          "requires": [],
+          "safe": true,
+          "best": false,
+          "impact": "避免立即接觸連結，但尚未完成來源與案件狀態查證。",
+          "alternative": "保留原訊息，再透過既有平台或可信任窗口確認，不只把問題往後放。"
+        },
+        {
+          "id": "open",
+          "label": "只點開看看，不輸入資料。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "已開啟可疑網站，但沒有記錄輸入帳密、下載或安裝；影響仍須區分查核。",
+          "alternative": "不要靠開啟來試真假；若已開啟，回報實際操作，不誇大也不隱瞞。"
+        },
+        {
+          "id": "login",
+          "label": "看起來是合作平台，輸入工作帳密查看。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "工作帳密已輸入可疑頁面，帳號存取與可能影響需要立即處理。",
+          "alternative": "從可信任入口處理帳號並向指定窗口回報，不能只關閉頁面就認定安全。"
+        }
+      ]
+    },
+    "a2-h01": {
+      "id": "a2-h01",
+      "knowledge": "H01",
+      "text": "遇到這些疑慮，妳要如何回報？",
+      "options": [
+        {
+          "id": "complete",
+          "label": "立即如實通報經過、操作及未知事項，依指示接續。",
+          "requires": [
+            "H01"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "在首次疑慮階段提供可接續的事實，並依指示處理當時已知的副本、交付或帳號問題。",
+          "alternative": "及早透過指定窗口說明已做操作、涉及資料與未知事項；後續新資訊還需追加。"
+        },
+        {
+          "id": "brief",
+          "label": "先說收到奇怪通知，暫時沒有交代其他操作。",
+          "requires": [],
+          "safe": true,
+          "best": false,
+          "impact": "已提出疑慮，但資訊不足，先前操作與資料影響尚無法完整接續。",
+          "alternative": "補上時間、內容、做過的操作、涉及資料及未知事項，不只說系統怪怪的。"
+        },
+        {
+          "id": "wait",
+          "label": "等確認真的出事，再找映禾。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "把查明結果當成通報前提，延後了適當人員介入的機會。",
+          "alternative": "有疑慮即可依公司流程回報，不必自行證明已發生外洩。"
+        }
+      ]
+    },
+    "a2-b03": {
+      "id": "a2-b03",
+      "knowledge": "B03",
+      "text": "面對這段像主管的語音，妳會怎麼做？",
+      "options": [
+        {
+          "id": "callback",
+          "label": "用公司原有聯絡方式確認本人與要求內容。",
+          "requires": [
+            "B03"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "以獨立可信任管道確認要求，未依陌生訊息交付案件資料。",
+          "alternative": "查證對象與要求都要確認，不在同一可疑來源反覆詢問。"
+        },
+        {
+          "id": "hold",
+          "label": "先不寄資料，等主管有空再問。",
+          "requires": [],
+          "safe": true,
+          "best": false,
+          "impact": "未立即提供資料，但尚未完成獨立查證與明確交接。",
+          "alternative": "使用既有聯絡方式確認要求，並安排可接續的處理，而非只等待。"
+        },
+        {
+          "id": "follow",
+          "label": "照語音指示，把案件聯絡資料寄到新信箱。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "未獨立確認臨時要求，就將案件聯絡資料交到新信箱，需要查明接收對象與影響。",
+          "alternative": "熟悉聲音與案件細節不能取代查證，先確認再交付。"
+        }
+      ]
+    },
+    "a2-c04": {
+      "id": "a2-c04",
+      "knowledge": "C04",
+      "text": "對方要求完成驗證，妳會如何處理？",
+      "options": [
+        {
+          "id": "refuse",
+          "label": "拒絕提供或核准，從既有資訊窗口確認並追加回報。",
+          "requires": [
+            "C04"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "沒有替來電者完成驗證，並將這次復原要求交由正式窗口處理帳號風險。",
+          "alternative": "只完成自行發起且已確認的正式驗證；新聯繫與已做操作仍須回報。"
+        },
+        {
+          "id": "dismiss",
+          "label": "拒絕這次通知，但先不確認或回報。",
+          "requires": [],
+          "safe": true,
+          "best": false,
+          "impact": "攔下這次核准，來源與其他帳號風險仍待確認。",
+          "alternative": "拒絕之後，從正式窗口回報並確認帳號，不把通知消失當成完成處理。"
+        },
+        {
+          "id": "code",
+          "label": "不按核准，改把驗證器代碼讀給對方。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "驗證資訊已交付來電者，復原或存取是否完成仍須查核。",
+          "alternative": "不提供驗證碼，也不以其他驗證方式替陌生要求完成操作。"
+        },
+        {
+          "id": "approve",
+          "label": "依對方要求核准帳號復原通知。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "核准了非本人發起的復原要求，帳號權限及後續操作需要查核。",
+          "alternative": "核准通知本身也是授權，不因沒有說出數字就沒有風險。"
+        }
+      ]
+    },
+    "a2-d04": {
+      "id": "a2-d04",
+      "knowledge": "D04",
+      "text": "合作單位想把資料用於其他服務，妳會如何回覆？",
+      "options": [
+        {
+          "id": "limit",
+          "label": "先確認新用途依據與必要範圍，原案照核准流程進行。",
+          "requires": [
+            "D04"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "分開處理原申請與新增用途，未因合作關係就提供整包資料。",
+          "alternative": "用途與必要範圍都要確認；新增用途交權責流程處理，不無故阻斷原服務。"
+        },
+        {
+          "id": "stop",
+          "label": "全部先不要辦，請客戶之後再聯絡。",
+          "requires": [],
+          "safe": true,
+          "best": false,
+          "impact": "沒有新增揭露，但把原案件也一起擱置，缺少可行接續安排。",
+          "alternative": "將新增用途與原案件分開，說明負責窗口和後續，不只一律停止服務。"
+        },
+        {
+          "id": "provide",
+          "label": "既然是合作單位，就提供聯絡資料與診斷文件。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "在新增用途及必要範圍尚未確認前提供資料，需要由權責窗口追蹤。",
+          "alternative": "一般資料條款與合作身分不代表所有後續用途都已取得適當依據。"
+        }
+      ]
+    },
+    "a2-e02": {
+      "id": "a2-e02",
+      "knowledge": "E02",
+      "text": "這次必要文件的共用設定，妳打算怎麼安排？",
+      "options": [
+        {
+          "id": "scoped",
+          "label": "指定必要檔案與收件人，依最低權限交付或送核。",
+          "requires": [
+            "E02"
+          ],
+          "safe": true,
+          "best": true,
+          "impact": "限定必要檔案、指定對象與操作範圍；帳號尚待確認時先保留草稿，不搶先送出。",
+          "alternative": "確認檔案、對象及檢視／編輯需要，依流程安排適用期限與交付時機。"
+        },
+        {
+          "id": "folder",
+          "label": "指定收件人，但開放整個案件資料夾供編輯。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "收件人雖指定，檔案與編輯範圍仍超出本次必要需求。",
+          "alternative": "確認資料夾權限沿用，只交付必要文件與最低必要操作權限。"
+        },
+        {
+          "id": "link",
+          "label": "設成知道連結的任何人可檢視，方便收件。",
+          "requires": [],
+          "safe": false,
+          "best": false,
+          "impact": "設定為持有連結即可開啟，增加非預期接觸可能；是否已發布依帳號與交付狀態區分。",
+          "alternative": "連結難猜與短期限不能取代收件人限制，應指定有權接觸的人。"
+        }
+      ]
+    }
+  },
+  "roles": [
+    {
+      "id": "A",
+      "name": "陳怡君",
+      "job": "第一線保險經紀業務",
+      "description": "到職第一年，需要接受客戶個資保護相關的訓練，並實際面對客戶的需求與急件。",
+      "portrait": "selectYijun",
+      "start": "v3-a-act1-start",
+      "available": true
+    },
+    {
+      "id": "zhiyuan",
+      "name": "沈知遠",
+      "job": "合作平台服務與營運協調專員",
+      "description": "往返公司與合作平台，協調服務需求，確認聯繫窗口與工作交接。",
+      "portrait": "selectZhiyuan",
+      "available": false
+    },
+    {
+      "id": "yinghe",
+      "name": "許映禾",
+      "job": "資訊與行政管理專員",
+      "description": "管理公司資訊與行政流程，協助同事釐清問題，維護資料與系統的安全。",
+      "portrait": "selectYinghe",
+      "available": false
+    },
+    {
+      "id": "shuheng",
+      "name": "葉書衡",
+      "job": "作業與覆核專員",
+      "description": "熟悉文件與交接流程，重視資料來源、版本一致性，以及每項作業的依據。",
+      "portrait": "selectShuheng",
+      "available": false
+    }
+  ]
 };if(typeof module!=="undefined"&&module.exports)module.exports=data;else root.VN_STORY_SCENES=data;})(typeof globalThis!=="undefined"?globalThis:this);

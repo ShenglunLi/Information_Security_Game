@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#182c3c"><meta name="description" content="雨停之前，請先確認——關於信任與資安的職場視覺小說。">
+<meta name="theme-color" content="#182c3c"><meta name="description" content="雨停之前，請先確認——關於信任與資安的職場互動故事。">
 <title>雨停之前，請先確認</title>
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/yijun-flower-16-v2.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/yijun-flower-32-v2.png">
@@ -16,17 +16,49 @@
 <main id="game" class="game" aria-label="雨停之前，請先確認">
 <img id="background" class="background" src="assets/backgrounds/bg_prologue_station_rain_morning_v04.png" alt="">
 <div class="scene-shade" aria-hidden="true"></div><div class="frame-line" aria-hidden="true"></div>
-<section id="title-screen" class="title-screen">
+<section id="title-screen" class="title-screen" aria-label="起始畫面">
   <div class="title-content">
     <span class="chapter-overline"><span class="gold-line"></span> 那些交到我們手上的明天</span>
-    <h1>雨停之前，<br><span>請先確認</span><span class="title-dot">。</span></h1>
+    <h1>雨停之前<br>請先確認</h1>
     <p class="title-description">有人把一份文件交給你。<br>也有人，把往後的日子交給你。</p>
     <div class="title-actions">
-      <button id="start-button" class="primary-button">開始新遊戲</button>
-      <button id="continue-button" class="text-button" disabled>繼續上次進度</button>
+      <button id="start-button" class="primary-button">開始遊戲</button>
+      <button id="continue-button" class="text-button" disabled>繼續遊戲</button>
     </div>
     <p id="save-status" class="save-status" role="status">尚無儲存進度</p>
+    <p class="fullscreen-hint">電腦版建議按 F11 進入全螢幕，提升遊戲體驗。</p>
     <label class="interaction-hint-setting"><input id="interaction-hints" type="checkbox"> 顯示對話互動提示</label>
+  </div>
+</section>
+<section id="role-section" class="role-select-screen" role="dialog" aria-modal="true" aria-labelledby="role-title" aria-describedby="role-selection-help" hidden>
+  <header class="role-select-header">
+    <button id="role-close" class="text-button">返回起始畫面</button>
+    <p id="role-selection-help" class="sr-only">方向鍵 ← → 或兩側箭頭切換</p>
+    <details class="controls-guide"><summary id="role-guide-toggle">操作說明</summary><p>選角時使用左右方向鍵或兩側箭頭切換人物。故事中以點擊、空白鍵、Enter 或右方向鍵推進，左方向鍵回溯。部分對話文字可點選提問，也可用 Tab 聚焦後按 Enter。提示可在起始畫面開啟。讀完補充內容才記錄完成。Ctrl 連續推進會停在提問入口，Escape 返回。</p></details>
+  </header>
+  <div class="role-stage" role="group" aria-roledescription="人物輪播" aria-label="人物立繪">
+    <button id="role-preview-prev" class="role-neighbor role-neighbor-prev" tabindex="-1" aria-label="切換上一位">
+      <img id="role-preview-prev-image" class="role-preview-image" alt="" draggable="false" hidden>
+      <span id="role-preview-prev-silhouette" class="role-silhouette" aria-hidden="true"></span>
+    </button>
+    <img id="role-portrait" class="role-main-portrait" alt="" draggable="false" hidden>
+    <span id="role-silhouette" class="role-silhouette role-main-silhouette" aria-hidden="true" hidden></span>
+    <button id="role-preview-next" class="role-neighbor role-neighbor-next" tabindex="-1" aria-label="切換下一位">
+      <img id="role-preview-next-image" class="role-preview-image" alt="" draggable="false" hidden>
+      <span id="role-preview-next-silhouette" class="role-silhouette" aria-hidden="true"></span>
+    </button>
+    <button id="role-prev" class="role-arrow role-arrow-prev" aria-label="上一位人物"><img src="assets/icons/chevron_left.svg" alt="" draggable="false"></button>
+    <button id="role-next" class="role-arrow role-arrow-next" aria-label="下一位人物"><img src="assets/icons/chevron_right.svg" alt="" draggable="false"></button>
+  </div>
+  <div class="role-select-bottom">
+    <h2 id="role-title" class="role-selection-title">請選擇你的角色</h2>
+    <article class="role-biography" aria-live="polite" aria-atomic="true">
+      <h3 id="role-name"></h3>
+      <p id="role-job" class="role-job"></p>
+      <p id="role-description" class="role-description"></p>
+    </article>
+    <p id="role-selection-status" class="sr-only" role="status"></p>
+    <button id="role-confirm" class="primary-button" aria-describedby="role-selection-status">選擇這位人物</button>
   </div>
 </section>
 <section id="play-screen" class="play-screen" hidden>
@@ -34,9 +66,8 @@
     <button id="home-button" class="brand-button" aria-label="返回標題">雨停之前<span>，請先確認</span></button>
     <div class="scene-info"><span id="chapter-label"></span></div>
     <button id="controls-home" class="header-home">返回標題 ↗</button>
-    <span class="trial-badge">V2 · 序章至第二章</span>
   </header>
-  <p id="opening-hint" class="opening-hint" role="status" hidden>點擊畫面或按空白鍵繼續</p>
+  <p id="opening-hint" class="opening-hint" role="status" hidden>點擊或按空白鍵繼續；對話中的部分文字可提問。</p>
   <div class="character-stage" aria-hidden="true"><div id="character-wrap" class="character-wrap"><img id="character" class="character" alt="" draggable="false"></div></div>
   <section id="dialogue" class="dialogue" aria-label="劇情對話" hidden>
     <div id="dialogue-heading" class="dialogue-heading"><span id="speaker" class="speaker"></span></div>
@@ -50,14 +81,14 @@
     <div class="choice-footer"><button id="choice-log" class="log-button" aria-haspopup="dialog" aria-controls="log-dialog">Log</button></div>
   </section>
   <section id="ending" class="ending" hidden>
-    <span class="eyebrow">TO BE CONTINUED</span><h2 id="ending-title"></h2>
+    <span id="ending-overline" class="eyebrow">遊玩回顧</span><h2 id="ending-title"></h2>
     <p id="ending-subtitle"></p><p id="ending-description"></p>
     <div class="ending-divider"></div><p id="ending-record" class="ending-record" aria-live="polite"></p>
     <details class="ending-review" open><summary>本次遊玩回顧</summary><div id="ending-summary"></div></details>
     <button id="ending-reconsider" class="text-button" hidden>回到選項五，補上完整說明</button>
-    <div class="ending-actions"><button id="replay-button" class="primary-button">重新開始故事 <span aria-hidden="true">↻</span></button><button id="ending-home" class="text-button">回到標題</button></div>
+    <div class="ending-actions"><button id="replay-button" class="primary-button">重新選擇人物 <span aria-hidden="true">↻</span></button><button id="ending-home" class="text-button">回到起始畫面</button></div>
     <button id="ending-log" class="text-button" aria-haspopup="dialog" aria-controls="log-dialog">Log</button>
-    <small class="ending-note">進度會自動保留於此瀏覽器；開始新遊戲會覆寫上次進度。</small>
+    <small class="ending-note">進度保留於此瀏覽器。選擇人物不會清除進度；按下開始才覆寫本版進度。</small>
   </section>
 </section>
 <dialog id="log-dialog" class="log-dialog" aria-labelledby="log-title">

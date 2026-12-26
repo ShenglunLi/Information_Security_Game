@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 import {readFile,access} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {execFileSync} from 'node:child_process';
 import {createAppServer} from '../server.mjs';
-const require=createRequire(import.meta.url), story=require('../src/story.js'), engine=require('../src/engine.js').createEngine(story);
+import {v2Story as story} from './v2-fixture.mjs';
+const require=createRequire(import.meta.url), engine=require('../src/engine.js').createEngine(story);
 function run(picks=[0,0,0,0],learn=false,start=story.starts[0]){
  let state=engine.start(start),choices=0;const visited=[];
  for(let i=0;i<1200;i++){
@@ -17,9 +17,7 @@ function run(picks=[0,0,0,0],learn=false,start=story.starts[0]){
  throw Error('流程未結束');
 }
 test('v2 主稿同步可重現，v1 封存逐檔相符',async()=>{
- const before=await readFile(new URL('../src/story-scenes.js',import.meta.url));
- execFileSync(process.execPath,['scripts/build-story-content.cjs']);
- assert.deepEqual(await readFile(new URL('../src/story-scenes.js',import.meta.url)),before);
+ assert.equal(JSON.stringify(require('../scripts/build-story-content.cjs').compile('v2')),JSON.stringify(story));
  const inv=JSON.parse(await readFile(new URL('../archive/v1/inventory.json',import.meta.url)));
  for(const f of inv.files){const buf=await readFile(new URL('../archive/v1/'+f.file,import.meta.url));assert.equal(createHash('sha256').update(buf).digest('hex'),f.sha256,f.file);}
  assert.equal(story.version,'v2-02');assert.equal(story.starts.length,3);

@@ -5,13 +5,13 @@ import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const story = require('../src/story.js');
+const defaultStory = require('../src/story.js');
 const { createEngine } = require('../src/engine.js');
 const source = await readFile(new URL('../src/app.js', import.meta.url), 'utf8');
 const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 
 // Minimal DOM host for interaction checks, without controlling the user's browser.
-export function createApp({ reducedMotion = true, storage = new Map(), blocked = false } = {}) {
+export function createApp({ reducedMotion = true, storage = new Map(), blocked = false, story = defaultStory } = {}) {
   const timeouts = new Map();
   const intervals = new Map();
   const windowEvents = {};
@@ -28,6 +28,7 @@ export function createApp({ reducedMotion = true, storage = new Map(), blocked =
     get textContent() { return (this.text || '') + this.children.map(child => child.textContent).join(''); }
     get childElementCount() { return this.children.length; }
     set src(value) { this.attributes.src = value; }
+    get src() { return this.attributes.src; }
     getAttribute(name) { return this.attributes[name]; }
     setAttribute(name, value) { this.attributes[name] = value; }
     removeAttribute(name) { delete this.attributes[name]; }
@@ -63,8 +64,8 @@ export function createApp({ reducedMotion = true, storage = new Map(), blocked =
   return {
     storage,
     startAt(startId) {
-      storage.set('before-the-rain-ends.v2.progress',JSON.stringify({version:story.version,state:createEngine(story).start(startId)}));
-      Object.assign(this,createApp({reducedMotion,storage,blocked}));
+      storage.set(story.saveKey,JSON.stringify({version:story.version,state:createEngine(story).start(startId)}));
+      Object.assign(this,createApp({reducedMotion,storage,blocked,story}));
       this.get('continue-button').click();
     },
     get: id => document.getElementById(id),
