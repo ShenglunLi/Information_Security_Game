@@ -1,0 +1,830 @@
+[
+  {
+    "original": "archive/v1/雨停之前，請先確認_第一版腳本.md",
+    "sha256": "6ca1075247e988c74941bb810cb49984b3f2d3127c5dec6cf822d492551d9f30"
+  },
+  {
+    "original": "archive/v1/封存說明.md",
+    "sha256": "2d63182c1b9c41512a7dda073fcd3893da78e9350cea9dcaf174b9a2f688e22f"
+  },
+  {
+    "original": "archive/v1/index.html",
+    "sha256": "09435d501178606d4f5c433691c455fbc12cf9a589694e3cb51bb4b978b8d166"
+  },
+  {
+    "original": "archive/v1/inventory.json",
+    "sha256": "122f47de2e9ac89ba09a958e9ad27262156732efeade4c3147172bfe9c5135c6"
+  },
+  {
+    "original": "archive/v1/package.json",
+    "sha256": "28cf9fa7686ed4b652e690e8a833178700880c9d18b66cabc3073d48a5168ff7"
+  },
+  {
+    "original": "archive/v1/README.md",
+    "sha256": "b74541a18e4bccd81f6343865ebdee504b9b6d662e8d9fa4b2448bcf1a7fbbe6"
+  },
+  {
+    "original": "archive/v1/server.mjs",
+    "sha256": "7ec4fcf795c197d5b920f77955b1baf6ae856bace3d39aaa82c16d602ba432ac"
+  },
+  {
+    "original": "archive/v1/docs/story/完整六幕_分支流程圖.mmd",
+    "sha256": "7268741ca5c63af52d5480200dc3c0e0c5dd271d8b47244ea68bfc563d4b9ecd"
+  },
+  {
+    "original": "archive/v1/docs/story/完整六幕_分支規劃.json",
+    "sha256": "919f6d483dca47669e044083c5ebe140d9f16fc709cec00c28ed5dfd0ae4968d"
+  },
+  {
+    "original": "archive/v1/docs/story/完整六幕_分支規劃說明.md",
+    "sha256": "51a1a64d8c0cb011181809ce7e76d4dc47c17a11830ce5af950fd3ec2b274917"
+  },
+  {
+    "original": "archive/v1/docs/story/第一幕_安全問答.md",
+    "sha256": "ea5780c2f6176a5a2fb7fdce5cfa324cc4a87e5130577638b95660bb5f4e72e4"
+  },
+  {
+    "original": "archive/v1/docs/story/腳本修改指南.md",
+    "sha256": "abf224bd39de2cccbb8c62a31e00d95b0212389aefe897d40520e24a54c51319"
+  },
+  {
+    "original": "archive/v1/docs/story/劇情分支_編輯稿.md",
+    "sha256": "2f7dc113a4a123f8f735ee9d96694824922a4597bc4b8e9fe70eb6764b0da5fa"
+  },
+  {
+    "original": "archive/v1/docs/story/劇情分支流程圖.mmd",
+    "sha256": "9a6f48acbbfbdf4503b91c3499b24888cc33315a23e1ed2a5e241931128f7bb8"
+  },
+  {
+    "original": "archive/v1/docs/story/figjam-node-map.json",
+    "sha256": "1a056bde42c7f92fbf489ac8a659d1459242e464b0ebfd8d08284be79ac55ad9"
+  },
+  {
+    "original": "archive/v1/scripts/build-story-content.cjs",
+    "sha256": "32146cc7bac4e2e530156856004297bd04024e848b7de06079493d630bde724e"
+  },
+  {
+    "original": "archive/v1/src/app.js",
+    "sha256": "33bd2983cc534d1a276fda448d737513c7e8f24ffc97c290a41fdcfbad419156"
+  },
+  {
+    "original": "archive/v1/src/engine.js",
+    "sha256": "416de558826ba9c895a41a207bcfb2b2fcb7e501c370148a253d3ab8207429f0"
+  },
+  {
+    "original": "archive/v1/src/story-scenes.js",
+    "sha256": "b27af53a44047a56bafa296730c29e2b6c96fcb6a40c1b55a8af854a26d39ede"
+  },
+  {
+    "original": "archive/v1/src/story.js",
+    "sha256": "39c9474d27e087b1465a75f8518ccfdcd42fd58e3374544c1acf935598487f8c"
+  },
+  {
+    "original": "archive/v1/styles/game.css",
+    "sha256": "b0ba46b4501fbc406d534b1b0321a0cea65bf06d0819918c1828f9001847f194"
+  },
+  {
+    "original": "archive/v1/tests/app.test.mjs",
+    "sha256": "1269e74c3ab9858f3ca34998314c709028fac39815d56a0c0bff4acf24ba43f8"
+  },
+  {
+    "original": "archive/v1/tests/full-story.test.mjs",
+    "sha256": "eed9e645a800e1f90736926413fea5213ac5deca46774c3376f88d907e14d2d9"
+  },
+  {
+    "original": "archive/v1/tests/game.test.mjs",
+    "sha256": "06ea27357a1ae6915fc511a92b093dbd079d283782677f1c136340905d29eaa3"
+  },
+  {
+    "original": "assets/backgrounds/bg_act01_office_morning_v01.png",
+    "sha256": "840de9385485f69f70019aaed9a2431c7e57fc6bd774bc7a7a5eb7af74d4956c"
+  },
+  {
+    "original": "assets/backgrounds/bg_act03_breakfast_shop_rain_afternoon_v03.png",
+    "sha256": "5e3a154f50d62831cb3cdcf70d4309f38b00dc4189028cacb6317567d7323397"
+  },
+  {
+    "original": "assets/backgrounds/bg_act03_breakfast_shop_rain_afternoon_v04.png",
+    "sha256": "d7fd70c91e7cd4efe998fc19dbb0b73c5339ebd23edc9f1d5090464528012f7e"
+  },
+  {
+    "original": "assets/backgrounds/bg_act03_breakfast_shop_rain_afternoon_v05.png",
+    "sha256": "3a1ea74e87342c537c115ff85e9477842a271c4c6d431a8872ad3b9a11ca20d4"
+  },
+  {
+    "original": "assets/backgrounds/bg_act04_arcade_rain_afternoon_v01.png",
+    "sha256": "51de5c8d5e62cb79e29db045da8ae2807c266972d2eb452645a6c780f809f4ec"
+  },
+  {
+    "original": "assets/backgrounds/bg_act04_bus_rain_afternoon_v01.png",
+    "sha256": "97fca38c5667c99cbc438f21c7ed74710ad49b9f41f68867a84ea3d04465779f"
+  },
+  {
+    "original": "assets/backgrounds/bg_act04_bus_rain_afternoon_v02.png",
+    "sha256": "41c879be79d13961c48d8fc448ed185656e69dfe5f35fca3090607b2cdb49a49"
+  },
+  {
+    "original": "assets/backgrounds/bg_act06_meeting_room_review_v01.png",
+    "sha256": "1d23d6b94704c72e626dc782ca5586abca738b2f83327b28db7a168092fd7ff8"
+  },
+  {
+    "original": "assets/backgrounds/bg_ending01_breakfast_shop_sunny_v01.png",
+    "sha256": "cc9b57b0e7b286b48b8b2b594a480bec1f7debacc0866c36a8bbe17bdefded03"
+  },
+  {
+    "original": "assets/backgrounds/bg_ending01_breakfast_shop_sunny_v02.png",
+    "sha256": "b70e51c62973dae6383cdecfbf6d8595c9dfbc5a745621f55639fc60e3eb8933"
+  },
+  {
+    "original": "assets/backgrounds/bg_ending03_meeting_room_empty_v01.png",
+    "sha256": "02b44e1d278379231efb06448d8b6d9673c6e3de82e8f13520e1b3f7e7e9d4e4"
+  },
+  {
+    "original": "assets/backgrounds/bg_prologue_station_rain_morning_v01.png",
+    "sha256": "c8f749fd854cde870b4b500f320aad92eef5b96b88f15a9933eb4895c98da879"
+  },
+  {
+    "original": "assets/backgrounds/bg_prologue_station_rain_morning_v02.png",
+    "sha256": "bea4b3e14001f4ff1d4431a8f75d27e1db7fa9497b34621de83c64bb13634bb0"
+  },
+  {
+    "original": "assets/backgrounds/bg_prologue_station_rain_morning_v04.png",
+    "sha256": "238be70857d010ede7fda902da7c0d6551436acdcdcfb960b467b57f28512977"
+  },
+  {
+    "original": "assets/backgrounds/bg-act05-office-evening-v01.png",
+    "sha256": "e2a50f4a646cb031889ec17d14f67ab8ff68ba1f78c015b39abb0fd174806d03"
+  },
+  {
+    "original": "assets/backgrounds/bg-ending02-office-cloudy-v01.png",
+    "sha256": "5139cc1023719409d13f6c887756a66c642da904dfc9df5a286c2208b7c547bd"
+  },
+  {
+    "original": "assets/backgrounds/bg-ending03-office-midnight-v01.png",
+    "sha256": "68a2c333f004e50f058162a1f2795046fb06f360325dd8f5c70068aef466cf37"
+  },
+  {
+    "original": "assets/backgrounds/bg-ending03-office-midnight-v02.png",
+    "sha256": "0306c2343e0a971a7e75178a981dfa7a6aeeb0dd2c6e934339115daabb5d3c44"
+  },
+  {
+    "original": "assets/backgrounds/inventory.json",
+    "sha256": "7916f710f9623261c67e49f230a5287c5ec149cfbd9ea350a866174e11d45aeb"
+  },
+  {
+    "original": "assets/backgrounds/manifest.json",
+    "sha256": "b3eae31d47548746df005afe6b6d40c1350d40c10452d9f5e9a3b8776b4fe307"
+  },
+  {
+    "original": "assets/backgrounds/preview.html",
+    "sha256": "534ddd96f23f189d01285a1bf82abcbce3670efabf4e7e6804b21f2caf91252d"
+  },
+  {
+    "original": "assets/backgrounds/README.md",
+    "sha256": "d02964494cefeec81a8379d024223b58648e68d3fdb4d2184f6478be8e146b5a"
+  },
+  {
+    "original": "assets/backgrounds/responsive-backgrounds.css",
+    "sha256": "6af2440d289011aa4c942ebfe5a090642ef0b0a74b528dec3a827b7f7431b057"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_act03_breakfast_shop_rain_afternoon_v03.prompt.md",
+    "sha256": "d15bc5cd10a33d49b7581bfa358ba62948fe68d44e99bc564038323b72f43b74"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_act03_breakfast_shop_rain_afternoon_v04.prompt.md",
+    "sha256": "15cd0f1fdb01fe2378b4201d53ed3fd4796496c78633420228012be9ad9d2c65"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_act03_breakfast_shop_rain_afternoon_v05.prompt.md",
+    "sha256": "ebbc2a5cfcf5e68b167938edb3a4518bf8fd8feb74d6e14dfee6d28cbff767b5"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_act04_arcade_rain_afternoon_v01.prompt.md",
+    "sha256": "158f31f1787bae42b8741384d9e06331541414fea00091e674e92ec6950821de"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_act04_bus_rain_afternoon_v01.prompt.md",
+    "sha256": "892c82df83a4fa9d692b5ca6e094973361f6f6ea8d0d787ca05c61b2c356141c"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_act06_meeting_room_review_v01.prompt.md",
+    "sha256": "c81d80ec3a5192c24b4409c368d86bcfbee22a35afbe23c3c8015e000042681f"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_ending01_breakfast_shop_sunny_v01.prompt.md",
+    "sha256": "d17f991bce921060a9d3b24967d074bd3eff3f48bb40952a0ca97b933d9d1d01"
+  },
+  {
+    "original": "assets/backgrounds/prompts/bg_ending03_meeting_room_empty_v01.prompt.md",
+    "sha256": "36e5ade9052573d857cb8c448cddc21b4712e67300bc964d098398cec5f8c855"
+  },
+  {
+    "original": "assets/backgrounds/prompts/generation-prompts.md",
+    "sha256": "36e083416106158f93b4dfebccfcd8a83ca0d8c8c3457658cf5031708a1eee82"
+  },
+  {
+    "original": "assets/backgrounds/prompts/README.md",
+    "sha256": "f0e493701111089b03971236156bcbd575bbbeeed3f2d0df87d50130db7a6556"
+  },
+  {
+    "original": "assets/backgrounds/references/breakfast_shop_storefront_reference.png",
+    "sha256": "9a7aa9074ae0aecd200d3465c9aac4e04978fee87e4dd108e7b60f5487a4c148"
+  },
+  {
+    "original": "assets/backgrounds/references/bus_interior_reference.png",
+    "sha256": "74d43fde2031e045d7ed9b00349e267285fc56d0649180434d0174124f8e9aa0"
+  },
+  {
+    "original": "assets/backgrounds/references/station_layout_reference.png",
+    "sha256": "67932fe362f578a7933cdf72270b36ca312c87e293269096c7d94424facccfb8"
+  },
+  {
+    "original": "assets/characters/README.md",
+    "sha256": "284e71727796b8f1865fb9c27ca605bb886baac6ae37559e6d2c651a47eb66fb"
+  },
+  {
+    "original": "assets/characters/chen_rongchang/manifest.json",
+    "sha256": "4e7bb439586da40f1c5971889c720a964354e6fd249cbc5b222d6df9bf7a1f46"
+  },
+  {
+    "original": "assets/characters/chen_rongchang/README.md",
+    "sha256": "a42e1e607d795468264c631a48361dc3c9bfafb08c54ad9d47e2acd93bbd5b1f"
+  },
+  {
+    "original": "assets/characters/chen_rongchang/rongchang_01_folder_smile_v01.png",
+    "sha256": "de38b936e421ccd80cda71c0c2ac89be5913306ae27389fc6537923baa25d540"
+  },
+  {
+    "original": "assets/characters/chen_rongchang/prompts/README.md",
+    "sha256": "9116ed60b27a83a1f75f8cabed43b8d4fab6469a320e71199a26e56ae562153a"
+  },
+  {
+    "original": "assets/characters/chen_yijun/gallery.html",
+    "sha256": "2fd73eb4a00b38d37cfe356af314a0091f3badd78ca6ac8417f019a7c0be5ce7"
+  },
+  {
+    "original": "assets/characters/chen_yijun/magnific_yijun-08-phone-focused-v01_jUugdPkLD0.png",
+    "sha256": "4d1554886e5063fd8151575426695fea1a085b6d16f82f7634e6c75e35be5422"
+  },
+  {
+    "original": "assets/characters/chen_yijun/manifest.json",
+    "sha256": "f0c12c0f6f25efd5445203db196517875519bde7db637ebb8120d72a026bbdab"
+  },
+  {
+    "original": "assets/characters/chen_yijun/README.md",
+    "sha256": "4fa55d73c1de843d2efaaa5229cc4b88ff6b209478a3f7c6b3f160afe4d5379d"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_02_towel_relieved_v01.png",
+    "sha256": "1c55a97012897753a7616199e37c75fd5fcbaa9db6eda502743b0ea826b2f438"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_03_talk_gentle_v01.png",
+    "sha256": "6e323f955f05b9dd15e041b4992758cd7770d7df4e03cac4fb413bc3bc052a06"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_03_talk_gentle_v02.png",
+    "sha256": "9ddf73489d3883fc7f3cc82f72fa3e5887b8946466666ef8867e77c68cafcc10"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_04_talk_playful_v01.png",
+    "sha256": "dc1290a8c91552cc659fb0aab8b27cfc6c0470576e29b37a83ec40ba6c1d03e1"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_05_talk_focused_v01.png",
+    "sha256": "cf5fb7eab3811a5fdce36d82e2fc8fd19af63ef483f7cf6d46690bc869126b12"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_06_talk_listening_v01.png",
+    "sha256": "3952b5b04da1260daec2dcdd8660f29597bdfc3422250fa3ac50d6554b18f9d2"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_07_talk_disappointed_v01.png",
+    "sha256": "a1d32159a81472db5344737af613b7c84b0783c4fd7780d383d1bb69beaf4457"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_09_phone_concerned_v02.png",
+    "sha256": "ef2bbaf8e3650e55b6fe91f86d28029a65c5fffeb1037db38e42ecfabbf2caee"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_10_umbrella_gentle_v08.png",
+    "sha256": "264af15966924ed3fdc2460a21890e9448dbbef6e2da70f6154e48670134e8fd"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_11_umbrella_regretful_v06.png",
+    "sha256": "aa4cebec180870ff7fdcc2cecc03f3ac76d941559b80f64d7f87edbb42bd68d6"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_12_closed_umbrella_gentle_v02.png",
+    "sha256": "9c2ce4c26a0d5193ac4ca1f651c2104d7cea3d8c395ac174e24a39b540e4f80a"
+  },
+  {
+    "original": "assets/characters/chen_yijun/yijun_act01_welcome_v03.png",
+    "sha256": "d55573646c2328f78580899d06e39f9f3f21aa7a5bb4505c94bbe553cf045f36"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/generation-prompts.md",
+    "sha256": "dc5286f12baf61d5bacada6f21d1ee6cc771a5d34c13a5cac65c4f0323d108d6"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/README.md",
+    "sha256": "337c356ddfc6e996df6ab80b70219a1346184891afca83d24714bffa7097952f"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/umbrella-corrections.prompt.md",
+    "sha256": "53218df3332866aae276847919c10c79cbcf6648d92a6fd1f7548377e5283526"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/umbrella-reference-composite.prompt.md",
+    "sha256": "984b5f5b08ff99a04b009fa00b3ef5f331dad85a19a2f4581dbf5d991a71c243"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/umbrella-tip-axis-corrections.prompt.md",
+    "sha256": "fb389e191cbfbf4075458d35849440d759f7e9fc9a05cab805ffbea07c40c573"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/yijun_09_phone_concerned_v02.prompt.md",
+    "sha256": "71a9f0c786e2c3bad2971802d2de751bda4b01169a46c8ddaaae5e99f9c069db"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/yijun_act01_welcome_v01.prompt.md",
+    "sha256": "b7c834ef2d87358e27eaed2fb6072390d3d507886128848f163664670c465fc7"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/yijun_act01_welcome_v02.prompt.md",
+    "sha256": "5229c47c8ef778ff1959eb92925ba8e9cf7fdb628d8234b1020c8aaeb33949a2"
+  },
+  {
+    "original": "assets/characters/chen_yijun/prompts/yijun_act01_welcome_v03.prompt.md",
+    "sha256": "0e6387ab427f271a53e7618a917541f94a3eca53fdfe214f9b6255b6a67f36c6"
+  },
+  {
+    "original": "assets/characters/shen_zhiyuan/manifest.json",
+    "sha256": "c2812ff0575497b812206cb534ce4c8b7617e60008a3d99b8466559facb822f6"
+  },
+  {
+    "original": "assets/characters/shen_zhiyuan/README.md",
+    "sha256": "44cfc699a33f173a0144398549e84d103d2b204fd6f5c0c1ad53779b47e9ec70"
+  },
+  {
+    "original": "assets/characters/shen_zhiyuan/zhiyuan_01_phone_smile_v02.png",
+    "sha256": "368110497c6c38dd1ff1c70c4380e7212be57a7b9fc439572c984f64ccc09ddd"
+  },
+  {
+    "original": "assets/characters/shen_zhiyuan/zhiyuan_01_phone_smile_v03.png",
+    "sha256": "7093dac080a08a65aa77446cd61335b5ac45c3afa9ebb5861f615aa34a08b2a9"
+  },
+  {
+    "original": "assets/characters/shen_zhiyuan/prompts/README.md",
+    "sha256": "6b25d079f5d5d8d598be9fc9c4d2e95d0818f9fd305dbe9e44dfe5be2b665a53"
+  },
+  {
+    "original": "assets/characters/shen_zhiyuan/prompts/zhiyuan_character_design_v01.prompt.md",
+    "sha256": "fd40e6808d3d77d103ae062b127398f74fc0bd71db588958b2e50e864515e9ef"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/gallery.html",
+    "sha256": "bb4fe8d66ceeef37d1f28776c7f9cbdf01d49acacd42e29f8401e380e9e02d21"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/manifest.json",
+    "sha256": "9c231b2270fa7f8b899d5dee5e096752a9c347802fae4be5675547410c2b5964"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/README.md",
+    "sha256": "8312eea7110cee4d7844c38d2a7f81c9caaf0209cdb8b7512a51d8dc11159eca"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_01_explain_v01.png",
+    "sha256": "57e0484caa6306296996fa9020b91c1671c8b29537d25a3ec3e8a2359d67fad4"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_02_point_focused_v01.png",
+    "sha256": "c86a104e777d5e160de8f8ff4960987fdf38f7571ce20e253cc4592337efa5f8"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_03_talk_composed_v01.png",
+    "sha256": "ba21b7e8e26d9f5a6ca679bdea3aaf456578e017f8169a08172700423955b185"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_03_talk_composed_v02.png",
+    "sha256": "c0b84450b5b5be67b784593b46bab2f85a0a9f2cfef41432b859d38edfae25c1"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_04_talk_concerned_v01.png",
+    "sha256": "817d576ba58233c217b165d710af7aa47d779eca4a4eb1f4bd9517386b2425d8"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_05_phone_focused_v01.png",
+    "sha256": "631853b62a073a59c9fd7d3b9dbde7d3c59722b1de3211c449c0da14521b2e58"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_06_phone_regretful_v01.png",
+    "sha256": "1d56e3b17572c0f9d584c22bef1c7ed373c3ae73f8426f888b1ee80c83d9fdbf"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_07_memo_explain_v01.png",
+    "sha256": "fdcee1f530a82fa49d2cc043d3b3e94473d35688b7bcc1414a8fb48c089e2275"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_08_memo_asking_v01.png",
+    "sha256": "5547547ee0ad12869a26bbda73636eaef19c857228c1605c140712f6c8d9d501"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_09_memo_serious_v01.png",
+    "sha256": "434bf381e520b009cfb2fba2089c6982dd2461831f413f87162979c130df3419"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_10_phone_softened_v01.png",
+    "sha256": "ba0004b1d7c5413b3dba8547aace6b7d7499168b715f021d252fdb722a3527d8"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/yinghe_11_phone_gentle_v01.png",
+    "sha256": "cbccc49f7b74c776bc2da28ccdddd9b4743040e5a383ea7464f61eedd675d281"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/prompts/generation-prompts.md",
+    "sha256": "a766611ea0a2f604cd93db422defe14029546d6956608152a2b9be7b3f5c7d67"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/prompts/README.md",
+    "sha256": "7419bfcc9c7827b2cc6ce3885024cbf60300d27cffd9b586ab0bb5d9bb6d2c1b"
+  },
+  {
+    "original": "assets/characters/xu_yinghe/prompts/yinghe_act01_explain_v01.prompt.md",
+    "sha256": "04bb70d8851d6be24aec02eeb5bbf9bab7bf57c24f02ccc8a0e891d2cd7bc303"
+  },
+  {
+    "original": "assets/characters/ye_shuheng/manifest.json",
+    "sha256": "c758fcb5637c5340c09702168d1389be8726777de8a0355cc30ac9ef93bb1515"
+  },
+  {
+    "original": "assets/characters/ye_shuheng/README.md",
+    "sha256": "b408ef440710968e55d5363fbfcb7ad16e203f9eb012b848a2f2bb9655b016e9"
+  },
+  {
+    "original": "assets/characters/ye_shuheng/shuheng_01_folder_smile_v01.png",
+    "sha256": "59698716ddd4ed373445b8bf447cca372f95eb49946b2e397c313d108af64587"
+  },
+  {
+    "original": "assets/characters/ye_shuheng/shuheng_01_folder_smile_v02.png",
+    "sha256": "846d4be23719b5938c1a6693be0ced246fb62dabf332434fda2fbf04e9027a42"
+  },
+  {
+    "original": "assets/characters/ye_shuheng/prompts/README.md",
+    "sha256": "69be317e1101147850792b8054c9f40221604c0280640c974616f54f413fc63a"
+  },
+  {
+    "original": "assets/characters/ye_shuheng/prompts/shuheng_01_folder_smile_v01.prompt.md",
+    "sha256": "145ef133a5dd56694081b4465e05b5c106d158b735aadb56a20cf3b89ffd8b04"
+  },
+  {
+    "original": "assets/characters/zhou_mingda/manifest.json",
+    "sha256": "e6b9a85e64cf2a35170e9c13dcf97f307decd2bce291e5d31b1d5ac4bdd86220"
+  },
+  {
+    "original": "assets/characters/zhou_mingda/mingda_01_mug_smile_v01.png",
+    "sha256": "95f5634eb95614526f85d7e8e74e2e324d64bdb48640c5422e2f32f5d53a1830"
+  },
+  {
+    "original": "assets/characters/zhou_mingda/README.md",
+    "sha256": "fee5345a69990a1d700a386d8be34952d6c74bfb118f45bda00951ff2bf01e83"
+  },
+  {
+    "original": "assets/characters/zhou_mingda/prompts/mingda_01_mug_smile_v01.prompt.md",
+    "sha256": "99bc599f7405fcfca7108cde008f1f2495812c26fb377f43416a14f9301f5266"
+  },
+  {
+    "original": "assets/characters/zhou_mingda/prompts/README.md",
+    "sha256": "17193bcf37d92c37b40095148c5e01b68806a4d2683e4240939a722be1a13b4b"
+  },
+  {
+    "original": "assets/characters/zhou_mingda/prompts/references/mingda_01_pose_reference.png",
+    "sha256": "d20b33e89fd5cb1b6bbe7a225a1076ac7acd87910f88d5eb0cb60ba2a52b407e"
+  },
+  {
+    "original": "assets/icons/chevron_left.svg",
+    "sha256": "27fd7a13a06d2a38309e799bde3f856cdc91c02b6693f5ec03f34815c8f0fb49"
+  },
+  {
+    "original": "assets/icons/chevron_right.svg",
+    "sha256": "f69d3a0f0af974547e632dd865c8413f5cb0ab66594fd3c7f1bbcc476584ed9d"
+  },
+  {
+    "original": "assets/icons/README.md",
+    "sha256": "6379b2110a14262c7c3f1e1810deaa1c0e68e2d2bd53d4823f630632f49baf9a"
+  },
+  {
+    "original": "assets/icons/yijun-flower-16-v2.png",
+    "sha256": "ba9e9755015c6b42c7c6cf0099ca4bd1ef66f1f635f383262d823fb1afd13b33"
+  },
+  {
+    "original": "assets/icons/yijun-flower-16.png",
+    "sha256": "7165163cc5fc5ae319aa80d2412bc45f02b3b835eb320fa5c23045f195623e24"
+  },
+  {
+    "original": "assets/icons/yijun-flower-180-v2.png",
+    "sha256": "f2e68e95d9d4951e6115d7b852ed155328ceb7de87a677d30397e3e4c64fe01b"
+  },
+  {
+    "original": "assets/icons/yijun-flower-180.png",
+    "sha256": "fd9a564789df50a9776c3c16b9e3d2eea42498f590bbdd50c6394cc62360ada7"
+  },
+  {
+    "original": "assets/icons/yijun-flower-192-v2.png",
+    "sha256": "ff6b02efb8a960adf188ad9600d0e51bc6dbcb432017d53588946a7810f4f043"
+  },
+  {
+    "original": "assets/icons/yijun-flower-192.png",
+    "sha256": "31a33aca875540473e7a9c2d42e0ac6e7e91e0dc5ed018059c83e07f11631e65"
+  },
+  {
+    "original": "assets/icons/yijun-flower-32-v2.png",
+    "sha256": "d98ec853d5a85e334191b0551a576006af91b6f45cc3f4f32c43d05c8e8fa48d"
+  },
+  {
+    "original": "assets/icons/yijun-flower-32.png",
+    "sha256": "286e3fce5c5da6ee2348db8daa33f489f6e5a86b0b656529d2e118f42a662973"
+  },
+  {
+    "original": "assets/icons/yijun-flower-48-v2.png",
+    "sha256": "7f23c13dddee555592ada7bb0c42255f17d73606cc27fb26c4d5f77157a6e905"
+  },
+  {
+    "original": "assets/icons/yijun-flower-48.png",
+    "sha256": "17c6d867d351d683d66fda9fd7dbb550debabf552b11403792848f8c9ee64ab3"
+  },
+  {
+    "original": "assets/icons/yijun-flower-source-v2.png",
+    "sha256": "1a6a18d4f181418a8e21f9b303cf5e01a36d0c859e6eaa044f63487bbffdab3a"
+  },
+  {
+    "original": "assets/icons/yijun-flower-source.png",
+    "sha256": "c51792aa751d91506c80b6908103bfdef91cac9467db6dabddae5035fe6a22bc"
+  },
+  {
+    "original": "backup/characters/2026-12-21/inventory.json",
+    "sha256": "919b82805c5fbf0a027cdfaeff7edb7cea655a7f4c774fcbcd7045fec8fa5a3c"
+  },
+  {
+    "original": "backup/characters/2026-12-21/README.md",
+    "sha256": "bbca8a5fbc64529231e023f972c68a31ebf77ca0731e48a6b12b96993cdb6457"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/magnific_yijun-10-umbrella-gentle-v04_79kPsIlJAL.png",
+    "sha256": "904d966b1a52c6b0e417d2682e41769dbbb9ba8575f7e22f1f87fd3db9593324"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_08_phone_focused_v01.png",
+    "sha256": "7d33d15c2f3cbd5dd75c591b82091734b00647f0b74859891c22d54f44cd03b4"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_09_phone_concerned_v01.png",
+    "sha256": "ab7d68155ede716b450eddb3d614d4956a1c3954d08bdcdae36ac5d24147f05f"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_10_umbrella_gentle_v01.png",
+    "sha256": "657982a1cf5e520b0a4115ce87f2bc52963b323ddf29c14f3417b67b814deb02"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_10_umbrella_gentle_v02.png",
+    "sha256": "39f9af5846cad2cd552e91a825fd400fccdd27c35648e28605822b60433fb187"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_10_umbrella_gentle_v03.png",
+    "sha256": "6b477fda4143ff5a5a4afa016033a5b80385e47dc8cf8e0a4d7acb26fc36e691"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_10_umbrella_gentle_v04.png",
+    "sha256": "983579ba4116547a4b3f56b8bcd90e1e01831db65cac80ae6b94dd4c8d06b475"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_10_umbrella_gentle_v05.png",
+    "sha256": "c79762693ddc5bb35b74ed97af5ff13353520b5ac7d8c42ee942d5646a2c895a"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_10_umbrella_gentle_v06.png",
+    "sha256": "631c65f13dba68ad0cfecc4d875c712d7d2e8a2281186bb41b7ce6ff02dd0350"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_10_umbrella_gentle_v07.png",
+    "sha256": "d3bfd05b2b19ca5113e9d22061059e1dab5ff16264d9f7ad6182555aa9a5bb37"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_11_umbrella_regretful_v01.png",
+    "sha256": "2fd6376d3f85fd466dfc3b6676ad6bc6437716a2efb35d12b6fd374d46fec4e3"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_11_umbrella_regretful_v02.png",
+    "sha256": "c62db7f0c7188e3f9003d2ac11d882dd84091226d5e565070cde04fe022e7d8b"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_11_umbrella_regretful_v03.png",
+    "sha256": "fb245e477f2557aa385a9e0b24ecf90443f756cd0d30e2af9c30f438c2020181"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_11_umbrella_regretful_v04.png",
+    "sha256": "93d9ed03fd665b365cd2feef4d83c19de27a0662d73809f32ac366917eddea6b"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_11_umbrella_regretful_v05.png",
+    "sha256": "9d7434721f2449229c8ab387ec9485c85630c27eaab344bcbff70c350609c81e"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_12_closed_umbrella_gentle_v01.png",
+    "sha256": "bc73512e61042cecab1d9de6c79b7d228bd466ee4bc7f882655b68b141df9e4c"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_act01_welcome_v01.png",
+    "sha256": "7a537f20d7066999c1c53ccb465c2b4ab2bb439f8587c17b705b61bcd61eea2a"
+  },
+  {
+    "original": "backup/characters/2026-12-21/chen_yijun/yijun_act01_welcome_v02.png",
+    "sha256": "0b725a7193ce68ff3cd92e90e44f98f4c561e15270c5cfc2cf0d527f70776ad2"
+  },
+  {
+    "original": "docs/progress/2026-12-21-prompt-moves.json",
+    "sha256": "986e3d8f2bf3c104a8b6c1f30dabc1289142d425ff3af0628611ac90467cf62c"
+  },
+  {
+    "original": "docs/progress/2026-12-21.md",
+    "sha256": "b6f094a0091ab542b04f4c586afc98764d3b881ef9536fbc77bba2ea206ef67d"
+  },
+  {
+    "original": "docs/progress/2026-12-22-yinghe-inventory.json",
+    "sha256": "d2b3e960289a0f8a67c1f50a2728e67fdac76ebb1d912493fc9e9d2add5f9705"
+  },
+  {
+    "original": "docs/progress/2026-12-22.md",
+    "sha256": "33d478fbe560eb7e79c8a41e4f2932b13de9646f5721641174cb20c832dc9f97"
+  },
+  {
+    "original": "docs/progress/2026-12-25-v2-handoff.md",
+    "sha256": "2fcb97abf12a2745b090b79e0ef75ae58e752ec569fc4cae6387e125ac23fd2f"
+  },
+  {
+    "original": "docs/progress/2026-12-26-v3-handoff.md",
+    "sha256": "3b55624badeba337f4daa25da8ab537b24c1b9691e46ec6901e8a791761df332"
+  },
+  {
+    "original": "docs/story/人物與結局基礎設定.md",
+    "sha256": "2533b6bb045f11cb3ba73e8bf3b039cbb820160131d077b69d1221c1d426385e"
+  },
+  {
+    "original": "docs/story/三小時擴充_知識點盤點與角色規劃.md",
+    "sha256": "197379f649a084e7933b9ed84edc33e7ff6060b500de8c197102537b48bcd4b0"
+  },
+  {
+    "original": "docs/story/第一至第三章_大綱與互動規劃.md",
+    "sha256": "5839232ebfe31d6b6d91930472ddc2553671325a406dc40cb52dcb7b2d04fe62"
+  },
+  {
+    "original": "docs/story/第五與第六章_整體劇情.md",
+    "sha256": "7552b3a82b4afed1d02850b81247e6b6cc686431cfb465b20fd5e4c85b97d7ed"
+  },
+  {
+    "original": "docs/story/第四章_整體劇情.md",
+    "sha256": "b7d947561dcfc0e497df6653e3e713ad4e33a45a69820e43ce941ad00405524f"
+  },
+  {
+    "original": "docs/story/腳本修改指南.md",
+    "sha256": "39dfff851544e8735b0344ef2efcecc7ed214d00f188811ceacf445756985875"
+  },
+  {
+    "original": "docs/story/劇情重構大綱_四位可攻略角色版.md",
+    "sha256": "6a62ce445f788d0792572eeabe3a9b43e2da3426928497f7a5314b0ba8d5a2d4"
+  },
+  {
+    "original": "docs/story/v2/完整腳本.md",
+    "sha256": "1d15bf928e696984224a9f084909f2f25d517305c2b4b4038d24f78429995dec"
+  },
+  {
+    "original": "docs/story/v3/成果與成就說明.md",
+    "sha256": "3dd21c4e94cd3cebdf8953f45dad8a47deeff877ac8e270f1d5c6a22646910c9"
+  },
+  {
+    "original": "docs/story/v3/完整腳本.md",
+    "sha256": "b8ba221ad95fef4c026ba47d238b5a7ef050e426a5c6c57d4725a769ea12c4fe"
+  },
+  {
+    "original": "docs/story/v3/規格說明.md",
+    "sha256": "c22f8fada939387e6489175fe23839cc36af7a0bbb26f01ca1cd09a7d2f8171d"
+  },
+  {
+    "original": "docs/story/v3/腳本修改指南.md",
+    "sha256": "e9ffc4930a65f38866535a4ac05ded7769723724907e6457b8fb81308fdf70a1"
+  },
+  {
+    "original": "docs/story/v3/A路線知識點及問題.md",
+    "sha256": "3459440a9532f6062bbe2d5432a9bac6031d78acef874d3c1a50c934b66f424b"
+  },
+  {
+    "original": "docs/story/v3/A路線第二幕事件與判定.md",
+    "sha256": "dc185ca29916b1bbdf80086e8b25ff3de9735281c50612ab682fe3397b05345f"
+  },
+  {
+    "original": "docs/story/v3/A路線第三幕評價與結局.md",
+    "sha256": "603ef7e84bc793144c2b0139cee6acae268c0ae46b16083d03abcb116371ffaa"
+  },
+  {
+    "original": "scripts/build-story-content.cjs",
+    "sha256": "4d12c1895e255f7d2a1ac6c4ec99b3dc26eb91f122309523c09bc0f960aa0588"
+  },
+  {
+    "original": "src/achievements.js",
+    "sha256": "2a9871004a67bf082e393cf320124a317566e9f604cedd5171f88758e7098aea"
+  },
+  {
+    "original": "src/app.js",
+    "sha256": "aed92c576fa2ef2110ef1abab514abea88d40b9111ba4bc652e50a5db4e3df0c"
+  },
+  {
+    "original": "src/engine.js",
+    "sha256": "5488f278f8e7872250c775e91927cd4189eb6b0bccec955a6cba46ff57037ac3"
+  },
+  {
+    "original": "src/results-ui.js",
+    "sha256": "94b73dbcf4b4e82f79718f7a347a109fe928ac7b2117caa0c9cfb77ae876612a"
+  },
+  {
+    "original": "src/story-scenes.js",
+    "sha256": "22df8fdc19bb62133db9af620370178d592a37ecda9afdbad29bf1e9ded38e8c"
+  },
+  {
+    "original": "src/story.js",
+    "sha256": "f4fc1b19bdbb459d2bd4d85389fb2c9a5a97fe8ec33afe5e70da320da9855320"
+  },
+  {
+    "original": "src/previews/learning-report.html",
+    "sha256": "ed5e1d40226f09b894dd3032df95ba2dbf04c1477ae0f4fe7cb079fa8c53ca47"
+  },
+  {
+    "original": "src/previews/learning-report.js",
+    "sha256": "d1e4d11cdd0e5208936cd8311fb580c74ed8eaa24d739ae9a842e8932ecc222e"
+  },
+  {
+    "original": "styles/game.css",
+    "sha256": "06f551658684d2479b7a2d1b5ee29d320f9eaac0fa3667463ebdb178b49750ec"
+  },
+  {
+    "original": "styles/learning-report-preview.css",
+    "sha256": "14e25b16e79385c79f54d664d6c1455eb61a881055bbdcc1d1028d2d6e7de9e6"
+  },
+  {
+    "original": "styles/results.css",
+    "sha256": "368c5f8c3d18534ff48784dd834847e005099fea7860c4dc0311ec95caf7d0dc"
+  },
+  {
+    "original": "tests/achievements.test.mjs",
+    "sha256": "f63e1bdc9c8588060eadf2036df46bdec1c52c248b9654397e0072126acbe4d1"
+  },
+  {
+    "original": "tests/app-host.mjs",
+    "sha256": "b6bc2522b34e9bca3e773daa06c90ef543a378e0c39e4233a7f6c7cd6005b534"
+  },
+  {
+    "original": "tests/v2-app.test.mjs",
+    "sha256": "dd5f28b4207c50e955f3671820f855eb893dcf2cf568c7ab99aed9941a81b9a3"
+  },
+  {
+    "original": "tests/v2-fixture.mjs",
+    "sha256": "0e43b206754a4aa99ed12743c621bc2a8da4c690473eaf34fb04128e4b155c87"
+  },
+  {
+    "original": "tests/v2-story.test.mjs",
+    "sha256": "e3125117cfa34cc17befdcc4266a35bd9f824eddde2ee3725bc477ec0b400a1b"
+  },
+  {
+    "original": "tests/v3-app.test.mjs",
+    "sha256": "e9d57d771e98a81f1d69dc675b4227398e857c5356c7913f36c5d8fe6188de6d"
+  },
+  {
+    "original": "tests/v3-story.test.mjs",
+    "sha256": "c20d676a9c06a2689885454d9a5273f8f6b8f38caa36e7fbc75a9dec58f58df3"
+  },
+  {
+    "original": "知識點.md",
+    "sha256": "2a92cdcb405a751d1be2afa5ffd2c7ef9c0baccbf3a142703f75bb45739e9462"
+  },
+  {
+    "original": "AGENTS.md",
+    "sha256": "3b758b2c405f4672fb037904f9594352e7bb23df60ea69b1a2f735a5a55ce8fc"
+  },
+  {
+    "original": "index.html",
+    "sha256": "bf5fc9d55bade5abd38b11e04458e40c5d858039480473d16495f9119dc45185"
+  },
+  {
+    "original": "package.json",
+    "sha256": "9fed119bb3497ddda98781e51e4d6a68a9c11deb1d1a70658a5a1ff29a7bcfdd"
+  },
+  {
+    "original": "README.md",
+    "sha256": "4e8d60b5fb18c3976114b691f7df0ea82697552f1998248c835d1569506d8797"
+  },
+  {
+    "original": "server.mjs",
+    "sha256": "7ec4fcf795c197d5b920f77955b1baf6ae856bace3d39aaa82c16d602ba432ac"
+  }
+]

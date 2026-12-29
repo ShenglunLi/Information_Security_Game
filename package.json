@@ -1,14 +1,16 @@
 {
-  "name": "before-the-rain-ends",
-  "version": "0.3.0",
+  "name": "information-security-games",
+  "version": "1.0.0",
   "private": true,
-  "description": "雨停之前，請先確認 v3：怡君完整三幕、學習成果回顧與成就稱號",
+  "description": "資安遊戲工作區：故事版與快速挑戰版",
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test tests/*.test.mjs",
-    "sync:story": "node scripts/build-story-content.cjs"
+    "start:story": "npm --prefix projects/story-game start",
+    "start:quiz": "npm --prefix projects/security-quiz start",
+    "sync:story": "npm --prefix projects/story-game run sync:story",
+    "test": "node scripts/test-workspace.mjs",
+    "test:story": "npm --prefix projects/story-game test",
+    "test:quiz": "npm --prefix projects/security-quiz test"
   },
-  "engines": {
-    "node": ">=20"
-  }
+  "engines": { "node": ">=20" }
 }

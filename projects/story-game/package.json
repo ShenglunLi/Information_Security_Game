@@ -1,0 +1,14 @@
+{
+  "name": "before-the-rain-ends",
+  "version": "0.3.0",
+  "private": true,
+  "description": "雨停之前，請先確認 v3：怡君完整三幕、學習成果回顧與成就稱號",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "sync:story": "node scripts/build-story-content.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
