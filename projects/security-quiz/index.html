@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#182c3c">
-  <meta name="description" content="八個職場情境，測試你的資安判斷力。直接挑戰、即時回饋，分享你的專屬成果。">
-  <meta property="og:type" content="website"><meta property="og:title" content="資訊安全知多少｜八個職場情境挑戰">
+  <meta name="description" content="十個職場情境，測試你的資安判斷力。專注作答、完成後統一回饋，分享你的專屬成果。">
+  <meta property="og:type" content="website"><meta property="og:title" content="資訊安全知多少｜十個職場情境挑戰">
   <meta property="og:description" content="熟悉的聲音、急件與共用連結，你會怎麼選？完成挑戰，看看你的資安判斷力。">
   <title>資訊安全知多少｜職場情境挑戰</title>
   <link rel="icon" href="../story-game/assets/icons/yijun-flower-32-v2.png">
@@ -14,46 +14,48 @@
 <body>
   <div class="backdrop" aria-hidden="true"></div>
   <div class="page-shell">
-    <header class="site-header"><a class="brand" href="./" aria-label="資訊安全知多少首頁"><span class="brand-mark" aria-hidden="true">✓</span> 資訊安全知多少</a><span class="header-note">職場情境挑戰 <span class="version">VOL. 01</span></span></header>
+    <header class="site-header"><a class="brand" href="./" aria-label="資訊安全知多少首頁">資訊安全知多少</a><span class="header-note">職場情境挑戰</span></header>
     <main>
       <section id="intro" class="intro" aria-labelledby="intro-title">
         <div class="intro-copy">
           <p class="eyebrow"><span></span> 每一次確認，都有意義</p>
-          <h1 id="intro-title">資訊安全<span>知多少<span class="title-dot">？</span></span></h1>
-          <p class="lead">人情、急件與一個看似方便的選擇。<br>面對八個職場情境，你會怎麼做？</p>
-          <div class="intro-facts"><span><b>08</b> 個情境</span><span><b>即時</b> 回饋</span><span><b>專屬</b> 成果</span></div>
-          <div class="intro-actions"><button id="start" class="button primary" type="button">開始挑戰 <span aria-hidden="true">→</span></button><button id="resume" class="button secondary" type="button" hidden>繼續挑戰</button></div>
+          <div class="intro-main">
+            <h1 id="intro-title">資訊安全<span>知多少</span></h1>
+            <div class="intro-overview">
+              <p class="lead">同事請你幫個忙，主管催著要資料。<br>面對各種熟悉的工作情境，你會怎麼處理？</p>
+              <div class="intro-facts"><span><b>10</b> 個情境</span><span>測試你的資安判斷力</span></div>
+            </div>
+          </div>
+          <div class="intro-actions"><button id="start" class="button primary" type="button">開始挑戰</button><button id="resume" class="button secondary" type="button" hidden>繼續挑戰</button></div>
           <p id="resume-note" class="muted"></p>
-          <p class="intro-note">不必先上課，也不用註冊。選擇後立即提交，完成後可逐題回顧。</p>
         </div>
-        <div class="intro-art" aria-hidden="true"><div class="art-ring"></div><img src="../story-game/assets/characters/chen_yijun/yijun_03_talk_gentle_v02.png" alt="" fetchpriority="high"><div class="art-caption"><span>先確認，再往前。</span><p>把資料保護，放進日常的每個決定。</p></div><span class="art-index">SECURITY / EVERYDAY</span></div>
       </section>
 
       <section id="challenge" class="challenge" aria-labelledby="question-title" hidden>
         <div class="challenge-top"><p class="eyebrow">情境挑戰 <span id="question-number"></span></p><span id="completion" class="muted"></span></div>
-        <progress id="progress" max="8" value="0" aria-label="挑戰完成進度"></progress>
+        <progress id="progress" max="10" value="0" aria-label="挑戰完成進度"></progress>
         <div class="challenge-grid">
-          <article class="situation-card"><p id="scene" class="scene-label"></p><div class="situation-heading"><span id="scenario-index" class="scenario-index" aria-hidden="true"></span><span class="line" aria-hidden="true"></span></div><h2 id="question-title" tabindex="-1"></h2><p id="speaker" class="speaker"></p><p id="situation" class="situation-text"></p><div class="situation-footer"><span class="small-shield" aria-hidden="true">✓</span><p>每個情境獨立判斷，依目前提供的資訊選擇。</p></div></article>
-          <div class="decision-area"><p id="choice-instruction" class="choice-instruction">你會怎麼做？選擇一項，立即提交。</p><div id="choices" class="choices" role="group" aria-labelledby="question-title" aria-describedby="choice-instruction"></div>
-            <section id="feedback" class="feedback" aria-labelledby="feedback-title" hidden><div class="feedback-heading"><h3 id="feedback-title" tabindex="-1"></h3><span id="feedback-points"></span></div><p id="feedback-copy"></p><details id="explanation"><summary>為什麼這樣判斷？</summary><p id="explanation-copy"></p></details><button id="next" class="button primary" type="button">下一個情境 →</button></section>
+          <article id="situation-card" class="situation-card"><div class="situation-top"><div class="situation-meta"><p id="scene" class="scene-label"></p><div class="situation-heading"><span id="scenario-index" class="scenario-index" aria-hidden="true"></span><span class="line" aria-hidden="true"></span></div></div><img id="question-illustration" class="question-illustration" alt="" width="1254" height="1254" hidden></div><h2 id="question-title" tabindex="-1"></h2><p id="speaker" class="speaker"></p><p id="situation" class="situation-text"></p></article>
+          <div class="decision-area"><p id="choice-instruction" class="choice-instruction">選擇最適當的選項後，按下「送出答案」以繼續。</p><div id="choices" class="choices" role="group" aria-labelledby="question-title" aria-describedby="choice-instruction"></div>
+            <div class="answer-actions"><button id="submit-answer" class="button primary" type="button" hidden disabled>送出答案 →</button></div>
           </div>
         </div>
-        <div class="challenge-bottom"><span>完整處置 2 分 · 部分處置 1 分 · 有風險 0 分</span><button id="pause" class="text-button" type="button">暫停，返回首頁</button></div>
+        <div class="challenge-bottom"><span>共 10 題，完成後統一查看得分與解說。</span><button id="pause" class="text-button" type="button">暫停，返回首頁</button></div>
       </section>
 
       <section id="results" class="results" aria-labelledby="results-title" hidden>
         <div class="results-heading"><p class="eyebrow">你的選擇，留下了這份成果</p><h1 id="results-title" tabindex="-1">挑戰完成</h1><p>看看哪些判斷已經到位，哪些地方值得再確認一次。</p></div>
         <div class="results-grid">
-          <article id="result-card" class="result-card"><p class="eyebrow">資訊安全知多少</p><div class="result-seal" aria-hidden="true">✓</div><p class="score"><strong id="score"></strong><span>／100</span></p><h2 id="result-rank"></h2><p id="result-player" class="result-player">這一次，你的資安判斷紀錄</p><div class="result-stats"><div><strong id="best-count"></strong><span>完整處置</span></div><div><strong id="partial-count"></strong><span>部分處置</span></div><div><strong id="risk-count"></strong><span>有風險</span></div></div><p class="result-focus-label" id="focus-label">下一個值得留意的觀念</p><p id="result-focus" class="result-focus"></p><p class="card-signoff">每一次確認，都讓下一次選擇更有把握。</p></article>
-          <aside class="share-panel"><p class="eyebrow">把挑戰交給下一位</p><h2>你會選，朋友也會嗎？</h2><p>留下成果，也邀請朋友試試同樣的八個情境。</p><label for="nickname">成果暱稱 <span class="muted">選填，不儲存</span></label><input id="nickname" maxlength="12" autocomplete="off" placeholder="最多 12 字"><div class="share-actions"><button id="share" class="button primary" type="button">分享我的成果 ↗</button><button id="download" class="button secondary" type="button">下載成果圖 ↓</button><button id="copy-link" class="button secondary" type="button">複製遊玩連結</button></div><p id="local-note" class="local-note" hidden>目前使用本機／內網網址，其他人無法從網際網路直接開啟。部署公開網站後，分享會使用公開網址。</p><label for="play-url">遊玩連結</label><input id="play-url" class="url-field" readonly><div id="manual-copy" hidden><label for="copy-text">請選取並複製以下文字</label><textarea id="copy-text" rows="4" readonly></textarea></div><p id="share-status" class="share-status" role="status"></p></aside>
+          <article id="result-card" class="result-card"><p class="eyebrow">資訊安全知多少</p><p class="score"><strong id="score"></strong><span>／100</span></p><h2 id="result-rank"></h2><p id="result-evaluation" class="result-evaluation"></p><p id="result-player" class="result-player">這次挑戰的資安判斷紀錄</p><div class="result-stats"><div><strong id="best-count"></strong><span>完整處置</span></div><div><strong id="partial-count"></strong><span>部分處置</span></div><div><strong id="risk-count"></strong><span>有風險</span></div></div><p class="result-focus-label" id="focus-label">下一個值得留意的觀念</p><p id="result-focus" class="result-focus"></p><p id="result-focus-feedback" class="result-focus-feedback"></p><p class="card-signoff"><span class="result-line">每一次確認</span><span class="result-line">都讓下一次選擇更有把握</span></p></article>
+          <aside class="share-panel"><p class="eyebrow">把挑戰交給下一位</p><h2>快邀請你的朋友試試！</h2><p>留下成果，也邀請朋友試試同樣的十個情境。</p><label for="nickname">成果暱稱 <span class="muted">選填，不儲存</span></label><input id="nickname" maxlength="12" autocomplete="off" placeholder="最多 12 字"><div class="share-actions"><button id="share" class="button primary" type="button">分享我的成果 ↗</button><button id="download" class="button secondary" type="button">下載成果圖 ↓</button><button id="copy-link" class="button secondary" type="button">複製遊玩連結</button></div><p id="local-note" class="local-note" hidden>目前使用本機／內網網址，其他人無法從網際網路直接開啟。部署公開網站後，分享會使用公開網址。</p><label for="play-url">遊玩連結</label><input id="play-url" class="url-field" readonly><div id="manual-copy" hidden><label for="copy-text">請選取並複製以下文字</label><textarea id="copy-text" rows="4" readonly></textarea></div><p id="share-status" class="share-status" role="status"></p></aside>
         </div>
-        <section class="review-section" aria-labelledby="review-title"><div class="review-heading"><div><p class="eyebrow">帶走一點新發現</p><h2 id="review-title">八個情境，逐題回看</h2></div><p id="scoring-note" class="muted"></p></div><div id="review-list" class="review-list"></div></section>
+        <section class="review-section" aria-labelledby="review-title"><div class="review-heading"><div><p class="eyebrow">帶走一點新發現</p><h2 id="review-title">各題重點回顧</h2></div><p id="scoring-note" class="muted"></p></div><div id="review-list" class="review-list"></div></section>
         <div class="results-actions"><button id="retry" class="button primary" type="button">再挑戰一次 ↻</button><button id="result-home" class="text-button" type="button">返回首頁</button></div>
-        <p class="assessment-note">分數反映本次八個情境的作答表現，供自我學習參考，不代表完整資安能力或正式認證。重玩時你已看過解說，請將結果視為練習成果。</p>
+        <p class="assessment-note">分數反映本次十個情境的作答表現，供自我學習參考，不代表完整資安能力或正式認證。重玩時你已看過解說，請將結果視為練習成果。</p>
       </section>
       <p id="storage-status" class="storage-status" role="status"></p>
     </main>
-    <footer class="site-footer"><span>先確認，再往前。</span><span>八個情境 · 不蒐集作答資料 · 進度僅保留於此瀏覽器</span></footer>
+    <footer class="site-footer"><span>先確認，再往前。</span><span>本網站不蒐集作答資料 · 作答進度僅保留於此瀏覽器</span></footer>
   </div>
   <noscript><p class="noscript">請啟用 JavaScript，才能開始情境挑戰。</p></noscript>
 </body>

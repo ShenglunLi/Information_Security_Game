@@ -4,7 +4,7 @@
 
 | 子專案 | 路徑 | 狀態 |
 |---|---|---|
-| 資訊安全知多少 | [projects/security-quiz](projects/security-quiz/README.md) | v0.1：八題挑戰、即時回饋、百分制成果與分享 |
+| 資訊安全知多少 | [projects/security-quiz](projects/security-quiz/README.md) | v0.2：十題挑戰、選取後送出、完成後統一回饋與分享 |
 | 雨停之前，請先確認 | [projects/story-game](projects/story-game/README.md) | 原 v3 完整保留，暫停內容修改 |
 
 ## 啟動

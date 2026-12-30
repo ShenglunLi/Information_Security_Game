@@ -1,9 +1,12 @@
 import { questions, STORAGE_KEY, PUBLIC_PLAY_URL } from './questions.js';
-import { createSession, restoreSession, submitAnswer, advance, summarize, getPlayUrl, isLocalUrl, shareText } from './engine.js';
+import { createSession, restoreSession, selectAnswer, submitAnswer, summarize, getPlayUrl, isLocalUrl, shareText } from './engine.js';
+import { FULL_POINTS } from './scoring.js';
 import { createResultImage } from './result-image.js';
+import { resultLines } from './result-copy.js';
+import { illustrations } from './illustrations.js';
 
 const get = id => document.getElementById(id);
-const labels = ['有風險的選擇', '安全，但接續還不完整', '完整的處置'];
+const labels = { 0: '有風險的選擇', 5: '部分處置，仍有重要缺口', 10: '完整的處置' };
 let session = null, saved = null, storage = null, result = null, playUrl = '';
 
 function element(tag, className, text) {
@@ -28,18 +31,18 @@ function persist() {
   }
 }
 function renderIntro(focus = false) {
-  get('resume').hidden = !saved;
+  const hasAnswers = Boolean(saved?.answers.length || saved?.selected);
+  get('resume').hidden = !hasAnswers;
   get('resume').textContent = saved?.phase === 'results' ? '查看上次成果' : '繼續挑戰';
-  get('start').textContent = saved ? '重新開始挑戰 →' : '開始挑戰 →';
-  get('resume-note').textContent = saved ? `此瀏覽器保留了 ${saved.answers.length}／${questions.length} 題的紀錄。重新開始會取代本版紀錄。` : '';
+  get('start').textContent = hasAnswers ? '開始新挑戰' : '開始挑戰';
+  get('resume-note').textContent = hasAnswers ? `此瀏覽器保留了已送出 ${saved.answers.length}／${questions.length} 題的紀錄。${saved.selected ? '本題已選取、尚未送出。' : ''}重新開始會取代本版紀錄。` : '';
   show('intro', focus ? 'start' : null);
 }
 function renderQuestion(focus = true) {
-  const answered = session.phase === 'feedback';
-  const index = session.answers.length - (answered ? 1 : 0);
+  const index = session.answers.length;
   const question = questions[index];
   get('question-number').textContent = `${String(index + 1).padStart(2, '0')} / ${String(questions.length).padStart(2, '0')}`;
-  get('completion').textContent = `已作答 ${session.answers.length}／${questions.length}`;
+  get('completion').textContent = `已送出 ${session.answers.length}／${questions.length}`;
   get('progress').max = questions.length;
   get('progress').value = session.answers.length;
   get('scene').textContent = question.scene;
@@ -47,60 +50,81 @@ function renderQuestion(focus = true) {
   get('question-title').textContent = question.title;
   get('speaker').textContent = question.speaker;
   get('situation').textContent = question.situation;
+  const illustration = get('question-illustration');
+  const artwork = illustrations[question.id];
+  const hasIllustration = Boolean(artwork);
+  get('situation-card').classList.toggle('has-illustration', hasIllustration);
+  illustration.hidden = !hasIllustration;
+  if (hasIllustration) {
+    illustration.width = artwork.width;
+    illustration.height = artwork.height;
+    illustration.src = artwork.src;
+  } else illustration.removeAttribute('src');
   get('choices').replaceChildren();
+  const updateSelection = () => {
+    for (const button of get('choices').children) {
+      const selected = button.dataset.choiceId === session.selected;
+      button.classList.toggle('selected', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    }
+    const selectedIndex = question.choices.findIndex(choice => choice.id === session.selected);
+    get('submit-answer').hidden = selectedIndex < 0;
+    get('submit-answer').disabled = selectedIndex < 0;
+  };
   question.choices.forEach((choice, choiceIndex) => {
-    const selected = answered && session.answers[index] === choice.id;
-    const button = element('button', `choice${selected ? ' selected' : ''}`);
-    button.type = 'button'; button.disabled = answered;
-    button.setAttribute('aria-pressed', String(selected));
+    const button = element('button', 'choice');
+    button.type = 'button';
+    button.dataset.choiceId = choice.id;
     button.append(element('span', 'choice-letter', String.fromCharCode(65 + choiceIndex)), element('span', '', choice.text));
     button.addEventListener('click', () => {
-      // The engine also rejects a second submission, including rapid repeated clicks.
-      if (session.phase !== 'question') return;
-      session = submitAnswer(session, choice.id); persist(); renderQuestion(false);
-      get('feedback-title').focus({ preventScroll: true });
-      get('feedback').scrollIntoView({ block: 'nearest', behavior: 'auto' });
+      if (session.phase !== 'question' || questions[session.answers.length].id !== question.id) return;
+      session = selectAnswer(session, choice.id);
+      persist(); updateSelection();
     });
     get('choices').append(button);
   });
-  get('feedback').hidden = !answered;
-  if (answered) {
-    const selected = question.choices.find(choice => choice.id === session.answers[index]);
-    get('feedback-title').textContent = labels[selected.points];
-    get('feedback-points').textContent = `＋${selected.points} 分`;
-    get('feedback-copy').textContent = selected.feedback;
-    get('explanation-copy').textContent = question.explanation;
-    get('explanation').open = false;
-    get('next').textContent = session.answers.length === questions.length ? '查看我的成果 →' : '下一個情境 →';
-  }
+  get('submit-answer').textContent = index === questions.length - 1 ? '送出答案，查看成果 →' : '送出答案 →';
+  get('submit-answer').onclick = () => {
+    if (session.phase !== 'question' || session.selected === null || questions[session.answers.length].id !== question.id) return;
+    get('submit-answer').disabled = true;
+    session = submitAnswer(session, question.id);
+    persist();
+    if (session.phase === 'results') renderResults(); else renderQuestion();
+  };
+  updateSelection();
   show('challenge', focus ? 'question-title' : null);
 }
 function updateNickname() {
   const nickname = get('nickname').value.trim().slice(0, 12);
-  get('result-player').textContent = nickname ? `${nickname} 的資安判斷紀錄` : '這一次，你的資安判斷紀錄';
+  get('result-player').textContent = nickname ? `${nickname} 的資安判斷紀錄` : '這次挑戰的資安判斷紀錄';
   get('share-status').textContent = '';
+}
+function renderCardCopy(id, text) {
+  get(id).replaceChildren(...resultLines(text).map(line => element('span', 'result-line', line)));
 }
 function renderResults() {
   result = summarize(session);
   if (!result.complete) throw Error('尚未完成挑戰');
   get('score').textContent = result.score;
   get('result-rank').textContent = result.title;
+  renderCardCopy('result-evaluation', result.evaluation);
+  renderCardCopy('result-focus-feedback', result.focusFeedback);
   get('best-count').textContent = result.best;
   get('partial-count').textContent = result.partial;
   get('risk-count').textContent = result.risk;
   get('result-focus').textContent = result.focus;
-  get('focus-label').textContent = result.score === 100 ? '接下來，讓好習慣繼續' : '下一個值得留意的觀念';
-  get('scoring-note').textContent = `原始得分 ${result.raw}／${result.max}，除以滿分後換算百分制並四捨五入。`;
+  get('focus-label').textContent = result.score === 100 ? '讓好習慣繼續' : '優先補強的觀念';
+  get('scoring-note').textContent = `每題完整處置 10 分、部分處置 5 分、有風險 0 分\n本次合計 ${result.raw}／${result.max} 分。`;
   get('review-list').replaceChildren();
   for (const [index, { question, choice }] of result.items.entries()) {
     const detail = element('details', 'review-item');
     const summary = element('summary');
     const top = element('div', 'review-top');
-    top.append(element('strong', '', `${String(index + 1).padStart(2, '0')} · ${question.topic}`), element('span', 'review-score', `${choice.points}／2 分`));
+    top.append(element('strong', '', `${String(index + 1).padStart(2, '0')} · ${question.topic}`), element('span', 'review-score', `${choice.points}／${FULL_POINTS} 分`));
     summary.append(top, element('span', 'review-choice', `你的選擇：${choice.text}`), element('span', 'review-toggle', '展開判斷與說明 ＋'));
     const body = element('div', 'review-body');
-    const best = question.choices.find(item => item.points === 2);
-    body.append(element('p', '', question.situation), element('p', '', choice.feedback), element('p', 'review-answer', `完整處置：${best.text}`), element('p', '', question.explanation));
+    const best = question.choices.find(item => item.points === FULL_POINTS);
+    body.append(element('h3', '', question.title), element('p', '', question.situation), element('p', '', `${labels[choice.points]}：${choice.feedback}`), element('p', 'review-answer', `完整處置：${best.text}`), element('p', '', question.explanation));
     detail.append(summary, body); get('review-list').append(detail);
   }
   updateNickname();
@@ -144,7 +168,6 @@ async function busy(button, action) {
 get('start').addEventListener('click', start);
 get('retry').addEventListener('click', start);
 get('resume').addEventListener('click', () => { if (!saved) return; session = restoreSession(saved); if (session.phase === 'results') renderResults(); else renderQuestion(); });
-get('next').addEventListener('click', () => { if (session?.phase !== 'feedback') return; session = advance(session); persist(); if (session.phase === 'results') renderResults(); else renderQuestion(); });
 get('pause').addEventListener('click', () => renderIntro(true));
 get('result-home').addEventListener('click', () => renderIntro(true));
 get('nickname').addEventListener('input', updateNickname);
