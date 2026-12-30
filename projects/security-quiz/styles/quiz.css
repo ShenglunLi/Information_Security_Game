@@ -11,6 +11,24 @@ h1:focus,h2:focus,h3:focus{outline:none}
 a{color:inherit}
 p{margin:0 0 16px}
 h1,h2,h3{line-height:1.45}
+.loading-screen{display:grid;place-items:center;min-height:100vh;min-height:100svh;padding:32px 24px;background:var(--navy);color:var(--paper);text-align:center}
+.loading-content{display:flex;flex-direction:column;align-items:center;gap:8px;width:min(100%,480px)}
+.loading-flower{display:block;width:200px;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;object-position:center bottom}
+.loading-copy{display:grid;gap:8px;justify-items:center}
+.loading-copy p{margin:0;color:var(--paper)}
+.loading-english{font-size:20px;line-height:1.5;letter-spacing:.04em}
+.loading-dots{display:inline-flex;width:1.05em;text-align:left}
+.loading-dots>span{display:inline-block;width:.35em;opacity:0;animation-duration:1.6s;animation-timing-function:step-end;animation-iteration-count:infinite}
+.loading-dots>span:nth-child(1){animation-name:loading-dot-one}
+.loading-dots>span:nth-child(2){animation-name:loading-dot-two}
+.loading-dots>span:nth-child(3){animation-name:loading-dot-three}
+@keyframes loading-dot-one{0%,100%{opacity:0}25%,99%{opacity:1}}
+@keyframes loading-dot-two{0%,100%{opacity:0}50%,99%{opacity:1}}
+@keyframes loading-dot-three{0%,100%{opacity:0}75%,99%{opacity:1}}
+.loading-problem{font-size:16px;line-height:1.9}
+.loading-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.loading-screen[data-failed] .loading-dots>span{animation:none;opacity:1}
+@media(prefers-reduced-motion:reduce){.loading-dots>span{animation:none;opacity:1}}
 .backdrop{position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,#102638b3,#142c3f80 62%,#142c3f66),url('../../story-game/assets/backgrounds/bg-ending03-office-midnight-v02.png') center/cover no-repeat;pointer-events:none}
 .page-shell{width:min(1280px,calc(100% - 96px));margin:auto}
 .site-header{height:104px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #f4f0e825;gap:20px}

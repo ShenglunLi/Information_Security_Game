@@ -12,8 +12,20 @@
   <script type="module" src="src/app.js"></script>
 </head>
 <body>
-  <div class="backdrop" aria-hidden="true"></div>
-  <div class="page-shell">
+  <section id="loading-screen" class="loading-screen" aria-label="載入中" aria-busy="true">
+    <div class="loading-content">
+      <img class="loading-flower" src="assets/icons/loading-flower.svg" alt="" width="200" height="200">
+      <div class="loading-copy" role="status">
+        <p class="loading-english" aria-label="Loading"><span aria-hidden="true">Loading<span class="loading-dots"><span>.</span><span>.</span><span>.</span></span></span></p>
+      </div>
+      <div id="loading-problem" class="loading-problem" hidden>
+        <p id="loading-error" role="alert"></p>
+        <div class="loading-actions"><button id="loading-retry" class="button primary" type="button">重新載入</button><button id="loading-continue" class="button secondary" type="button">先進入首頁</button></div>
+      </div>
+    </div>
+  </section>
+  <div id="backdrop" class="backdrop" aria-hidden="true" hidden></div>
+  <div id="page-shell" class="page-shell" hidden>
     <header class="site-header"><a class="brand" href="./" aria-label="資訊安全知多少首頁">資訊安全知多少</a><span class="header-note">職場情境挑戰</span></header>
     <main>
       <section id="intro" class="intro" aria-labelledby="intro-title">
@@ -57,6 +69,6 @@
     </main>
     <footer class="site-footer"><span>先確認，再往前。</span><span>本網站不蒐集作答資料 · 作答進度僅保留於此瀏覽器</span></footer>
   </div>
-  <noscript><p class="noscript">請啟用 JavaScript，才能開始情境挑戰。</p></noscript>
+  <noscript><style>#loading-screen{display:none}</style><p class="noscript">請啟用 JavaScript，才能開始情境挑戰。</p></noscript>
 </body>
 </html>

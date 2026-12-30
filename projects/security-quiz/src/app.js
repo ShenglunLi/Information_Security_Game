@@ -4,10 +4,13 @@ import { FULL_POINTS } from './scoring.js';
 import { createResultImage } from './result-image.js';
 import { resultLines } from './result-copy.js';
 import { illustrations } from './illustrations.js';
+import { createAssetPreloader } from './preloader.js';
 
 const get = id => document.getElementById(id);
 const labels = { 0: '有風險的選擇', 5: '部分處置，仍有重要缺口', 10: '完整的處置' };
 let session = null, saved = null, storage = null, result = null, playUrl = '';
+const assetPreloader = createAssetPreloader();
+let preparing = false;
 
 function element(tag, className, text) {
   const item = document.createElement(tag);
@@ -170,6 +173,10 @@ get('retry').addEventListener('click', start);
 get('resume').addEventListener('click', () => { if (!saved) return; session = restoreSession(saved); if (session.phase === 'results') renderResults(); else renderQuestion(); });
 get('pause').addEventListener('click', () => renderIntro(true));
 get('result-home').addEventListener('click', () => renderIntro(true));
+get('question-illustration').addEventListener('error', () => {
+  get('question-illustration').hidden = true;
+  get('situation-card').classList.remove('has-illustration');
+});
 get('nickname').addEventListener('input', updateNickname);
 get('copy-link').addEventListener('click', () => busy(get('copy-link'), async () => {
   if (!playUrl) { get('share-status').textContent = '目前沒有可用的遊玩連結，請以伺服器網址開啟。'; return; }
@@ -208,4 +215,38 @@ try {
 } catch {
   get('storage-status').textContent = '此瀏覽器目前無法保存進度，仍可完成本次挑戰並下載成果。';
 }
-renderIntro();
+function enterIntro() {
+  get('loading-screen').hidden = true;
+  get('page-shell').hidden = false;
+  get('backdrop').hidden = false;
+  renderIntro(true);
+}
+async function prepareAssets() {
+  if (preparing) return;
+  preparing = true;
+  document.title = '載入中｜資訊安全知多少';
+  get('loading-screen').setAttribute('aria-busy', 'true');
+  get('loading-screen').removeAttribute('data-failed');
+  get('loading-problem').hidden = true;
+  get('loading-retry').disabled = true;
+  try {
+    const [state] = await Promise.all([
+      assetPreloader.load(),
+      new Promise(resolve => setTimeout(resolve, 500))
+    ]);
+    if (state.ready) { enterIntro(); return; }
+    get('loading-error').textContent = `有 ${state.failed.length} 張圖片尚未載入，可以重新載入，或先進入首頁繼續作答。`;
+  } catch {
+    get('loading-error').textContent = '圖片準備未完成，可以重新載入，或先進入首頁繼續作答。';
+  } finally {
+    preparing = false;
+    get('loading-screen').setAttribute('aria-busy', 'false');
+    get('loading-retry').disabled = false;
+  }
+  get('loading-screen').setAttribute('data-failed', '');
+  get('loading-problem').hidden = false;
+  get('loading-retry').focus({ preventScroll: true });
+}
+get('loading-retry').addEventListener('click', prepareAssets);
+get('loading-continue').addEventListener('click', enterIntro);
+prepareAssets();
